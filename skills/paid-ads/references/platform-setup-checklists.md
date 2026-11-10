@@ -132,8 +132,6 @@ Complete setup checklists for major ad platforms.
 - [ ] Special Ad Categories declared if they apply (housing, employment, financial products and services, social issues or politics). A trading or investing course may be pushed into financial products; a business or AI course normally is not.
 - [ ] No "personal attributes" in the copy: the ad must not assert or imply things about the viewer ("Are you struggling with...", "You, a freelancer over 40...")
 - [ ] No income or unrealistic outcome claims in the ad or on the landing page
-- [ ] EU: political, electoral and social-issue ads are blocked since Oct 2025, so copy that touches those topics can be rejected
-- [ ] Spain, France, Italy: from 1 Jul 2026 Meta adds a 3% location fee as a separate line, outside the budget
 - [ ] Business Portfolio verified, two admins with two-factor authentication, one stable payment method
 
 ---

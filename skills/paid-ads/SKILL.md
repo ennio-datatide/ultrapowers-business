@@ -90,12 +90,10 @@ Meta has an official **Meta Ads MCP server** (mcp.facebook.com/ads, beta since 2
 - **Personal attributes:** no "Are you struggling with...", no "You, a freelancer over 40...". The rule is about wording, not targeting.
 - **Income and unrealistic outcomes** ("make 10K a month", "quit your job in 30 days") are the most common rejection for course ads, and the landing page counts too.
 - **Special ad categories:** financial products and services, housing, employment, social issues or politics restrict targeting. A trading course may be pushed into financial; a business course normally is not.
-- **EU:** political, electoral and social-issue ads have been stopped since 6 Oct 2025, so copy touching those topics can be rejected. EU users can choose less personalised ads (Jan 2026).
-- **Spain, France, Italy:** from 1 Jul 2026 Meta adds a 3% location fee as a separate line, outside the budget. Meta invoices from Ireland; tax treatment is for the user's accountant.
 
 ### Costs
 
-There is no independent benchmark for course or webinar leads. Vendor and practitioner figures range from under 5 to about 25 (EUR or USD) per registration, and Meta reported average price per ad up 14% year on year in Q3 2026. Treat any number as rough and judge on your own first two weeks.
+There is no independent benchmark for course or webinar leads. Vendor and practitioner figures range from under 5 to about 25 USD per registration, and Meta reported average price per ad up 14% year on year in Q3 2026. Treat any number as rough and judge on your own first two weeks.
 
 ---
 
@@ -105,8 +103,8 @@ Checked Nov 2026. ChatGPT is the only standalone assistant with its own self-ser
 
 | Where | Status | Who sees it | How to buy |
 |---|---|---|---|
-| **ChatGPT** | Live. Self-serve Ads Manager since 5 May 2026 (US); expanded to 31 European markets including Spain in Aug 2026 | Logged-in adults on Free and Go. Not Plus, Pro, Business, Enterprise or Edu. No ads near health, mental health or politics | ads.openai.com, CPM or CPC. Targeting by conversation topic, location, device, customer lists. Minimum daily budget: check the official page (third-party guides quote about 25 USD or 15 EUR a day) |
-| **Google AI Overviews and AI Mode** | Ads inside the AI answer in the US, Canada and other English-language markets only, in English. Not in the EU or Spain, where ads sit above or below the answer | Google Search users | Normal Search, Shopping or Performance Max campaigns; no separate opt-in or opt-out |
+| **ChatGPT** | Live. Self-serve Ads Manager since 5 May 2026 (US); also in 31 European markets since Aug 2026 | Logged-in adults on Free and Go. Not Plus, Pro, Business, Enterprise or Edu. No ads near health, mental health or politics | ads.openai.com, CPM or CPC. Targeting by conversation topic, location, device, customer lists. Minimum daily budget: check the official page (third-party guides quote about 25 USD a day) |
+| **Google AI Overviews and AI Mode** | Ads inside the AI answer in the US, Canada and other English-language markets only, in English. Elsewhere, ads sit above or below the answer | Google Search users | Normal Search, Shopping or Performance Max campaigns; no separate opt-in or opt-out |
 | **Microsoft Copilot** | Live through Microsoft Advertising | Copilot users in supported markets; check Spanish availability | Microsoft Advertising search campaigns are opted in automatically |
 | **Perplexity** | Stopped taking advertisers (Oct 2025) | | |
 | Gemini app, Meta AI, Grok, Claude | No ads to buy | | |

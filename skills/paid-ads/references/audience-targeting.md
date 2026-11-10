@@ -4,7 +4,7 @@ Detailed targeting strategies for each major ad platform.
 
 ## Contents
 - Google Ads Audiences (Search Campaign Targeting, Display/YouTube Targeting)
-- Meta Audiences (Advantage+ Audience, Custom Audiences, Lookalikes, EU notes)
+- Meta Audiences (Advantage+ Audience, Custom Audiences, Lookalikes)
 - LinkedIn Audiences (Job-Based Targeting, Company-Based Targeting, High-Performing Combinations)
 - Twitter/X Audiences
 - TikTok Audiences
@@ -81,11 +81,6 @@ Custom audiences still work, and exclusions built from them are respected:
 ### Lookalikes
 
 Lookalikes still exist, but under Advantage+ Audience they act as a signal, not a fence. Do not build a campaign structure around 1%/3%/5% lookalike ad sets. A good customer list helps more as an exclusion and as a seed than as separate ad sets.
-
-### EU notes
-
-- Since Jan 2026, EU users can choose less personalised ads. That slice is served more by context, so expect weaker targeting there.
-- No profiling ads to minors and no targeting on sensitive data under the DSA. Every EU ad is public in the Ad Library with its targeting.
 
 ---
 
