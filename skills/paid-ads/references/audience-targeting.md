@@ -4,7 +4,7 @@ Detailed targeting strategies for each major ad platform.
 
 ## Contents
 - Google Ads Audiences (Search Campaign Targeting, Display/YouTube Targeting)
-- Meta Audiences (Core Audiences, Custom Audiences, Lookalike Audiences)
+- Meta Audiences (Advantage+ Audience, Custom Audiences, Lookalikes, EU notes)
 - LinkedIn Audiences (Job-Based Targeting, Company-Based Targeting, High-Performing Combinations)
 - Twitter/X Audiences
 - TikTok Audiences
@@ -16,9 +16,9 @@ Detailed targeting strategies for each major ad platform.
 ### Search Campaign Targeting
 
 **Keywords:**
-- Exact match: [keyword] — most precise, lower volume
-- Phrase match: "keyword" — moderate precision and volume
-- Broad match: keyword — highest volume, use with smart bidding
+- Exact match: [keyword]: most precise, lower volume
+- Phrase match: "keyword": moderate precision and volume
+- Broad match: keyword: highest volume, use with smart bidding
 
 **Audience layering:**
 - Add audiences in "observation" mode first
@@ -61,67 +61,31 @@ Detailed targeting strategies for each major ad platform.
 
 ## Meta Audiences
 
-### Core Audiences (Interest/Demographic)
+Checked against Meta's own guidance and Jon Loomer's notes, Nov 2026. Meta's delivery system (Andromeda for retrieval, GEM for ranking) now finds the audience from the ad itself, so on Meta the creative does most of the targeting work. Write the ad to call out who it is for; do not try to find them with interests.
 
-**Interest targeting tips:**
-- Layer interests with AND logic for precision
-- Use Audience Insights to research interests
-- Start broad, let algorithm optimize
-- Exclude existing customers always
+### Advantage+ Audience (the default)
 
-**Demographic targeting:**
-- Age and gender (if product-specific)
-- Location (down to zip/postal code)
-- Language
-- Education and work (limited data now)
+- Start broad: country, language, and an age floor only if the offer truly needs one.
+- Interests and age entered under Advantage+ Audience are suggestions, not limits. Meta can go beyond them when it finds better results.
+- Detailed targeting exclusions (excluding interests) were removed in 2025, and more interest categories were removed on 15 Jan 2026. Do not plan a strategy around interest layering.
+- AI audience discovery inside Detailed Targeting was announced for late 2026 (Advertising Week, 6 Oct 2026). Check whether it is live before relying on it.
 
-**Behavior targeting:**
-- Purchase behavior
-- Device usage
-- Travel patterns
-- Life events
+### Custom Audiences (still hard limits)
 
-### Custom Audiences
+Custom audiences still work, and exclusions built from them are respected:
 
-**Website visitors:**
-- All visitors (last 180 days max)
-- Specific page visitors
-- Time on site thresholds
-- Frequency (visited X times)
+- **Exclude buyers** from acquisition campaigns with a customer list or a Purchase audience. Meta's own Customer Lifecycle guidance (Oct 2026) recommends it.
+- **Website visitors**, video viewers and Instagram engagers for retargeting, once the pool is large enough to matter (rough practitioner rule: about 1,000 people). Below that, email does the follow-up for free.
+- **Customer list:** upload emails or phone numbers, refresh it after each launch.
 
-**Customer list:**
-- Upload emails/phone numbers
-- Match rate typically 30-70%
-- Refresh regularly for accuracy
+### Lookalikes
 
-**Engagement audiences:**
-- Video viewers (25%, 50%, 75%, 95%)
-- Page/profile engagers
-- Form openers
-- Instagram engagers
+Lookalikes still exist, but under Advantage+ Audience they act as a signal, not a fence. Do not build a campaign structure around 1%/3%/5% lookalike ad sets. A good customer list helps more as an exclusion and as a seed than as separate ad sets.
 
-**App activity:**
-- App installers
-- In-app events
-- Purchase events
+### EU notes
 
-### Lookalike Audiences
-
-**Source audience quality matters:**
-- Use high-LTV customers, not all customers
-- Purchasers > leads > all visitors
-- Minimum 100 source users, ideally 1,000+
-
-**Size recommendations:**
-- 1% — most similar, smallest reach
-- 1-3% — good balance for most
-- 3-5% — broader, good for scale
-- 5-10% — very broad, awareness only
-
-**Layering strategies:**
-- Lookalike + interest = more precision early
-- Test lookalike-only as you scale
-- Exclude the source audience
+- Since Jan 2026, EU users can choose less personalised ads. That slice is served more by context, so expect weaker targeting there.
+- No profiling ads to minors and no targeting on sensitive data under the DSA. Every EU ad is public in the Ad Library with its targeting.
 
 ---
 

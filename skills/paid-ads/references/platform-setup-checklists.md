@@ -4,7 +4,7 @@ Complete setup checklists for major ad platforms.
 
 ## Contents
 - Google Ads Setup (Account Foundation, Conversion Tracking, Analytics Integration, Audience Setup, Campaign Readiness, Ad Extensions, Brand Protection)
-- Meta Ads Setup (Business Manager Foundation, Pixel & Tracking, Domain & Aggregated Events, Audience Setup, Catalog, Creative Assets, Compliance)
+- Meta Ads Setup (Business Manager Foundation, Pixel & Tracking, Domain, Audience Setup, Catalog, Creative Assets, Compliance)
 - LinkedIn Ads Setup (Campaign Manager Foundation, Insight Tag & Tracking, Audience Setup, Lead Gen Forms, Document Ads, Creative Assets, Budget Considerations)
 - Twitter/X Ads Setup (Account Foundation, Tracking, Audience Setup, Creative)
 - TikTok Ads Setup (Account Foundation, Pixel & Tracking, Audience Setup, Creative)
@@ -86,35 +86,29 @@ Complete setup checklists for major ad platforms.
 
 ### Pixel & Tracking
 
-- [ ] Meta Pixel installed on all pages
+- [ ] Meta Pixel installed on the registration page, the thank-you page and checkout
 - [ ] Standard events configured:
   - PageView (automatic)
-  - ViewContent (product/feature pages)
-  - Lead (form submissions)
-  - Purchase (conversions)
-  - AddToCart (if e-commerce)
-  - InitiateCheckout (if e-commerce)
-- [ ] Conversions API (CAPI) set up for server-side tracking
-- [ ] Event Match Quality score > 6
-- [ ] Test events in Events Manager
+  - Lead or CompleteRegistration (fire it on the thank-you page, only for valid signups)
+  - Purchase, with value and currency
+  - InitiateCheckout (if you sell on your own checkout)
+- [ ] Conversions API on, without a developer where possible:
+  - "Set up with Meta" (free, one click, web only): Events Manager > Connect Data > Web > your pixel > See other ways to set up > Set up with Meta. It mirrors what the pixel sends and deduplicates on its own.
+  - Course platforms with a native integration (for example Kajabi, Lead and Purchase server side): paste the Pixel ID and access token there, and do not add a second server-side tool on top, or purchases count twice.
+  - Stripe has no native Meta integration: send Purchase from a Stripe webhook (your own small endpoint, or a Zapier template), with value, currency and an `event_id` that matches the browser event so Meta deduplicates.
+  - CAPI Gateway or Signals Gateway only if you already run a cloud account or a host such as Stape.
+- [ ] Test events in Events Manager: Lead/CompleteRegistration and Purchase arrive once each, deduplicated
 
-### Domain & Aggregated Events
+### Domain
 
 - [ ] Domain verified in Business Manager
-- [ ] Aggregated Event Measurement configured
-- [ ] Top 8 events prioritized in order of importance
-- [ ] Web events prioritized for iOS 14+ tracking
+- [ ] Ignore old advice about prioritising "the top 8 events" for iOS 14: Meta removed that limit. Check Events Manager only for which events are received and deduplicated.
 
 ### Audience Setup
 
-- [ ] Custom audiences created:
-  - Website visitors (all, 30/60/90/180 days)
-  - Key page visitors
-  - Video viewers (25%, 50%, 75%, 95%)
-  - Page/Instagram engagers
-  - Customer list uploaded
-- [ ] Lookalike audiences created (1%, 1-3%)
-- [ ] Saved audiences for common targeting
+- [ ] Custom audience of buyers (customer list or Purchase), to exclude from acquisition
+- [ ] Website visitors and video viewers audiences, for retargeting later
+- [ ] No interest-layered saved audiences or lookalike ladders needed: start Advantage+ Audience broad (see audience-targeting.md)
 
 ### Catalog (E-commerce)
 
@@ -135,9 +129,12 @@ Complete setup checklists for major ad platforms.
 
 ### Compliance
 
-- [ ] Special Ad Categories declared (if housing, credit, employment, politics)
-- [ ] Landing page complies with Meta policies
-- [ ] No prohibited content in ads
+- [ ] Special Ad Categories declared if they apply (housing, employment, financial products and services, social issues or politics). A trading or investing course may be pushed into financial products; a business or AI course normally is not.
+- [ ] No "personal attributes" in the copy: the ad must not assert or imply things about the viewer ("Are you struggling with...", "You, a freelancer over 40...")
+- [ ] No income or unrealistic outcome claims in the ad or on the landing page
+- [ ] EU: political, electoral and social-issue ads are blocked since Oct 2025, so copy that touches those topics can be rejected
+- [ ] Spain, France, Italy: from 1 Jul 2026 Meta adds a 3% location fee as a separate line, outside the budget
+- [ ] Business Portfolio verified, two admins with two-factor authentication, one stable payment method
 
 ---
 
