@@ -10,11 +10,11 @@ Reference for using AI image generators, video generators, and code-based video 
 |------|---------------|----------|
 | Static ad images (banners, social) | Image generation | Nano Banana Pro, Flux, Ideogram |
 | Ad images with text overlays | Image generation (text-capable) | Ideogram, Nano Banana Pro |
-| Short video ads (6-30 sec) | Video generation | Veo, Kling, Runway, Seedance |
-| Video ads with voiceover | Video gen + voice | Veo (native), or Runway + ElevenLabs |
-| Voiceover tracks for ads | Voice generation | ElevenLabs, OpenAI Realtime, Cartesia |
-| Multi-language ad versions | Voice generation | ElevenLabs, PlayHT |
-| Brand voice cloning | Voice generation | ElevenLabs, Resemble AI |
+| Short video ads (6-30 sec) | Video generation | Gemini Omni, Kling, Runway, Seedance |
+| Video ads with voiceover | Video gen + voice | Gemini Omni (native), or Runway + ElevenLabs |
+| Voiceover tracks for ads | Voice generation | ElevenLabs, Cartesia, Fish Audio |
+| Multi-language ad versions | Voice generation | ElevenLabs, Fish Audio |
+| Brand voice cloning | Voice generation | ElevenLabs, Fish Audio |
 | Product mockups and variations | Image generation + references | Flux (multi-image reference) |
 | Templated video ads at scale | Code-based video | Remotion |
 | Personalized video (name, data) | Code-based video | Remotion |
@@ -128,28 +128,29 @@ Specialized in typography and text rendering within images.
 
 ## Video Generation
 
-### Google Veo
+### Gemini Omni Flash (Google)
 
-Google DeepMind's video generation model, available through the Gemini API and Vertex AI.
+Google's video generation model, available through the Gemini API.
 
-**Best for:** High-quality video ads with native audio, vertical video for social
-**API:** Gemini API, Vertex AI
-**Pricing:** ~$0.15/sec (Veo 3.1 Fast), ~$0.40/sec (Veo 3.1 Standard)
+**Best for:** Short video ads with native audio, vertical video for social
+**API:** Gemini API (`gemini-omni-1.2-flash`)
+**Pricing:** ~$0.07/sec (720p), ~$0.104/sec (1080p), ~$0.209/sec (4K)
 
 **Capabilities:**
-- Up to 60 seconds at 1080p
-- Native audio generation (dialogue, sound effects, ambient)
-- Vertical 9:16 output for Stories/Reels/Shorts
-- Upscale to 4K
-- Text-to-video and image-to-video
+- 3 to 15 seconds per clip, up to 30 seconds with extension
+- Native audio generation
+- 9:16 and 16:9 output
+- 720p by default, upscaled to 1080p or 4K
+- Text and reference image inputs, conversational editing
 
 **Ad creative use cases:**
-- Generate short video ads (15-30 sec) from text descriptions
+- Generate short video ads (up to 15 sec) from text descriptions
 - Create vertical video ads for TikTok, Reels, Shorts
-- Produce product demos with voiceover
 - Generate multiple video variations from the same prompt with different styles
 
-**Docs:** [Veo on Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/video/overview)
+**Veo 3.1:** shut down on the Gemini API on October 22, 2026. Still on Google Cloud as `veo-3.1-generate-001` (4, 6 or 8 sec clips), retiring May 4, 2027 or later.
+
+**Docs:** [Gemini Omni](https://aistudio.google.com/docs/omni), [Veo 3.1 on Google Cloud](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate)
 
 ---
 
@@ -248,7 +249,7 @@ Full-stack video creation platform with cinematic camera controls.
 
 | Tool | Max Length | Audio | Resolution | API | Best For |
 |------|-----------|-------|------------|-----|----------|
-| **Veo 3.1** | 60 sec | Native | 1080p/4K | Gemini | Vertical social video |
+| **Gemini Omni 1.2 Flash** | 15 sec (30 extended) | Native | 720p, 1080p/4K upscaled | Gemini | Vertical social video |
 | **Kling 2.6** | 3 min | Native | 1080p | Third-party | Longer cinematic |
 | **Runway Gen-4** | 10 sec | No | 1080p | Official | Controlled, consistent |
 | **Seedance 2.0** | 20 sec | Native | 2K | Official + third-party | Affordable high-volume |
@@ -262,13 +263,15 @@ For layering realistic voiceovers onto video ads, adding narration to product de
 
 ### When to Use Voice Tools
 
-Many video generators (Veo, Kling, Seedance) now include native audio. Use standalone voice tools when you need:
+Many video generators (Gemini Omni, Kling, Seedance) now include native audio. Use standalone voice tools when you need:
 
 - **Voiceover on silent video** — Runway Gen-4 and Remotion produce silent output
 - **Brand voice consistency** — Clone a specific voice for all ads
 - **Multi-language versions** — Same ad script in 20+ languages
 - **Script iteration** — Re-record voiceover without reshooting video
 - **Precise control** — Exact timing, emotion, and pacing
+
+OpenAI's speech models (`gpt-4o-mini-tts`, `tts-1`, `tts-1-hd`) shut down on January 6, 2027. Use the tools below.
 
 ---
 
@@ -278,10 +281,10 @@ The market leader in realistic voice generation and voice cloning.
 
 **Best for:** Most natural-sounding voiceovers, brand voice cloning, multilingual
 **API:** REST API with streaming support
-**Pricing:** ~$0.12-0.30 per 1,000 characters depending on plan; starts at $5/month
+**Pricing:** ~$0.04-0.08 per 1,000 characters depending on model; starts at $6/month
 
 **Capabilities:**
-- 29+ languages with natural accent and intonation
+- 90+ languages (`eleven_v4`) with natural accent and intonation
 - Voice cloning from short audio clips (instant) or longer recordings (professional)
 - Emotion and style control
 - Streaming for real-time generation
@@ -309,40 +312,19 @@ curl -X POST "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}" \
 
 ---
 
-### OpenAI Realtime
-
-Speech output from the OpenAI Realtime API. Replaces OpenAI TTS: `gpt-4o-mini-tts`, `tts-1` and `tts-1-hd` shut down on January 6, 2027.
-
-**Best for:** Draft voiceovers, interactive voice
-**API:** OpenAI Realtime API with `gpt-realtime-2.1-mini` (WebRTC or WebSocket, not `/v1/audio/speech`)
-**Pricing:** Per million tokens: audio $10 in, $20 out; text $0.60 in, $2.40 out
-
-**Capabilities:**
-- 10 built-in voices (`marin` and `cedar` recommended)
-- Real-time streaming
-- Conversational model: check the audio against the script, exact wording is not guaranteed
-
-**Ad creative use cases:**
-- Voiceover for draft/test ad versions
-- Prototype ad audio before investing in premium voice
-
-**Docs:** [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime-conversations)
-
----
-
 ### Cartesia Sonic
 
 Ultra-low latency voice generation built for real-time applications.
 
 **Best for:** Real-time voice, lowest latency, emotional expressiveness
 **API:** REST + WebSocket streaming
-**Pricing:** Starts at $5/month; pay-as-you-go from $0.03/min
+**Pricing:** Starts at $5/month; ~$0.03-0.05/min depending on plan
 
 **Capabilities:**
 - 40ms time-to-first-audio (fastest in class)
-- 15+ languages
+- 44 languages (`sonic-3.6`)
 - Nonverbal expressiveness: laughter, breathing, emotional inflections
-- Sonic Turbo for even lower latency
+- Instant voice cloning on paid plans
 - Streaming API for real-time generation
 
 **Ad creative use cases:**
@@ -359,13 +341,13 @@ Ultra-low latency voice generation built for real-time applications.
 Free, local-first voice synthesis studio powered by Qwen3-TTS. The open-source alternative to ElevenLabs.
 
 **Best for:** Free voice cloning, local/private generation, zero-cost batch production
-**API:** Local REST API at `http://localhost:8000`
-**Pricing:** Free (MIT license). Runs entirely on your machine.
+**API:** Local REST API at `http://localhost:17493`
+**Pricing:** Free (MIT source, GPL-3.0 installers). Runs entirely on your machine.
 **Stack:** Tauri (Rust) + React + FastAPI (Python)
 
 **Capabilities:**
 - Voice cloning from short audio samples via Qwen3-TTS
-- Multi-language support (English, Chinese, more planned)
+- 23 languages
 - Multi-track timeline editor for composing conversations
 - 4-5x faster inference on Apple Silicon via MLX Metal acceleration
 - Local REST API for programmatic generation
@@ -379,7 +361,7 @@ Free, local-first voice synthesis studio powered by Qwen3-TTS. The open-source a
 
 **API example:**
 ```bash
-curl -X POST http://localhost:8000/generate \
+curl -X POST http://localhost:17493/generate \
   -H "Content-Type: application/json" \
   -d '{"text": "Stop wasting hours on manual reporting.", "profile_id": "abc123", "language": "en"}'
 ```
@@ -398,12 +380,10 @@ cd voicebox && make setup && make dev
 
 | Tool | Best For | Differentiator | API |
 |------|----------|---------------|-----|
-| **PlayHT** | Large voice library, low latency | 900+ voices, <300ms latency, ultra-realistic | [play.ht](https://play.ht/) |
-| **Resemble AI** | Enterprise voice cloning | On-premise deployment, real-time speech-to-speech | [resemble.ai](https://www.resemble.ai/) |
 | **WellSaid Labs** | Ethical, commercial-safe voices | Voices from compensated actors, safe for commercial use | [wellsaid.io](https://www.wellsaid.io/) |
-| **Fish Audio** | Budget-friendly, emotion control | ~50-70% cheaper than ElevenLabs, emotion tags | [fish.audio](https://fish.audio/) |
+| **Fish Audio** | Budget-friendly, emotion control | ~$0.015/1K chars, 68 languages, emotion tags | [fish.audio](https://fish.audio/) |
 | **Murf AI** | Non-technical teams | Browser-based studio, 200+ voices | [murf.ai](https://murf.ai/) |
-| **Google Cloud TTS** | Google ecosystem, scale | 220+ voices, 40+ languages, enterprise SLAs | [Google TTS](https://cloud.google.com/text-to-speech) |
+| **Google Cloud TTS** | Google ecosystem, scale | 380+ voices, 75+ languages, enterprise SLAs | [Google TTS](https://cloud.google.com/text-to-speech) |
 | **Amazon Polly** | AWS ecosystem, cost | Neural voices, SSML control, cheap at volume | [Amazon Polly](https://aws.amazon.com/polly/) |
 
 ---
@@ -412,12 +392,11 @@ cd voicebox && make setup && make dev
 
 | Tool | Quality | Cloning | Languages | Latency | Price/1K chars |
 |------|---------|---------|-----------|---------|----------------|
-| **ElevenLabs** | Best | Yes (instant + pro) | 29+ | ~200ms | $0.12-0.30 |
-| **Cartesia Sonic** | Very good | No | 15+ | ~40ms | ~$0.03/min |
-| **PlayHT** | Very good | Yes | 140+ | <300ms | ~$0.10-0.20 |
-| **Fish Audio** | Good | Yes | 13+ | ~200ms | ~$0.05-0.10 |
+| **ElevenLabs** | Best | Yes (instant + pro) | 90+ | ~100ms (Turbo) | $0.04-0.08 |
+| **Cartesia Sonic** | Very good | Yes | 44 | ~40ms | ~$0.03-0.05/min |
+| **Fish Audio** | Good | Yes | 68 | ~200ms | ~$0.015 |
 | **WellSaid** | Very good | No (actor voices) | English | ~300ms | Custom pricing |
-| **Voicebox** | Good | Yes (local) | 2+ | Local | Free (open source) |
+| **Voicebox** | Good | Yes (local) | 23 | Local | Free (open source) |
 
 ### Choosing a Voice Tool
 
@@ -425,15 +404,13 @@ cd voicebox && make setup && make dev
 Need voiceover for ads?
 ├── Need to clone a specific brand voice?
 │   ├── Best quality → ElevenLabs
-│   ├── Enterprise/on-premise → Resemble AI
-│   └── Budget-friendly → Fish Audio, PlayHT
+│   └── Budget-friendly → Fish Audio
 ├── Need multilingual (same ad, many languages)?
-│   ├── Most languages → PlayHT (140+)
-│   └── Best quality → ElevenLabs (29+)
+│   └── ElevenLabs (90+), Fish Audio (68)
 ├── Need free / open source / local?
 │   └── Voicebox (MIT, runs on your machine)
 ├── Need cheap, fast, good-enough?
-│   └── OpenAI Realtime (`gpt-realtime-2.1-mini`)
+│   └── Fish Audio (~$0.015/1K chars)
 ├── Need commercially-safe licensing?
 │   └── WellSaid Labs (actor-compensated voices)
 └── Need real-time/interactive?
@@ -444,10 +421,10 @@ Need voiceover for ads?
 
 ```
 1. Write ad script (use ad-creative skill for copy)
-2. Generate voiceover with ElevenLabs/OpenAI Realtime
+2. Generate voiceover with ElevenLabs/Cartesia
 3. Generate or render video:
    a. Silent video from Runway/Remotion → layer voice track
-   b. Or use Veo/Seedance with native audio (skip separate VO)
+   b. Or use Gemini Omni/Seedance with native audio (skip separate VO)
 4. Combine with ffmpeg if layering separately:
    ffmpeg -i video.mp4 -i voiceover.mp3 -c:v copy -c:a aac output.mp4
 5. Generate variations (different scripts, voices, or languages)
@@ -552,9 +529,9 @@ Need video ads?
 ├── Templated, data-driven (same structure, different data)
 │   └── Use Remotion
 ├── Unique creative from prompts (exploratory)
-│   ├── Need dialogue/voiceover? → Veo 3.1, Kling 2.6, Seedance 2.0
+│   ├── Need dialogue/voiceover? → Gemini Omni, Kling 2.6, Seedance 2.0
 │   ├── Need consistency across scenes? → Runway Gen-4
-│   ├── Need vertical social video? → Veo 3.1 (native 9:16)
+│   ├── Need vertical social video? → Gemini Omni (native 9:16)
 │   ├── Need high volume at low cost? → Seedance 2.0
 │   └── Need cinematic camera work? → Higgsfield, Kling
 └── Both → Use AI gen for hero creative, Remotion for variations
@@ -574,13 +551,13 @@ Need image ads?
 | 100 static images | Nano Banana 3 / Pro | ~$3-24 |
 | 100 static images | Flux Dev | ~$1-2 |
 | 100 static images | Ideogram API | ~$6 |
-| 100 × 15-sec videos | Veo 3.1 Fast | ~$225 |
+| 100 × 15-sec videos | Gemini Omni 1.2 Flash (720p) | ~$105 |
 | 100 × 15-sec videos | Remotion (templated) | ~$0 (self-hosted render) |
-| 10 hero videos + 90 templated | Veo + Remotion | ~$22 + render time |
+| 10 hero videos + 90 templated | Gemini Omni + Remotion | ~$10 + render time |
 
 ### Recommended Workflow for Scaled Ad Production
 
-1. **Generate hero creative** with AI (Nano Banana, Flux, Veo) — high-quality, exploratory
+1. **Generate hero creative** with AI (Nano Banana, Flux, Gemini Omni) — high-quality, exploratory
 2. **Build templates** in Remotion based on winning creative patterns
 3. **Batch produce variations** with Remotion using data (products, headlines, CTAs)
 4. **Iterate** — use AI tools for new angles, Remotion for scale
