@@ -10,9 +10,9 @@ Reference for using AI image generators, video generators, and code-based video 
 |------|---------------|----------|
 | Static ad images (banners, social) | Image generation | Nano Banana Pro, Flux, Ideogram |
 | Ad images with text overlays | Image generation (text-capable) | Ideogram, Nano Banana Pro |
-| Short video ads (6-30 sec) | Video generation | Veo, Kling, Runway, Sora, Seedance |
-| Video ads with voiceover | Video gen + voice | Veo/Sora (native), or Runway + ElevenLabs |
-| Voiceover tracks for ads | Voice generation | ElevenLabs, OpenAI TTS, Cartesia |
+| Short video ads (6-30 sec) | Video generation | Veo, Kling, Runway, Seedance |
+| Video ads with voiceover | Video gen + voice | Veo (native), or Runway + ElevenLabs |
+| Voiceover tracks for ads | Voice generation | ElevenLabs, OpenAI Realtime, Cartesia |
 | Multi-language ad versions | Voice generation | ElevenLabs, PlayHT |
 | Brand voice cloning | Voice generation | ElevenLabs, Resemble AI |
 | Product mockups and variations | Image generation + references | Flux (multi-image reference) |
@@ -30,7 +30,7 @@ Google DeepMind's image generation model, available through the Gemini API.
 
 **Best for:** High-quality ad images, product visuals, text rendering
 **API:** Gemini API (Google AI Studio, Vertex AI)
-**Pricing:** ~$0.04/image (Gemini 2.5 Flash Image), ~$0.24/4K image (Nano Banana Pro)
+**Pricing:** ~$0.034/1K image (Nano Banana 3), ~$0.24/4K image (Nano Banana Pro)
 
 **Strengths:**
 - Strong text rendering in images (logos, headlines)
@@ -47,7 +47,7 @@ Google DeepMind's image generation model, available through the Gemini API.
 **API example:**
 ```bash
 # Using the Gemini API for image generation
-curl -X POST "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent" \
+curl -X POST "https://generativelanguage.googleapis.com/v1beta/models/gemini-nano-banana-3:generateContent" \
   -H "Content-Type: application/json" \
   -H "x-goog-api-key: $GEMINI_API_KEY" \
   -d '{
@@ -120,7 +120,7 @@ Specialized in typography and text rendering within images.
 
 | Tool | Best For | API Status | Notes |
 |------|----------|------------|-------|
-| **DALL-E 3** (OpenAI) | General image generation | Official API | Integrated with ChatGPT, good text rendering |
+| **GPT-Image-2.6** (OpenAI) | General image generation | Official API | `gpt-image-2.6-sunburst` (detailed work), `gpt-image-2.6-flare` (fast iteration) |
 | **Midjourney** | Artistic, high-aesthetic images | No official public API | Discord-based; unofficial APIs exist but risk bans |
 | **Stable Diffusion** | Self-hosted, customizable | Open source | Best for teams with GPU infrastructure |
 
@@ -198,36 +198,13 @@ Video generation and editing platform with strong controllability.
 
 ---
 
-### Sora 2 (OpenAI)
-
-OpenAI's video generation model with synchronized audio.
-
-**Best for:** High-fidelity video with dialogue and sound
-**API:** OpenAI API
-**Pricing:** Free tier available; Pro from $0.10-0.50/sec depending on resolution
-
-**Capabilities:**
-- Up to 60 seconds with synchronized audio
-- Dialogue, sound effects, and ambient audio
-- sora-2 (fast) and sora-2-pro (quality) variants
-- Text-to-video and image-to-video
-
-**Ad creative use cases:**
-- Video testimonials and talking-head style ads
-- Product demo videos with narration
-- Narrative brand videos
-
-**Docs:** [OpenAI Video Generation](https://platform.openai.com/docs/guides/video-generation)
-
----
-
 ### Seedance 2.0 (ByteDance)
 
 ByteDance's video generation model with simultaneous audio-visual generation and multimodal inputs.
 
 **Best for:** Fast, affordable video ads with native audio, multimodal reference inputs
 **API:** BytePlus (official), Replicate, WaveSpeedAI, fal.ai (third-party); OpenAI-compatible API format
-**Pricing:** ~$0.10-0.80/min depending on resolution (estimated 10-100x cheaper than Sora 2 per clip)
+**Pricing:** ~$0.10-0.80/min depending on resolution
 
 **Capabilities:**
 - Up to 20 seconds at up to 2K resolution
@@ -274,7 +251,6 @@ Full-stack video creation platform with cinematic camera controls.
 | **Veo 3.1** | 60 sec | Native | 1080p/4K | Gemini | Vertical social video |
 | **Kling 2.6** | 3 min | Native | 1080p | Third-party | Longer cinematic |
 | **Runway Gen-4** | 10 sec | No | 1080p | Official | Controlled, consistent |
-| **Sora 2** | 60 sec | Native | 1080p | Official | Dialogue-heavy |
 | **Seedance 2.0** | 20 sec | Native | 2K | Official + third-party | Affordable high-volume |
 | **Higgsfield** | Varies | Yes | 1080p | Web-based | Social, mobile-first |
 
@@ -286,7 +262,7 @@ For layering realistic voiceovers onto video ads, adding narration to product de
 
 ### When to Use Voice Tools
 
-Many video generators (Veo, Kling, Sora, Seedance) now include native audio. Use standalone voice tools when you need:
+Many video generators (Veo, Kling, Seedance) now include native audio. Use standalone voice tools when you need:
 
 - **Voiceover on silent video** — Runway Gen-4 and Remotion produce silent output
 - **Brand voice consistency** — Clone a specific voice for all ads
@@ -333,27 +309,24 @@ curl -X POST "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}" \
 
 ---
 
-### OpenAI TTS
+### OpenAI Realtime
 
-Simple, affordable text-to-speech built into the OpenAI API.
+Speech output from the OpenAI Realtime API. Replaces OpenAI TTS: `gpt-4o-mini-tts`, `tts-1` and `tts-1-hd` shut down on January 6, 2027.
 
-**Best for:** Quick voiceovers, cost-effective at scale, simple integration
-**API:** OpenAI API (same SDK as GPT/DALL-E)
-**Pricing:** $15/million chars (standard), $30/million chars (HD); ~$0.015/min with gpt-4o-mini-tts
+**Best for:** Draft voiceovers, interactive voice
+**API:** OpenAI Realtime API with `gpt-realtime-2.1-mini` (WebRTC or WebSocket, not `/v1/audio/speech`)
+**Pricing:** Per million tokens: audio $10 in, $20 out; text $0.60 in, $2.40 out
 
 **Capabilities:**
-- 13 built-in voices (no custom cloning)
-- Multiple languages
+- 10 built-in voices (`marin` and `cedar` recommended)
 - Real-time streaming
-- HD quality option
-- Simple API — same SDK you already use for GPT
+- Conversational model: check the audio against the script, exact wording is not guaranteed
 
 **Ad creative use cases:**
-- Fast, cheap voiceover for draft/test ad versions
-- High-volume narration at low cost
+- Voiceover for draft/test ad versions
 - Prototype ad audio before investing in premium voice
 
-**Docs:** [OpenAI TTS](https://platform.openai.com/docs/guides/text-to-speech)
+**Docs:** [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime-conversations)
 
 ---
 
@@ -440,7 +413,6 @@ cd voicebox && make setup && make dev
 | Tool | Quality | Cloning | Languages | Latency | Price/1K chars |
 |------|---------|---------|-----------|---------|----------------|
 | **ElevenLabs** | Best | Yes (instant + pro) | 29+ | ~200ms | $0.12-0.30 |
-| **OpenAI TTS** | Good | No | 13+ | ~300ms | $0.015-0.030 |
 | **Cartesia Sonic** | Very good | No | 15+ | ~40ms | ~$0.03/min |
 | **PlayHT** | Very good | Yes | 140+ | <300ms | ~$0.10-0.20 |
 | **Fish Audio** | Good | Yes | 13+ | ~200ms | ~$0.05-0.10 |
@@ -461,7 +433,7 @@ Need voiceover for ads?
 ├── Need free / open source / local?
 │   └── Voicebox (MIT, runs on your machine)
 ├── Need cheap, fast, good-enough?
-│   └── OpenAI TTS ($0.015/min)
+│   └── OpenAI Realtime (`gpt-realtime-2.1-mini`)
 ├── Need commercially-safe licensing?
 │   └── WellSaid Labs (actor-compensated voices)
 └── Need real-time/interactive?
@@ -472,10 +444,10 @@ Need voiceover for ads?
 
 ```
 1. Write ad script (use ad-creative skill for copy)
-2. Generate voiceover with ElevenLabs/OpenAI TTS
+2. Generate voiceover with ElevenLabs/OpenAI Realtime
 3. Generate or render video:
    a. Silent video from Runway/Remotion → layer voice track
-   b. Or use Veo/Sora/Seedance with native audio (skip separate VO)
+   b. Or use Veo/Seedance with native audio (skip separate VO)
 4. Combine with ffmpeg if layering separately:
    ffmpeg -i video.mp4 -i voiceover.mp3 -c:v copy -c:a aac output.mp4
 5. Generate variations (different scripts, voices, or languages)
@@ -580,7 +552,7 @@ Need video ads?
 ├── Templated, data-driven (same structure, different data)
 │   └── Use Remotion
 ├── Unique creative from prompts (exploratory)
-│   ├── Need dialogue/voiceover? → Sora 2, Veo 3.1, Kling 2.6, Seedance 2.0
+│   ├── Need dialogue/voiceover? → Veo 3.1, Kling 2.6, Seedance 2.0
 │   ├── Need consistency across scenes? → Runway Gen-4
 │   ├── Need vertical social video? → Veo 3.1 (native 9:16)
 │   ├── Need high volume at low cost? → Seedance 2.0
@@ -592,14 +564,14 @@ Need image ads?
 ├── Need product consistency across variations? → Flux (multi-ref)
 ├── Need quick iterations on existing images? → Nano Banana Pro
 ├── Need highest visual quality? → Flux Pro, Midjourney
-└── Need high volume at low cost? → Flux Klein, Nano Banana
+└── Need high volume at low cost? → Flux Klein, Nano Banana 3
 ```
 
 ### Cost Comparison for 100 Ad Variations
 
 | Approach | Tool | Approximate Cost |
 |----------|------|-----------------|
-| 100 static images | Nano Banana Pro | ~$4-24 |
+| 100 static images | Nano Banana 3 / Pro | ~$3-24 |
 | 100 static images | Flux Dev | ~$1-2 |
 | 100 static images | Ideogram API | ~$6 |
 | 100 × 15-sec videos | Veo 3.1 Fast | ~$225 |
