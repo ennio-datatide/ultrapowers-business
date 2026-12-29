@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://datatide.io/ultrapowers"><strong>Documentation</strong></a> ·
-  <a href="https://github.com/ennio-datatide/ultrapowers-business"><strong>GitHub</strong></a>
+  <a href="https://github.com/ennio-datatide/ultrapowers-business"><strong>GitHub</strong></a> ·
   <a href="https://github.com/ennio-datatide/ultrapowers-business/issues"><strong>Issues</strong></a>
 </p>
 
