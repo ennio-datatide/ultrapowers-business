@@ -85,6 +85,8 @@ Account
 
 ### Naming Conventions
 
+A campaign plan names each campaign this way:
+
 ```
 [Platform]_[Objective]_[Audience]_[Offer]_[Date]
 

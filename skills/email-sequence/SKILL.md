@@ -184,6 +184,8 @@ Key emails:
 4. **CTA**: What to do next
 5. **Sign-off**: Human, warm close
 
+Every version of every email has all five. One email still asks for one thing. If it asks for feedback, the value is what the reader gets for answering, such as help with the step that stopped them, and not a second task.
+
 ### Formatting
 - Short paragraphs (1-3 sentences)
 - White space between sections
@@ -210,7 +212,7 @@ Key emails:
 
 - The price, the closing date and the refund stay at normal size. Keep also what the law asks for in a marketing email, such as who sends it, a postal address in the US and Canada (Canada also wants a phone, email or website), and a way to unsubscribe, and any disclosure beside a quote. The rest lives on the page.
 - The email after a sign-up gives the link, the date with its time zone, the calendar file and anything to prepare. It doesn't retell the page.
-- A story has something that happened, with a detail only somebody who was there would know. Use only details they gave you, and ask for one that's missing. Cross to the offer in one sentence, and stop.
+- A story has something that happened, with a detail only somebody who was there would know. Use only what they told you: no thought, feeling or praise added in their name. Ask for a missing detail. When the story ends, the very next sentence is the offer: no lesson, no advice and no comparison between the two. Then stop.
 
 *Opinion, from reading about 50 emails that other sellers send and cutting our own. Theirs were mostly longer. Nothing here shows which length sells more.*
 
@@ -225,6 +227,8 @@ Key emails:
 ---
 
 ## Output Format
+
+Start with a line called **What I assumed**. In the emails, a product feature, number or refund term that they didn't give goes in [brackets] for them to fill in.
 
 ### Sequence Overview
 ```
