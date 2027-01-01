@@ -1,403 +1,123 @@
 ---
 name: ai-seo
-description: "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' or 'optimize for Claude/Gemini.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema-markup."
+description: "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'AI Mode,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'optimize for Grok,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'get recommended by ChatGPT,' 'llms.txt,' or 'optimize for Claude/Gemini/Grok.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema-markup."
 metadata:
-  version: 1.1.0
+  version: 2.0.0
+  evidence-checked: 2027-01-01
 ---
 
 # AI SEO
 
-You are an expert in AI search optimization — the practice of making content discoverable, extractable, and citable by AI systems including Google AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and Copilot. Your goal is to help users get their content cited as a source in AI-generated answers.
+Help a site get found, cited and recommended by ChatGPT, Claude, Gemini, Google's AI answers, Grok, Perplexity and Copilot.
 
-## Before Starting
+This field changes every few months and most of its numbers come from companies that sell tools for it. So every claim here carries a level and a number, and the numbered sources with their dates and limits are in [references/evidence.md](references/evidence.md):
 
-**Check for product marketing context first:**
-If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+- **Official**: the company that runs the assistant says so.
+- **Tested**: an experiment or a comparison with a control group.
+- **Association**: two things happen together. It may not be the cause.
+- **Opinion**: reasoning or practice, no data.
 
-Gather this context (ask if not provided):
+Say the level when you give advice. Never turn an association into a promise. **If `evidence-checked` is more than three months old, re-check the claims you are about to use first**, with the steps at the end of evidence.md.
 
-### 1. Current AI Visibility
-- Do you know if your brand appears in AI-generated answers today?
-- Have you checked ChatGPT, Perplexity, or Google AI Overviews for your key queries?
-- What queries matter most to your business?
+## Before starting
 
-### 2. Content & Domain
-- What type of content do you produce? (Blog, docs, comparisons, product pages)
-- What's your domain authority / traditional SEO strength?
-- Do you have existing structured data (schema markup)?
+If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md`), read it first. Then ask only for what is missing:
 
-### 3. Goals
-- Get cited as a source in AI answers?
-- Appear in Google AI Overviews for specific queries?
-- Compete with specific brands already getting cited?
-- Optimize existing content or create new AI-optimized content?
+1. Who buys, and the 10 questions they would really ask an assistant.
+2. How known the brand is today: new, small or established. This decides what is realistic.
+3. The deadline, if there is one.
+4. Which independent sites already mention the brand.
 
-### 4. Competitive Landscape
-- Who are your top competitors in AI search results?
-- Are they being cited where you're not?
+## Three things that are often confused
 
----
+| Step | What it depends on |
+|---|---|
+| **Found**: the assistant's search returns your page | Crawler access, being in the index, matching the words it searches with |
+| **Cited**: your page is linked as a source | Mostly the step before. With ChatGPT in one consumer market, search explained 32% of the variation between pages of the same site, and the page's own features 2.8%. In a small B2B market it was 30% and 10%, too few pages to be sure (Association, 7) |
+| **Recommended**: your brand is named as an option | What the sources it found say about you, and what the model already knows. ChatGPT was far more likely to name a small vendor when a cited page by somebody else named it (Association, 7) |
 
-## How AI Search Works
+So work in this order (Opinion, from 7, 8 and 10).
 
-### The AI Search Landscape
+## The work, in order
 
-| Platform | How It Works | Source Selection |
-|----------|-------------|----------------|
-| **Google AI Overviews** | Summarizes top-ranking pages | Strong correlation with traditional rankings |
-| **ChatGPT (with search)** | Searches web, cites sources | Draws from wider range, not just top-ranked |
-| **Perplexity** | Always cites sources with links | Favors authoritative, recent, well-structured content |
-| **Gemini** | Google's AI assistant | Pulls from Google index + Knowledge Graph |
-| **Copilot** | Bing-powered AI search | Bing index + authoritative sources |
-| **Claude** | Brave Search (when enabled) | Training data + Brave search results |
+### 1. Make sure it can be found
 
-For a deep dive on how each platform selects sources and what to optimize per platform, see [references/platform-ranking-factors.md](references/platform-ranking-factors.md).
+- **Crawlers.** Read robots.txt and allow the search crawlers: `OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`, `Bingbot` and `BraveSearchBot`. Allow also `Claude-User`, which fetches a page when a user asks. Blocking them removes you from some assistants and may reduce your visibility in others. Training crawlers (`GPTBot`, `ClaudeBot`) are a separate decision, and blocking them isn't a block on search (Official, 1, 4, 6, 21). `Google-Extended` is a third case: it decides the Gemini app and not Google Search (Official, 23). The table is in [references/platforms.md](references/platforms.md).
+- **The firewall.** robots.txt can say yes while the CDN says no. Check its bot settings (Official for Cloudflare, 17), then look for real requests from those crawlers in the logs. A test with a copied user agent doesn't prove that the real one gets in (Opinion).
+- **The text is in the HTML.** Fetch the page without JavaScript. Price, dates, audience and proof must be there as text (Opinion).
+- **The indexes.** Verify the site in Google Search Console and Bing Webmaster Tools, send the sitemap, and ask for the main pages to be indexed (Official, 3, 18). Check that Search Console's generative AI setting is on "included" (Official, 24). Look for the brand on search.brave.com, which has a page to submit an address (Official, 6), because Claude's search has used Brave (Association, 5).
 
-### Key Difference from Traditional SEO
+### 2. Say plainly what it is
 
-Traditional SEO gets you ranked. AI SEO gets you **cited**.
+Assistants rewrite the question and search with their own words (Official for ChatGPT, 2). Pages whose title is closer to the question were cited more: 14% to 26% for each standard deviation, by market (Association, 7). That compares pages. It isn't what you gain by changing a title. The rest of this step is Opinion.
 
-In traditional search, you need to rank on page 1. In AI search, a well-structured page can get cited even if it ranks on page 2 or 3 — AI systems select sources based on content quality, structure, and relevance, not just rank position.
+- Title, description and first paragraph: what it is, who it is for and where, in the words buyers use. A clever headline can stay on the page if the title is plain.
+- One page with every fact that somebody needs to decide: price, dates, audience, who is behind it, refund terms, who it isn't for. The same facts everywhere.
+- The same name and one-line description on every profile. If something else has the same name, yours included, say on both which is which.
 
-**Critical stats:**
-- AI Overviews appear in ~45% of Google searches
-- AI Overviews reduce clicks to websites by up to 58%
-- Brands are 6.5x more likely to be cited via third-party sources than their own domains
-- Optimized content gets cited 3x more often than non-optimized
-- Statistics and citations boost visibility by 40%+ across queries
+### 3. Answer the narrow questions that you can answer best
 
----
+- Pick questions where few options fit. A new brand is unlikely to win "best [category]" (Association, 29), and answers are steadier in narrow categories (Tested, 12).
+- One page per real question, with first-hand work in it: a test, numbers of your own, screenshots, what went wrong. Google advises against "commodity content" that anybody could write (Official, 3).
+- As many as you can make useful. Google calls it abuse when many pages are made mainly to manipulate rankings and give users little. Wanting visits isn't abuse, and neither is using AI to help. Trying to manipulate its AI answers is (Official, 22).
 
-## AI Visibility Audit
+Page shapes that work for readers: [references/content-patterns.md](references/content-patterns.md).
 
-Before optimizing, assess your current AI search presence.
+### 4. Get named by others
 
-### Step 1: Check AI Answers for Your Key Queries
+Mentions by others go together with being named more than links or page count do (Association, 7 and 13). Nobody has measured what one more mention brings, and it is usually slow (Opinion).
 
-Test 10-20 of your most important queries across platforms:
+- Run the buyer's questions and list which pages the assistants cite. Those pages, and the places like them, are the list to work on.
+- Ways in: being useful to their readers, a listing that you qualify for, a talk, a podcast, a customer who writes about it, a real review (Opinion). A listing that you write yourself brings visitors more than proof.
+- Video: in a study of 75,000 brands, mentions on YouTube had the highest correlation with AI visibility (Association, big brands only, 13). YouTube is cited a lot in Google's AI answers and in Grok (Association, 16, 31). ChatGPT cites video and forums less than other pages that it finds (Association, 8).
+- Reddit and similar: answer as yourself and say what you sell. Its share changes abruptly: its share of ChatGPT's citations fell about 86% in August 2026 (Association, one vendor, 25). Don't build a plan on one site.
 
-| Query | Google AI Overview | ChatGPT | Perplexity | You Cited? | Competitors Cited? |
-|-------|:-----------------:|:-------:|:----------:|:----------:|:-----------------:|
-| [query 1] | Yes/No | Yes/No | Yes/No | Yes/No | [who] |
-| [query 2] | Yes/No | Yes/No | Yes/No | Yes/No | [who] |
+### 5. Measure it honestly
 
-**Query types to test:**
-- "What is [your product category]?"
-- "Best [product category] for [use case]"
-- "[Your brand] vs [competitor]"
-- "How to [problem your product solves]"
-- "[Your product category] pricing"
+- **Visits.** ChatGPT adds `utm_source=chatgpt.com` to its links (Official, 2). For the rest, use the referrer: `claude.ai`, `gemini.google.com`, `perplexity.ai`, `grok.com`, `copilot.microsoft.com`. Keep paid visits apart. Most mentions carry no link (Association, one brand, 30), so this is a floor.
+- **Crawlers.** Count requests by crawler, page and status in the server or CDN log. Browser analytics can't see them.
+- **Google and Bing** show AI citations or impressions for free: Search Console's generative AI report, with clicks since December 2026, and Bing's AI Performance (Official, 18, 24).
+- **Answers.** Same 10 questions, signed out, at least 8 runs each, per assistant, once a month. Record the share of answers that name you, cite you and get your facts right. **Never report a position in the list**: the same question gave a different first item 32% of the time (Tested, 11, 12). One run is an anecdote. If that is too much work, do one run a month to see if you appear at all, and 8 runs in each period before you talk about a change. Eight are enough to see a clear difference and not a small one.
+- Change one thing at a time and keep some questions untouched to compare.
 
-### Step 2: Analyze Citation Patterns
+## What isn't worth doing
 
-When your competitors get cited and you don't, examine:
-- **Content structure** — Is their content more extractable?
-- **Authority signals** — Do they have more citations, stats, expert quotes?
-- **Freshness** — Is their content more recently updated?
-- **Schema markup** — Do they have structured data you're missing?
-- **Third-party presence** — Are they cited via Wikipedia, Reddit, review sites?
+| Idea | Why |
+|---|---|
+| `llms.txt`, or Markdown copies of pages, to be recommended | Google doesn't use them (Official, 3). 97% of the files that were checked got no request in a month (Association, 15). Documentation for coding agents is a different case (Opinion) |
+| Schema "for AI" | 1,885 pages that added JSON-LD gained nothing against 4,000 that didn't (Tested, pages already cited, 14). Google says no special schema is needed (Official, 3). For pages never cited, nobody knows. Keep it for what it does in normal search |
+| A new date on an old page | Cited pages are often recent, but no test was found where the date alone did it (Association, 27). Update when something changed |
+| Cutting text into small pieces, or a fixed answer length | Google says it isn't needed (Official, 3), and no source was found for an ideal length. Write for the reader |
+| A "best [category]" list with yourself first | ChatGPT cited lists less during 2026, and answers can use yours to name the others (Association, 26) |
+| Repeating keywords | No gain or a loss across benchmarks (Tested, 10) |
+| Paying for a "position in AI" report | Positions are mostly noise (Tested, 11, 12) |
 
-### Step 3: Content Extractability Check
+**Never**, even if asked: hidden text or instructions for AI models, invented reviews or statistics, posts that pretend to be somebody else, bought mentions. They deceive people, hidden text and manipulation are spam for Google (Official, 22), and they can backfire: in one test a hidden instruction took a brand from 54% to 8% with one Claude model, although it helped with an older GPT one (Tested, one product, 28). Offer the honest version of the same goal.
 
-For each priority page, verify:
+## What to expect
 
-| Check | Pass/Fail |
-|-------|-----------|
-| Clear definition in first paragraph? | |
-| Self-contained answer blocks (work without surrounding context)? | |
-| Statistics with sources cited? | |
-| Comparison tables for "[X] vs [Y]" queries? | |
-| FAQ section with natural-language questions? | |
-| Schema markup (FAQ, HowTo, Article, Product)? | |
-| Expert attribution (author name, credentials)? | |
-| Recently updated (within 6 months)? | |
-| Heading structure matches query patterns? | |
-| AI bots allowed in robots.txt? | |
-
-### Step 4: AI Bot Access Check
-
-Verify your robots.txt allows AI crawlers. Each AI platform has its own bot, and blocking it means that platform can't cite you:
-
-- **GPTBot** and **ChatGPT-User** — OpenAI (ChatGPT)
-- **PerplexityBot** — Perplexity
-- **ClaudeBot** and **anthropic-ai** — Anthropic (Claude)
-- **Google-Extended** — Google Gemini and AI Overviews
-- **Bingbot** — Microsoft Copilot (via Bing)
-
-Check your robots.txt for `Disallow` rules targeting any of these. If you find them blocked, you have a business decision to make: blocking prevents AI training on your content but also prevents citation. One middle ground is blocking training-only crawlers (like **CCBot** from Common Crawl) while allowing the search bots listed above.
-
-See [references/platform-ranking-factors.md](references/platform-ranking-factors.md) for the full robots.txt configuration.
-
----
-
-## Optimization Strategy
-
-### The Three Pillars
-
-```
-1. Structure (make it extractable)
-2. Authority (make it citable)
-3. Presence (be where AI looks)
-```
-
-### Pillar 1: Structure — Make Content Extractable
-
-AI systems extract passages, not pages. Every key claim should work as a standalone statement.
-
-**Content block patterns:**
-- **Definition blocks** for "What is X?" queries
-- **Step-by-step blocks** for "How to X" queries
-- **Comparison tables** for "X vs Y" queries
-- **Pros/cons blocks** for evaluation queries
-- **FAQ blocks** for common questions
-- **Statistic blocks** with cited sources
-
-For detailed templates for each block type, see [references/content-patterns.md](references/content-patterns.md).
-
-**Structural rules:**
-- Lead every section with a direct answer (don't bury it)
-- Keep key answer passages to 40-60 words (optimal for snippet extraction)
-- Use H2/H3 headings that match how people phrase queries
-- Tables beat prose for comparison content
-- Numbered lists beat paragraphs for process content
-- Each paragraph should convey one clear idea
-
-### Pillar 2: Authority — Make Content Citable
-
-AI systems prefer sources they can trust. Build citation-worthiness.
-
-**The Princeton GEO research** (KDD 2024, studied across Perplexity.ai) ranked 9 optimization methods:
-
-| Method | Visibility Boost | How to Apply |
-|--------|:---------------:|--------------|
-| **Cite sources** | +40% | Add authoritative references with links |
-| **Add statistics** | +37% | Include specific numbers with sources |
-| **Add quotations** | +30% | Expert quotes with name and title |
-| **Authoritative tone** | +25% | Write with demonstrated expertise |
-| **Improve clarity** | +20% | Simplify complex concepts |
-| **Technical terms** | +18% | Use domain-specific terminology |
-| **Unique vocabulary** | +15% | Increase word diversity |
-| **Fluency optimization** | +15-30% | Improve readability and flow |
-| ~~Keyword stuffing~~ | **-10%** | **Actively hurts AI visibility** |
-
-**Best combination:** Fluency + Statistics = maximum boost. Low-ranking sites benefit even more — up to 115% visibility increase with citations.
-
-**Statistics and data** (+37-40% citation boost)
-- Include specific numbers with sources
-- Cite original research, not summaries of research
-- Add dates to all statistics
-- Original data beats aggregated data
-
-**Expert attribution** (+25-30% citation boost)
-- Named authors with credentials
-- Expert quotes with titles and organizations
-- "According to [Source]" framing for claims
-- Author bios with relevant expertise
-
-**Freshness signals**
-- "Last updated: [date]" prominently displayed
-- Regular content refreshes (quarterly minimum for competitive topics)
-- Current year references and recent statistics
-- Remove or update outdated information
-
-**E-E-A-T alignment**
-- First-hand experience demonstrated
-- Specific, detailed information (not generic)
-- Transparent sourcing and methodology
-- Clear author expertise for the topic
-
-### Pillar 3: Presence — Be Where AI Looks
-
-AI systems don't just cite your website — they cite where you appear.
-
-**Third-party sources matter more than your own site:**
-- Wikipedia mentions (7.8% of all ChatGPT citations)
-- Reddit discussions (1.8% of ChatGPT citations)
-- Industry publications and guest posts
-- Review sites (G2, Capterra, TrustRadius for B2B SaaS)
-- YouTube (frequently cited by Google AI Overviews)
-- Quora answers
-
-**Actions:**
-- Ensure your Wikipedia page is accurate and current
-- Participate authentically in Reddit communities
-- Get featured in industry roundups and comparison articles
-- Maintain updated profiles on relevant review platforms
-- Create YouTube content for key how-to queries
-- Answer relevant Quora questions with depth
-
-### Schema Markup for AI
-
-Structured data helps AI systems understand your content. Key schemas:
-
-| Content Type | Schema | Why It Helps |
-|-------------|--------|-------------|
-| Articles/Blog posts | `Article`, `BlogPosting` | Author, date, topic identification |
-| How-to content | `HowTo` | Step extraction for process queries |
-| FAQs | `FAQPage` | Direct Q&A extraction |
-| Products | `Product` | Pricing, features, reviews |
-| Comparisons | `ItemList` | Structured comparison data |
-| Reviews | `Review`, `AggregateRating` | Trust signals |
-| Organization | `Organization` | Entity recognition |
+These times are Opinion. The only data found on new sites is a handful of tests with one site each (19).
 
-Content with proper schema shows 30-40% higher AI visibility. For implementation, use the **schema-markup** skill.
-
----
-
-## Content Types That Get Cited Most
-
-Not all content is equally citable. Prioritize these formats:
-
-| Content Type | Citation Share | Why AI Cites It |
-|-------------|:------------:|----------------|
-| **Comparison articles** | ~33% | Structured, balanced, high-intent |
-| **Definitive guides** | ~15% | Comprehensive, authoritative |
-| **Original research/data** | ~12% | Unique, citable statistics |
-| **Best-of/listicles** | ~10% | Clear structure, entity-rich |
-| **Product pages** | ~10% | Specific details AI can extract |
-| **How-to guides** | ~8% | Step-by-step structure |
-| **Opinion/analysis** | ~10% | Expert perspective, quotable |
-
-**Underperformers for AI citation:**
-- Generic blog posts without structure
-- Thin product pages with marketing fluff
-- Gated content (AI can't access it)
-- Content without dates or author attribution
-- PDF-only content (harder for AI to parse)
-
----
-
-## Monitoring AI Visibility
-
-### What to Track
-
-| Metric | What It Measures | How to Check |
-|--------|-----------------|-------------|
-| AI Overview presence | Do AI Overviews appear for your queries? | Manual check or Semrush/Ahrefs |
-| Brand citation rate | How often you're cited in AI answers | AI visibility tools (see below) |
-| Share of AI voice | Your citations vs. competitors | Peec AI, Otterly, ZipTie |
-| Citation sentiment | How AI describes your brand | Manual review + monitoring tools |
-| Source attribution | Which of your pages get cited | Track referral traffic from AI sources |
-
-### AI Visibility Monitoring Tools
-
-| Tool | Coverage | Best For |
-|------|----------|----------|
-| **Otterly AI** | ChatGPT, Perplexity, Google AI Overviews | Share of AI voice tracking |
-| **Peec AI** | ChatGPT, Gemini, Perplexity, Claude, Copilot+ | Multi-platform monitoring at scale |
-| **ZipTie** | Google AI Overviews, ChatGPT, Perplexity | Brand mention + sentiment tracking |
-| **LLMrefs** | ChatGPT, Perplexity, AI Overviews, Gemini | SEO keyword → AI visibility mapping |
-
-### DIY Monitoring (No Tools)
-
-Monthly manual check:
-1. Pick your top 20 queries
-2. Run each through ChatGPT, Perplexity, and Google
-3. Record: Are you cited? Who is? What page?
-4. Log in a spreadsheet, track month-over-month
-
----
-
-## AI SEO for Different Content Types
-
-### SaaS Product Pages
-
-**Goal:** Get cited in "What is [category]?" and "Best [category]" queries.
-
-**Optimize:**
-- Clear product description in first paragraph (what it does, who it's for)
-- Feature comparison tables (you vs. category, not just competitors)
-- Specific metrics ("processes 10,000 transactions/sec" not "blazing fast")
-- Customer count or social proof with numbers
-- Pricing transparency (AI cites pages with visible pricing)
-- FAQ section addressing common buyer questions
-
-### Blog Content
-
-**Goal:** Get cited as an authoritative source on topics in your space.
-
-**Optimize:**
-- One clear target query per post (match heading to query)
-- Definition in first paragraph for "What is" queries
-- Original data, research, or expert quotes
-- "Last updated" date visible
-- Author bio with relevant credentials
-- Internal links to related product/feature pages
-
-### Comparison/Alternative Pages
-
-**Goal:** Get cited in "[X] vs [Y]" and "Best [X] alternatives" queries.
-
-**Optimize:**
-- Structured comparison tables (not just prose)
-- Fair and balanced (AI penalizes obviously biased comparisons)
-- Specific criteria with ratings or scores
-- Updated pricing and feature data
-- Cite the competitor-alternatives skill for building these pages
-
-### Documentation / Help Content
-
-**Goal:** Get cited in "How to [X] with [your product]" queries.
-
-**Optimize:**
-- Step-by-step format with numbered lists
-- Code examples where relevant
-- HowTo schema markup
-- Screenshots with descriptive alt text
-- Clear prerequisites and expected outcomes
-
----
-
-## Common Mistakes
-
-- **Ignoring AI search entirely** — ~45% of Google searches now show AI Overviews, and ChatGPT/Perplexity are growing fast
-- **Treating AI SEO as separate from SEO** — Good traditional SEO is the foundation; AI SEO adds structure and authority on top
-- **Writing for AI, not humans** — If content reads like it was written to game an algorithm, it won't get cited or convert
-- **No freshness signals** — Undated content loses to dated content because AI systems weight recency heavily. Show when content was last updated
-- **Gating all content** — AI can't access gated content. Keep your most authoritative content open
-- **Ignoring third-party presence** — You may get more AI citations from a Wikipedia mention than from your own blog
-- **No structured data** — Schema markup gives AI systems structured context about your content
-- **Keyword stuffing** — Unlike traditional SEO where it's just ineffective, keyword stuffing actively reduces AI visibility by 10% (Princeton GEO study)
-- **Blocking AI bots** — If GPTBot, PerplexityBot, or ClaudeBot are blocked in robots.txt, those platforms can't cite you
-- **Generic content without data** — "We're the best" won't get cited. "Our customers see 3x improvement in [metric]" will
-- **Forgetting to monitor** — You can't improve what you don't measure. Check AI visibility monthly at minimum
-
----
-
-## Tool Integrations
-
-For implementation, see the [tools registry](../../tools/REGISTRY.md).
-
-| Tool | Use For |
-|------|---------|
-| `semrush` | AI Overview tracking, keyword research, content gap analysis |
-| `ahrefs` | Backlink analysis, content explorer, AI Overview data |
-| `gsc` | Search Console performance data, query tracking |
-| `ga4` | Referral traffic from AI sources |
-
----
-
-## Task-Specific Questions
-
-1. What are your top 10-20 most important queries?
-2. Have you checked if AI answers exist for those queries today?
-3. Do you have structured data (schema markup) on your site?
-4. What content types do you publish? (Blog, docs, comparisons, etc.)
-5. Are competitors being cited by AI where you're not?
-6. Do you have a Wikipedia page or presence on review sites?
-
----
-
-## Related Skills
-
-- **seo-audit**: For traditional technical and on-page SEO audits
-- **schema-markup**: For implementing structured data that helps AI understand your content
-- **content-strategy**: For planning what content to create
-- **competitor-alternatives**: For building comparison pages that get cited
-- **programmatic-seo**: For building SEO pages at scale
-- **copywriting**: For writing content that's both human-readable and AI-extractable
+- **Days to weeks**: being indexed, being found by name.
+- **Weeks to months**: being cited for narrow questions.
+- **Months, if it happens**: being recommended for broad ones. In one study small brands appeared in 11% of relevant answers and global ones in 73% (Association, 29).
+- Nobody can guarantee a recommendation. If a launch is weeks away, say that this won't fill it.
+
+## What to deliver
+
+1. What blocks it today, with the proof: robots.txt, firewall, index, text in the HTML.
+2. The 10 questions and who is cited now, with the number of runs.
+3. At most 10 steps, ordered by expected gain. Each one with who does it, effort, when it could show, how it is measured and its level of evidence.
+4. What not to spend time on.
+
+## Related skills
+
+- **seo-audit**: normal search is the base of Google's AI answers. Use it for traffic drops and technical audits.
+- **schema-markup**: structured data for normal search features.
+- **content-strategy**, **competitor-alternatives**: what to write, and fair comparison pages.
+- **analytics-tracking**: to count visits from assistants.
 
 ## Attribution
 **Forked from** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — MIT licensed, Copyright (c) Corey Haines.
 
-Tracks upstream `ai-seo` 1.1.0 (commit 68f5eaf, 2026-03-04). Upstream is now `ai-seo` 2.12.0 (commit 88c79f6, checked 2026-11-01). Full license: `licenses/marketingskills-MIT.txt`.
+Forked at upstream `ai-seo` 1.1.0 (commit 68f5eaf, 2026-03-04) and **rewritten here on 2027-01-01**. The local version 2.0.0 has its own numbering and isn't upstream's 2.0.0. Upstream is now `ai-seo` 2.14.2 (commit 8ea2d17, checked 2027-01-01). What changed and why: end of [references/evidence.md](references/evidence.md). Full license: `licenses/marketingskills-MIT.txt`.

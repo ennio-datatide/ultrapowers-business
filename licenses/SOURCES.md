@@ -3,10 +3,10 @@
 | Skill | Attribution | Tracks upstream |
 |-------|-------------|-----------------|
 | `seo-audit` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | seo-audit 1.1.0, commit 68f5eaf, 2026-03-04. Now `seo-audit` 2.2.2 |
-| `ai-seo` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | ai-seo 1.1.0, commit 68f5eaf, 2026-03-04. Now `ai-seo` 2.12.0 |
+| `ai-seo` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | ai-seo 1.1.0, commit 68f5eaf, 2026-03-04. Rewritten here on 2027-01-01 (local 2.0.0). Now `ai-seo` 2.14.2, commit 8ea2d17, checked 2027-01-01 |
 | `programmatic-seo` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | programmatic-seo 1.1.0, commit 68f5eaf, 2026-03-04. Now `programmatic-seo` 2.1.1 |
 | `site-architecture` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | site-architecture 1.1.0, commit 68f5eaf, 2026-03-04. Now `site-architecture` 2.1.0 |
-| `schema-markup` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | schema-markup 1.1.0, commit e4283c6, 2026-03-04. Now `schema` 2.0.2 |
+| `schema-markup` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | schema-markup 1.1.0, commit e4283c6, 2026-03-04. Corrected here on 2027-01-01 (local 1.1.1). Now `schema` 2.0.2 |
 | `content-strategy` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | content-strategy 1.1.0, commit 51146da, 2026-03-09. Now `content-strategy` 2.1.5 |
 | `social-content` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | social-content 1.1.0, commit e4283c6, 2026-03-04. Now `social` 2.4.1 |
 | `copywriting` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | copywriting 1.1.0, commit 68f5eaf, 2026-03-04. Now `copywriting` 2.3.2 |
