@@ -28,7 +28,7 @@ Detailed implementation guide for Google Analytics 4.
 | page_view | Page loads | Automatic |
 | scroll | 90% scroll depth | Toggle on/off |
 | outbound_click | Click to external domain | Automatic |
-| site_search | Search query used | Configure parameter |
+| site_search | Search query used | Turn off if people may type personal data, and take search words out of the page addresses and titles sent to GA4 too |
 | video_engagement | YouTube video plays | Toggle on/off |
 | file_download | PDF, docs, etc. | Configurable extensions |
 
@@ -297,4 +297,3 @@ Admin > Data streams > [Stream] > Configure tag settings
 Audiences created in GA4 can be used in Google Ads for:
 - Remarketing campaigns
 - Customer match
-- Similar audiences

@@ -2,7 +2,7 @@
 name: ab-test-setup
 description: When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," "test this change," "variant copy," "multivariate test," "hypothesis," "should I test this," "which version is better," "test two versions," "statistical significance," or "how long should I run this test." Use this whenever someone is comparing two approaches and wants to measure which performs better. For tracking implementation, see analytics-tracking. For page-level conversion optimization, see page-cro.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # A/B Test Setup
@@ -82,16 +82,47 @@ We'll know this is true when [metrics].
 
 | Baseline | 10% Lift | 20% Lift | 50% Lift |
 |----------|----------|----------|----------|
-| 1% | 150k/variant | 39k/variant | 6k/variant |
-| 3% | 47k/variant | 12k/variant | 2k/variant |
-| 5% | 27k/variant | 7k/variant | 1.2k/variant |
-| 10% | 12k/variant | 3k/variant | 550/variant |
+| 1% | 163k/variant | 43k/variant | 7.7k/variant |
+| 3% | 53k/variant | 14k/variant | 2.5k/variant |
+| 5% | 31k/variant | 8.2k/variant | 1.5k/variant |
+| 10% | 15k/variant | 3.8k/variant | 690/variant |
+
+For 95% confidence, both directions, and 80% power.
 
 **Calculators:**
 - [Evan Miller's](https://www.evanmiller.org/ab-testing/sample-size.html)
 - [Optimizely's](https://www.optimizely.com/sample-size-calculator/)
 
 **For detailed sample size tables and duration calculations**: See [references/sample-size-guide.md](references/sample-size-guide.md)
+
+---
+
+## When You Have Few People
+
+Most small businesses never reach those numbers. With about 30 sign-ups (our calculation, exact 95% ranges):
+
+| You see | The true rate could be |
+|---|---|
+| 0 of 30 bought | 0% to 12% |
+| 6 of 30 came | 8% to 39% |
+| 15 of 30 came | 31% to 69% |
+
+Now imagine that the ads are **equally good**, each shown to as many people, and 30 sign-ups fall among them by luck. With two ads, one gets at least 50% more than the other (18 against 12, say) 36% of the time. With four, the best gets at least twice the worst about 62% of the time. Real platforms don't show each ad equally, so look at the spend of each one first.
+
+- **30 can show:** that the route works from ad to sign-up, what words people use, something broken, a complete flop.
+- **30 usually can't show:** which ad or page is better unless the gap is huge, who buys more, or that nobody will buy.
+- **So:** give counts ("6 of 30"), name no winner, and change things for reasons you can explain: what people said, or a clear mistake. Say that it's a judgment.
+
+## Decide Before the First Result
+
+Write these down, with the date, before any ad or test starts:
+
+1. **The one or two comparisons** you'll look at. Anything you notice later is an idea for the next test.
+2. **The number that decides,** and when you'll read it. Wait until people have had time to buy and to ask for a refund.
+3. **The stop limits:** the most you accept losing, and what stops it at once (the page doesn't load, sign-ups aren't saved).
+4. **What you'll do** if it's better, worse or unclear. Unclear is the usual answer with few people.
+
+Changing the plan after seeing results turns luck into a finding.
 
 ---
 
@@ -186,16 +217,16 @@ We'll know this is true when [metrics].
 - Add traffic from new sources
 
 ### The Peeking Problem
-Looking at results before reaching sample size and stopping early leads to false positives and wrong decisions. Pre-commit to sample size and trust the process.
+Stopping at the first good-looking result leads to false winners. Agree on the sample size first and wait for it. Stop limits for money or breakage are different: obey them at once.
 
 ---
 
 ## Analyzing Results
 
 ### Statistical Significance
-- 95% confidence = p-value < 0.05
-- Means <5% chance result is random
-- Not a guarantee—just a threshold
+- The usual threshold: p-value < 0.05
+- It means: if both versions were equal, a gap this big or bigger would show up less than 5% of the time
+- It isn't the chance that your result is right. Look at the range too
 
 ### Analysis Checklist
 
@@ -212,7 +243,7 @@ Looking at results before reaching sample size and stopping early leads to false
 |--------|------------|
 | Significant winner | Implement variant |
 | Significant loser | Keep control, learn why |
-| No significant difference | Need more traffic or bolder test |
+| No significant difference | You don't know. Look at the range: is a gap worth having still possible? Then plan a new, bolder test. Don't extend this one until it wins |
 | Mixed signals | Dig deeper, maybe segment |
 
 ---
@@ -231,20 +262,10 @@ Document every test with:
 
 ## Common Mistakes
 
-### Test Design
-- Testing too small a change (undetectable)
-- Testing too many things (can't isolate)
-- No clear hypothesis
-
-### Execution
-- Stopping early
+- Testing too small a change, or too many at once
 - Changing things mid-test
-- Not checking implementation
-
-### Analysis
-- Ignoring confidence intervals
-- Cherry-picking segments
-- Over-interpreting inconclusive results
+- Picking the group that looks good afterwards
+- Calling an inconclusive result a win
 
 ---
 

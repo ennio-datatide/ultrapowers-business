@@ -84,6 +84,30 @@
         "Does not attempt to write full page copy from scratch"
       ],
       "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "This feels long. Cut it: 'Our sourdough course is live on Zoom. We chose Zoom because it lets us see your dough, which matters because dough changes, and that is why we don't use recorded videos. The course costs $90. Anna, who had never baked, sent us a photo of her third loaf and wrote: \"My kids finished it before dinner.\" The price of $90 covers everything. Ask for your money back before the second class. We designed the course in four modules to help you learn in an order that makes sense.'",
+      "expected_output": "Cuts the explanations (why Zoom, modules, repeated price), keeps Anna's exact quote, the price once and the refund deadline.",
+      "assertions": [
+        "Keeps Anna's quote word for word",
+        "Cuts the explanation of why Zoom and the one about modules",
+        "Says the price once",
+        "Keeps the refund deadline",
+        "Result is clearly shorter, with nothing invented"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "Shorten this page for buyers in the US and Canada. Top: 'Join for US $99 a month, 6 payments, US $594 total. We chose six payments because it felt fair to everybody.' Bottom: 'Ready? Join for US $99 a month, 6 payments, US $594 total. As we said above, it is six payments.'",
+      "expected_output": "Cuts the reason and the repeated explanation, keeps number of payments, total and currency beside both offers.",
+      "assertions": [
+        "Keeps the number of payments and the total beside both offers",
+        "Keeps the currency label in both",
+        "Cuts the reason for six payments and the line that repeats it"
+      ],
+      "files": []
     }
   ]
 }

@@ -181,7 +181,7 @@ Best for: Active voice, clear next step
 - Front-load the hook (first line matters most)
 - Emojis can work but test
 - Questions perform well
-- Keep image text under 20%
+- Image text: few words, and the biggest say what it is
 
 ### LinkedIn Ads
 

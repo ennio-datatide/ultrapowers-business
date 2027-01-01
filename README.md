@@ -97,7 +97,7 @@ Start a new session and ask for something like "write me a cold email sequence" 
 | `popup-cro` | Exit intent, scroll triggers, timing, frequency capping |
 | `paywall-upgrade-cro` | Free-to-paid conversion, plan comparison, upgrade triggers |
 | `ab-test-setup` | Experiment design, statistical significance, test duration |
-| `analytics-tracking` | Event tracking, funnel analysis, attribution |
+| `analytics-tracking` | Event tracking, your own record of sign-ups and sales, programs that open ad links, "don't track" signals |
 
 ### Outbound and Sales
 

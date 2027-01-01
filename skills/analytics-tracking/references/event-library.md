@@ -71,7 +71,7 @@ Comprehensive list of events to track by business type and context.
 | content_created | User created content | content_type |
 | content_edited | User modified content | content_type |
 | content_deleted | User removed content | content_type |
-| search_performed | In-app search | query, results_count |
+| search_performed | In-app search | results_count, category (not the words typed) |
 | settings_changed | Settings modified | setting_name, new_value |
 | invite_sent | User invited others | invite_type, count |
 
@@ -121,7 +121,7 @@ Comprehensive list of events to track by business type and context.
 |------------|-------------|------------|
 | product_viewed | Product page viewed | product_id, product_name, category, price |
 | product_list_viewed | Category/list viewed | list_name, products[] |
-| product_searched | Search performed | query, results_count |
+| product_searched | Search performed | results_count, category (not the words typed) |
 | product_filtered | Filters applied | filter_type, filter_value |
 | product_sorted | Sort applied | sort_by, sort_order |
 

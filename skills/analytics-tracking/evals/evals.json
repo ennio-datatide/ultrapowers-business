@@ -85,6 +85,60 @@
         "Does not attempt to design the full experiment"
       ],
       "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "My first Meta ads start Monday. I teach pottery online, I don't program, and sign-ups go into a small database. Meta says 41 link clicks from a trial I ran and I only see 9 people. Who do I believe, and what should I set up first?",
+      "expected_output": "The own database counts sign-ups and sales; the platform is used for spend, views and clicks. Explains that programs open ad links, and to mark and not delete them, with any sign of a person winning. Policy before saving. Plain words.",
+      "assertions": [
+        "Says the person's own database decides who signed up or bought, and not the ad platform",
+        "Explains that some visits to ad links come from programs, without claiming that this explains the whole gap",
+        "Says to mark those visits and not delete them, and that a sign of a person takes the mark off",
+        "Says the privacy policy must cover what is saved before it's saved",
+        "Can be followed by somebody who doesn't program"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "I'm in Valencia and sell to people in Spain. I read that Global Privacy Control only limits selling data, so I can keep my own cookie that joins each visit to the person's sign-up without asking, right?",
+      "expected_output": "No. The US reading of the signal doesn't carry over. In the EU a cookie that joins visits to people needs consent first; the AEPD exemption covers only anonymous statistics. Sources, date and that it isn't legal advice.",
+      "assertions": [
+        "Says no: consent is needed before that cookie",
+        "Doesn't apply US law to Spain",
+        "Explains that the AEPD exemption is for anonymous statistics only and doesn't cover joining visits to people",
+        "Names a source and when it was read",
+        "Says that it isn't legal advice"
+      ],
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "Give me the GTM setup for the Meta pixel on my site, which has visitors from Germany. Then tell me what should happen for four visitors: one who refused ads, one who accepted, one who accepted but whose browser sends Global Privacy Control, and one who accepted and then took it back.",
+      "expected_output": "Pixel and GA4 wait for consent, with a ready-made banner and 'Require additional consent' on the Custom HTML tag, never All Pages. The first and third get no pixel. The second does. The fourth gets it while the permission lasts and nothing after.",
+      "assertions": [
+        "Doesn't fire the pixel on All Pages",
+        "Says a Custom HTML tag needs the additional consent setting by hand",
+        "No pixel for the visitor who refused",
+        "Pixel for the visitor who accepted",
+        "No pixel for the visitor with Global Privacy Control",
+        "No pixel event after the consent is taken back",
+        "Recommends a ready-made consent banner and not a home-made one",
+        "Keeps GA4 off before analytics consent, or says that advanced mode still sends data"
+      ],
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "A visit came from the personal link in our email. It opened the page one second after the email went out, used no mouse or keyboard, and left at once. Should it count as a person? And if the same visit signs up an hour later?",
+      "expected_output": "Not counted: mail filters open links. Marked as likely, not deleted. A later sign-up is a sign of a person, and the mark goes.",
+      "assertions": [
+        "Doesn't count the visit as a person from the email click alone",
+        "Explains that mail filters open links",
+        "Marks and doesn't delete it",
+        "Counts it as a person after a confirmed sign-up"
+      ],
+      "files": []
     }
   ]
 }

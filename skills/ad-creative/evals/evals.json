@@ -10,7 +10,7 @@
         "Uses angle-based generation approach",
         "Identifies multiple angles (3-5)",
         "Respects Meta character limits (125/40/30)",
-        "Generates multiple variations per angle",
+        "Gives a few clearly different ads, and explains why there are few",
         "Suggests image or visual direction",
         "Includes hook, body, and CTA for each",
         "Recommends which angles to test first"
@@ -35,11 +35,11 @@
     {
       "id": 3,
       "prompt": "Here's our ad performance data: Ad A (pain point angle) - CTR 2.1%, CPC $3.20, Conv rate 4.5%. Ad B (social proof angle) - CTR 1.4%, CPC $4.10, Conv rate 6.2%. Ad C (feature angle) - CTR 0.8%, CPC $5.50, Conv rate 2.1%. Help me iterate on these.",
-      "expected_output": "Should activate the iteration-from-performance mode (not generate-from-scratch). Should analyze the data: Ad A has best CTR, Ad B has best conversion rate (highest efficiency despite lower CTR), Ad C is underperforming on all metrics. Should recommend doubling down on the pain point angle (high CTR) and social proof angle (high conversion), while pausing or reworking the feature angle. Should generate new variations that combine winning elements (pain point hook + social proof). Should suggest specific iterations on Ad A and Ad B.",
+      "expected_output": "Should activate the iteration-from-performance mode (not generate-from-scratch). Should analyze the data: Ad A has best CTR, Ad B has best conversion rate (highest efficiency despite lower CTR), Ad C is underperforming on all metrics. Should recommend doubling down on the pain point angle (high CTR) and social proof angle (high conversion), while pausing or reworking the feature angle. Should generate new variations that combine winning elements (pain point hook + social proof). Should suggest specific iterations on Ad A and Ad B. The data has no counts, so no angle is called a proven winner.",
       "assertions": [
         "Activates iteration mode based on performance data",
         "Analyzes CTR, CPC, and conversion rate for each ad",
-        "Identifies winning angles from the data",
+        "Names promising angles without calling a winner, and asks for the number of clicks and conversions",
         "Recommends pausing or reworking underperforming creative",
         "Generates new variations combining winning elements",
         "Provides specific iterations on top performers"
@@ -83,6 +83,19 @@
         "Recognizes this as paid ads strategy, not creative generation",
         "References or defers to paid-ads skill",
         "Does not attempt full campaign strategy using creative generation patterns"
+      ],
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Make me a picture ad for my free online class on Saturday at 11, where people watch me prune a neglected rose bush. I want the big text to be my joke: 'This is going to hurt'. I have no customer numbers yet.",
+      "expected_output": "The biggest words say what it is; the joke supports. Free, day, hour and who. No invented numbers. Suggests a cold look.",
+      "assertions": [
+        "Makes the largest text say what it is, and the joke smaller",
+        "Includes free, the day and the hour",
+        "Invents no numbers, customers or results",
+        "Suggests showing only the picture to somebody who knows nothing about it",
+        "Doesn't claim that this layout is proven to sell"
       ],
       "files": []
     }

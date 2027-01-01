@@ -2,7 +2,7 @@
 name: analytics-tracking
 description: When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4," "Google Analytics," "conversion tracking," "event tracking," "UTM parameters," "tag manager," "GTM," "analytics implementation," "tracking plan," "how do I measure this," "track conversions," "attribution," "Mixpanel," "Segment," "are my events firing," or "analytics isn't working." Use this whenever someone asks how to know if something is working or wants to measure marketing results. For A/B test measurement, see ab-test-setup.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Analytics Tracking
@@ -34,15 +34,15 @@ Before implementing tracking, understand:
 - What actions will you take based on this data?
 - Work backwards to what you need to track
 
-### 3. Name Things Consistently
-- Naming conventions matter
-- Establish patterns before implementing
-- Document everything
+### 3. Your Own Record First
+- Sign-ups and sales are counted in your own database, with the ad or link that brought each one where you may keep it. GA4 and the ad platforms come second, and can disagree with it
+- Mark the visits of programs that check your ad links. Don't delete them, and let any sign of a person win
+- Write what you save in the privacy policy before you save it
+- How to do each one, and what the law asks by place: [references/own-record.md](references/own-record.md). **Read it whenever ads, sign-ups, bots, privacy or "don't track" come up**
 
-### 4. Maintain Data Quality
-- Validate implementation
-- Monitor for issues
-- Clean data > more data
+### 4. Name Things Consistently, and Check Them
+- Agree on the names before implementing
+- Look at real events before trusting a total
 
 ---
 
@@ -225,22 +225,20 @@ dataLayer.push({
 | Events not firing | Trigger config, GTM loaded |
 | Wrong values | Variable path, data layer structure |
 | Duplicate events | Multiple containers, trigger firing twice |
+| More ad clicks than people | Repeated clicks, pages that didn't load, refused tracking |
+| Visits that don't look like people | Programs that check the links. See [own-record.md](references/own-record.md) |
+| GA4 and the database disagree | Blocked scripts, refused consent, duplicates. The database decides who signed up |
 
 ---
 
 ## Privacy and Compliance
 
-### Considerations
-- Cookie consent required in EU/UK/CA
-- No PII in analytics properties
-- Data retention settings
-- User deletion capabilities
+- **EU, Spain included:** a yes before any cookie or identifier that isn't strictly necessary, your own included. Narrow exemptions exist for anonymous statistics
+- **US and Canada:** the rules change by state and province. Most US state laws let people say no to selling data and targeted ads, and that isn't the EU's "yes first"
+- **Browser signals** (Global Privacy Control, Do Not Track): always keep ad pixels off. What you may still count yourself depends on the place
+- No names, emails or typed text in analytics tools. Set how long data is kept, and make sure you can delete a person
 
-### Implementation
-- Use consent mode (wait for consent)
-- IP anonymization
-- Only collect what you need
-- Integrate with consent management platform
+Sources, dates and limits are in [references/own-record.md](references/own-record.md). None of it is legal advice.
 
 ---
 
@@ -287,25 +285,12 @@ dataLayer.push({
 
 ---
 
-## Tool Integrations
-
-For implementation, see the [tools registry](../../tools/REGISTRY.md). Key analytics tools:
-
-| Tool | Best For | MCP | Guide |
-|------|----------|:---:|-------|
-| **GA4** | Web analytics, Google ecosystem | ✓ | [ga4.md](../../tools/integrations/ga4.md) |
-| **Mixpanel** | Product analytics, event tracking | - | [mixpanel.md](../../tools/integrations/mixpanel.md) |
-| **Amplitude** | Product analytics, cohort analysis | - | [amplitude.md](../../tools/integrations/amplitude.md) |
-| **PostHog** | Open-source analytics, session replay | - | [posthog.md](../../tools/integrations/posthog.md) |
-| **Segment** | Customer data platform, routing | - | [segment.md](../../tools/integrations/segment.md) |
-
----
-
 ## Related Skills
 
 - **ab-test-setup**: For experiment tracking
 - **seo-audit**: For organic traffic analysis
 - **page-cro**: For conversion optimization (uses this data)
+- **gdpr-compliance** and **na-launch-compliance**: For the legal side, by place
 - **revops**: For pipeline metrics, CRM tracking, and revenue attribution
 
 ## Attribution

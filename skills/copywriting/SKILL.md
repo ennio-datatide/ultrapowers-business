@@ -2,7 +2,7 @@
 name: copywriting
 description: When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says "write copy for," "improve this copy," "rewrite this page," "marketing copy," "headline help," "CTA copy," "value proposition," "tagline," "subheadline," "hero section copy," "above the fold," "this copy is weak," "make this more compelling," or "help me describe my product." Use this whenever someone is working on website text that needs to persuade or convert. For email copy, see email-sequence. For popup copy, see popup-cro. For editing existing copy, see copy-editing.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Copywriting
@@ -58,6 +58,15 @@ Use words your customers use. Mirror voice-of-customer from reviews, interviews,
 ### One Idea Per Section
 Each section should advance one argument. Build a logical flow down the page.
 
+### Every Line Earns Its Place
+Keep a line if it gives the reader something they'd want, proof, the answer to a real doubt, or a fact they need to decide. **Cut explanations, never proof.** How it works inside, why you do it that way, and a sentence that explains the one before can go. Real work by real people stays.
+
+- Write it, then cut it by about half before you show it. Trimming word by word isn't enough: put the draft away and write again from the two things a buyer would miss.
+- Say each date, price and condition once. Exception: whatever has to sit beside an offer is repeated beside each one, such as the total of a payment plan, the currency or a disclosure by a quote. See **pricing-display-na**.
+- A free sign-up page needs little. A paid page can be longer, when the length is proof and answers.
+
+*Tested by us as editing: our own pages got clearer and shorter this way. We have no sales figures for it. Research: across 41,000 landing pages, more words went together with fewer conversions ([Unbounce](https://unbounce.com/conversion-benchmark-report/), 2024 data, read 2027-01-01). That's a correlation from a company that sells landing pages, and harder things to sell often need longer pages.*
+
 ---
 
 ## Writing Style Rules
@@ -88,20 +97,14 @@ For thorough line-by-line review, use the **copy-editing** skill after your draf
 ### Be Direct
 Get to the point. Don't bury the value in qualifications.
 
-❌ Slack lets you share files instantly, from documents to images, directly in your conversations
+❌ Our tool gives you the possibility of sharing files instantly, from documents to images, directly in your conversations
 
-✅ Need to share a screenshot? Send as many documents, images, and audio files as your heart desires.
+✅ Send a screenshot without leaving the chat.
 
 ### Use Rhetorical Questions
 Questions engage readers and make them think about their own situation.
 - "Hate returning stuff to Amazon?"
 - "Tired of chasing approvals?"
-
-### Use Analogies When Helpful
-Analogies make abstract concepts concrete and memorable.
-
-### Pepper in Humor (When Appropriate)
-Puns and wit make copy memorable—but only if it fits the brand and doesn't undermine clarity.
 
 ---
 
@@ -235,12 +238,12 @@ For key elements, explain:
 - What principle it applies
 
 ### Alternatives
-For headlines and CTAs, provide 2-3 options:
+For headlines, show 5 to 8 that are really different (Opinion, from working this way), so the person can mix them. When they write their own, polish it and don't replace it. For CTAs, 2-3 options:
 - Option A: [copy] — [rationale]
 - Option B: [copy] — [rationale]
 
 ### Meta Content (if relevant)
-- Page title (for SEO)
+- Page title: plainly what it is and for whom, such as "Free bread class online, March 3" *(invented)*. The headline on the page can play, but the title is read alone in a tab, a search result or a shared link
 - Meta description
 
 ---

@@ -6,7 +6,7 @@ Checked against sources on 2026-11-01 unless marked. CASL details come from the 
 
 **E2. Consent record.** Keep the date, source, wording and IP or form ID for each consent. No record: NEEDS EVIDENCE. Under CASL the sender carries the burden of proof.
 
-**E3. Identification and postal address.** FAIL on a commercial email with no valid physical postal address or no sender identification. Basis: CAN-SPAM and CASL.
+**E3. Identification and postal address.** FAIL on a commercial email with no valid physical postal address or no sender identification. For Canada, also a phone number, email address or website where the sender answers. Basis: CAN-SPAM and CASL.
 
 **E4. Working unsubscribe.** FAIL on a commercial email with no clear unsubscribe. Honor it at once. CAN-SPAM allows 10 business days and CASL 10 business days, and bulk mailbox rules expect about two days, so apply the shortest.
 

@@ -85,6 +85,20 @@
         "Does not attempt bulk ad copy generation using campaign strategy patterns"
       ],
       "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "I have $500 for my first Instagram ads ever, for a free online baking class. How do I set it up and when do I stop?",
+      "expected_output": "One campaign, one ad set, a few different ads. Accepted loss, stop limits and comparisons written before the start, own count, open the real page. No promised results.",
+      "assertions": [
+        "Recommends one campaign and doesn't split the budget in many parts",
+        "Has the accepted loss and stop limits written before the ads start",
+        "Lists what stops everything at once, such as a page that doesn't load",
+        "Says sign-ups are counted in their own records",
+        "Doesn't promise a cost or a result as if it were known",
+        "Says that this budget probably won't bring enough results to pick the best ad"
+      ],
+      "files": []
     }
   ]
 }

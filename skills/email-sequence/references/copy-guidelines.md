@@ -36,11 +36,7 @@
 
 ## Length
 
-- Shorter is usually better
-- 50-125 words for transactional
-- 150-300 words for educational
-- 300-500 words for story-driven
-- If it's long, it better be good
+Offers short, only stories long. The sizes by kind are in SKILL.md, "Length".
 
 ## CTA Buttons vs. Links
 
@@ -106,8 +102,8 @@
 - Document learnings
 
 ### Metrics to Track
-- Open rate (benchmark: 20-40%)
-- Click rate (benchmark: 2-5%)
-- Unsubscribe rate (keep under 0.5%)
-- Conversion rate (specific to sequence goal)
+- Sales, sign-ups or replies (the sequence's goal)
+- Click rate. Mail filters open some links by themselves
+- Unsubscribe rate
+- Open rate last, because some mail apps load the picture without anybody reading
 - Revenue per email (if applicable)

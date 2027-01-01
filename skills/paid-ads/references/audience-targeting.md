@@ -50,12 +50,7 @@ Detailed targeting strategies for each major ad platform.
 **Customer match:**
 - Upload email lists
 - Retarget existing customers
-- Create lookalikes from best customers
-
-**Similar/lookalike audiences:**
-- Based on your customer match lists
-- Expand reach while maintaining relevance
-- Best when source list is high-quality customers
+- Only people who may be on such a list. Google ended similar audiences, so a list now works as a signal for its automatic targeting
 
 ---
 

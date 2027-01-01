@@ -4,7 +4,7 @@
     {
       "id": 1,
       "prompt": "Write homepage copy for a SaaS tool that automates employee onboarding. Target audience is HR directors at mid-size companies (200-2000 employees). Main differentiator is that it integrates with all major HRIS systems and cuts onboarding time from 2 weeks to 2 days.",
-      "expected_output": "Should check for product-marketing-context.md first. Should write full page copy organized by section: Headline, Subheadline, CTA (above the fold), then Social Proof, Problem/Pain, Solution/Benefits, How It Works, Objection Handling, and Final CTA. Should follow copywriting principles: clarity over cleverness, benefits over features, specificity (use the '2 weeks to 2 days' stat), customer language. Headline should communicate core value proposition. CTAs should be action-oriented ('Start Free Trial' not 'Submit'). Should provide 2-3 headline alternatives with rationale. Should include annotations explaining key copy choices. Should include meta content (SEO page title and meta description).",
+      "expected_output": "Should check for product-marketing-context.md first. Should write full page copy organized by section: Headline, Subheadline, CTA (above the fold), then Social Proof, Problem/Pain, Solution/Benefits, How It Works, Objection Handling, and Final CTA. Should follow copywriting principles: clarity over cleverness, benefits over features, specificity (use the '2 weeks to 2 days' stat), customer language. Headline should communicate core value proposition. CTAs should be action-oriented ('Start Free Trial' not 'Submit'). Should provide 5 to 8 really different headlines with rationale. Should include annotations explaining key copy choices. Should include meta content (SEO page title and meta description).",
       "assertions": [
         "Checks for product-marketing-context.md",
         "Writes full page copy organized by section",
@@ -12,7 +12,7 @@
         "Includes Social Proof, Problem/Pain, Solution/Benefits, How It Works sections",
         "Uses the '2 weeks to 2 days' specificity in copy",
         "CTAs are action-oriented, not generic",
-        "Provides 2-3 headline alternatives with rationale",
+        "Provides 5 to 8 really different headlines",
         "Includes annotations explaining copy choices",
         "Includes meta content (SEO title and meta description)"
       ],
@@ -21,12 +21,12 @@
     {
       "id": 2,
       "prompt": "Rewrite this headline: 'An Innovative AI-Powered Platform for Streamlined Business Operations' — it's for a B2B SaaS tool that helps small businesses manage invoicing and payments.",
-      "expected_output": "Should identify problems: jargon ('innovative,' 'AI-powered,' 'streamlined,' 'business operations'), too vague, company language not customer language. Should apply copywriting principles — specificity over vagueness, benefits over features, customer language over company language. Should provide 2-3 alternative headlines using formulas like '{Achieve outcome} without {pain point}' or 'The {category} for {audience}'. Each alternative should include rationale. Should also suggest a subheadline that adds specificity.",
+      "expected_output": "Should identify problems: jargon ('innovative,' 'AI-powered,' 'streamlined,' 'business operations'), too vague, company language not customer language. Should apply copywriting principles — specificity over vagueness, benefits over features, customer language over company language. Should provide 5 to 8 really different headlines using formulas like '{Achieve outcome} without {pain point}' or 'The {category} for {audience}'. Each alternative should include rationale. Should also suggest a subheadline that adds specificity.",
       "assertions": [
         "Identifies jargon in original headline",
         "Identifies vagueness as a problem",
         "Identifies company language vs customer language issue",
-        "Provides 2-3 alternative headlines",
+        "Provides 5 to 8 really different headlines",
         "Alternatives use headline formulas from the skill",
         "Each alternative includes rationale",
         "Suggests a subheadline"
@@ -104,6 +104,19 @@
         "Rewrites the copy following principles",
         "Provides alternatives",
         "Result is specific, clear, and jargon-free"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "Write a short sign-up page for my free online class: how to repair a bike puncture, March 3 at 6 PM, 45 minutes. I've fixed bikes for 20 years. Give me headlines and the page title too.",
+      "expected_output": "Short page, each fact once, 5 to 8 different headlines, a plain page title that says what it is.",
+      "assertions": [
+        "Page is short, with each date and time said once in the body",
+        "Offers 5 to 8 really different headlines",
+        "Page title says plainly what it is",
+        "Invents no numbers, testimonials or results",
+        "Explains how it works inside only where the reader needs it to decide"
       ],
       "files": []
     }

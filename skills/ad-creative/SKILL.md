@@ -2,7 +2,7 @@
 name: ad-creative
 description: "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad creative,' 'generate headlines,' 'RSA headlines,' 'bulk ad copy,' 'ad iterations,' 'creative testing,' 'ad performance optimization,' 'write me some ads,' 'Facebook ad copy,' 'Google ad headlines,' 'LinkedIn ad text,' or 'I need more ad variations.' Use this whenever someone needs to produce ad copy at scale or iterate on existing ads. For campaign strategy and targeting, see paid-ads. For landing page copy, see copywriting."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Ad Creative
@@ -138,6 +138,24 @@ For image and video ad creative, use generative AI tools and code-based video re
 
 ---
 
+## The Biggest Words Say What It Is
+
+For any ad with a picture. A joke or a clever line supports it and is never the largest text.
+
+- **Weak:** "Watch me do this live." Do what?
+- **Clear:** "Watch me plan a week of meals in ten minutes. Free online class." *(invented example)*
+
+1. In two seconds a stranger can say what it is, what happens, who it's with, what it costs and when.
+2. The picture explains the same thing. If it would fit any other ad, change it.
+3. Put a name beside a face, or nobody knows who it is.
+4. Label invented examples on the picture ("Example"). Never present one as a customer's result.
+5. Look at every size at the size of a phone, zoomed in on faces and small text.
+6. **Cold look:** show only the picture to someone who knows nothing about it, and ask what it is. Fix what they get wrong, then ask somebody new. An AI that hasn't seen the conversation can do a first round, and it's no customer.
+
+*Tested by us on two rounds of still ads with only two readers, the business owner and an AI. It shows what those two understood. We don't know yet if other people agree, and the ads haven't run, so there's nothing on clicks or sales.*
+
+---
+
 ## Generating Ad Copy
 
 ### Step 1: Define Your Angles
@@ -149,11 +167,11 @@ Before writing individual headlines, establish 3-5 distinct **angles** — diffe
 | Category | Example Angle |
 |----------|---------------|
 | Pain point | "Stop wasting time on X" |
-| Outcome | "Achieve Y in Z days" |
-| Social proof | "Join 10,000+ teams who..." |
+| Outcome | "Get Y done" (a time or a number only if it's true and you can prove it) |
+| Social proof | An exact quote from a real customer |
 | Curiosity | "The X secret top companies use" |
 | Comparison | "Unlike X, we do Y" |
-| Urgency | "Limited time: get X free" |
+| Urgency | The real closing date, if there is one |
 | Identity | "Built for [specific role/type]" |
 | Contrarian | "Why [common practice] doesn't work" |
 
@@ -225,10 +243,10 @@ Track what was learned and what's being tested:
 ### Headlines That Click
 
 **Strong headlines:**
-- Specific ("Cut reporting time 75%") over vague ("Save time")
+- Specific ("Your weekly report, written for you") over vague ("Save time")
 - Benefits ("Ship code faster") over features ("CI/CD pipeline")
 - Active voice ("Automate your reports") over passive ("Reports are automated")
-- Include numbers when possible ("3x faster," "in 5 minutes," "10,000+ teams")
+- Numbers only when they're true and you have the source. Missing one? Write `[NUMBER: source]`, never a likely figure
 
 **Avoid:**
 - Jargon the audience won't recognize
@@ -240,9 +258,9 @@ Track what was learned and what's being tested:
 
 Descriptions should complement headlines, not repeat them. Use descriptions to:
 - Add proof points (numbers, testimonials, awards)
-- Handle objections ("No credit card required," "Free forever for small teams")
+- Handle objections ("No credit card required," "Free for small teams")
 - Reinforce CTAs ("Start your free trial today")
-- Add urgency when genuine ("Limited to first 500 signups")
+- Add urgency when genuine (a real closing date)
 
 ---
 
@@ -250,7 +268,7 @@ Descriptions should complement headlines, not repeat them. Use descriptions to:
 
 ### Standard Output
 
-Organize by angle, with character counts:
+Organize by angle, with character counts. The numbers in these samples are invented: use only yours.
 
 ```
 ## Angle: [Pain Point — Manual Reporting]
@@ -262,7 +280,7 @@ Organize by angle, with character counts:
    -> "Reports in 5 Min, Not 5 Hrs" (27)
 
 ### Descriptions (90 char max)
-1. "Marketing teams save 10+ hours/week with automated reporting. Start free." (73)
+1. "Your weekly marketing report, built from your own data. Start free." (67)
 2. "Connect your data sources once. Get automated reports forever. No code required." (80)
 ```
 
@@ -272,7 +290,7 @@ When generating at scale (10+ variations), offer CSV format for direct upload:
 
 ```csv
 headline_1,headline_2,headline_3,description_1,description_2,platform
-"Stop Manual Reporting","Automate in 5 Minutes","Join 10K+ Teams","Save 10+ hrs/week on reports. Start free.","Connect data sources once. Reports forever.","google_ads"
+"Stop Manual Reporting","Automate in 5 Minutes","See a Sample Report","Your weekly report from your own data. Start free.","Connect data sources once. Reports forever.","google_ads"
 ```
 
 ### Iteration Report
@@ -297,7 +315,7 @@ When iterating, include a summary:
 
 ## Batch Generation Workflow
 
-For large-scale creative production (Anthropic's growth team generates 100+ variations per cycle):
+Only for accounts with enough results to tell ads apart. With a small budget, three or four clearly different ads are easier to read than thirty variations (Opinion).
 
 ### 1. Break into sub-tasks
 - **Headline generation** — Focused on click-through
@@ -325,33 +343,8 @@ For large-scale creative production (Anthropic's growth team generates 100+ vari
 - **No CTA headlines** — RSAs need action-oriented headlines to drive clicks; include at least 2-3
 - **Generic descriptions** — "Learn more about our solution" wastes the slot
 - **Iterating without data** — Gut feelings are less reliable than metrics
-- **Testing too many things at once** — Change one variable per test cycle
-- **Retiring creative too early** — Allow 1,000+ impressions before judging
-
----
-
-## Tool Integrations
-
-For pulling performance data and managing campaigns, see the [tools registry](../../tools/REGISTRY.md).
-
-| Platform | Pull Performance Data | Manage Campaigns | Guide |
-|----------|:---------------------:|:----------------:|-------|
-| **Google Ads** | `google-ads campaigns list`, `google-ads reports get` | `google-ads campaigns create` | [google-ads.md](../../tools/integrations/google-ads.md) |
-| **Meta Ads** | `meta-ads insights get` | `meta-ads campaigns list` | [meta-ads.md](../../tools/integrations/meta-ads.md) |
-| **LinkedIn Ads** | `linkedin-ads analytics get` | `linkedin-ads campaigns list` | [linkedin-ads.md](../../tools/integrations/linkedin-ads.md) |
-| **TikTok Ads** | `tiktok-ads reports get` | `tiktok-ads campaigns list` | [tiktok-ads.md](../../tools/integrations/tiktok-ads.md) |
-
-### Workflow: Pull Data, Analyze, Generate
-
-```bash
-# 1. Pull recent ad performance
-node tools/clis/google-ads.js reports get --type ad_performance --date-range last_30_days
-
-# 2. Analyze output (identify top/bottom performers)
-# 3. Feed winning patterns into this skill
-# 4. Generate new variations
-# 5. Upload to platform
-```
+- **Testing too many things at once** — First find an idea that works, with clearly different ads. Then change one thing at a time in it
+- **Naming a winner too early** — Views don't settle it. Count sign-ups or sales, and see **ab-test-setup**, "When You Have Few People"
 
 ---
 
