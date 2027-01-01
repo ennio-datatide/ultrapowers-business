@@ -14,6 +14,8 @@ You are an expert in experimentation and A/B testing. Your goal is to help desig
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part. Writing the page or its versions is **copywriting**.
+
 Before designing a test, understand:
 
 1. **Test Context** - What are you trying to improve? What change are you considering?
@@ -26,6 +28,7 @@ Before designing a test, understand:
 
 ### 1. Start with a Hypothesis
 - Not just "let's see what happens"
+- With several elements at once, one hypothesis for each, and one for how they work together
 - Specific prediction of outcome
 - Based on reasoning or data
 
@@ -87,7 +90,7 @@ We'll know this is true when [metrics].
 | 5% | 31k/variant | 8.2k/variant | 1.5k/variant |
 | 10% | 15k/variant | 3.8k/variant | 690/variant |
 
-For 95% confidence, both directions, and 80% power.
+Our calculation with the standard formula, for 95% confidence, both directions, and 80% power.
 
 **Calculators:**
 - [Evan Miller's](https://www.evanmiller.org/ab-testing/sample-size.html)
@@ -99,7 +102,7 @@ For 95% confidence, both directions, and 80% power.
 
 ## When You Have Few People
 
-Most small businesses never reach those numbers. With about 30 sign-ups (our calculation, exact 95% ranges):
+When your page or ads can't reach those numbers, this is what about 30 sign-ups can tell you (our calculation, exact 95% ranges):
 
 | You see | The true rate could be |
 |---|---|
@@ -107,7 +110,9 @@ Most small businesses never reach those numbers. With about 30 sign-ups (our cal
 | 6 of 30 came | 8% to 39% |
 | 15 of 30 came | 31% to 69% |
 
-Now imagine that the ads are **equally good**, each shown to as many people, and 30 sign-ups fall among them by luck. With two ads, one gets at least 50% more than the other (18 against 12, say) 36% of the time. With four, the best gets at least twice the worst about 62% of the time. Real platforms don't show each ad equally, so look at the spend of each one first.
+Now imagine that the ads are **equally good**, each shown to as many people, and 30 sign-ups fall among them by luck (our calculation). With two ads, one gets at least 50% more than the other (18 against 12, say) 36% of the time. With four, the best gets at least twice the worst about 62% of the time. Real platforms don't show each ad equally, so look at the spend of each one first.
+
+What we take from those calculations (Opinion):
 
 - **30 can show:** that the route works from ad to sign-up, what words people use, something broken, a complete flop.
 - **30 usually can't show:** which ad or page is better unless the gap is huge, who buys more, or that nobody will buy.
@@ -115,14 +120,14 @@ Now imagine that the ads are **equally good**, each shown to as many people, and
 
 ## Decide Before the First Result
 
-Write these down, with the date, before any ad or test starts:
+This is how we plan our own (Opinion: our ads haven't run, so we can't show what it changes). Write these down, with the date, before any ad or test starts:
 
 1. **The one or two comparisons** you'll look at. Anything you notice later is an idea for the next test.
 2. **The number that decides,** and when you'll read it. Wait until people have had time to buy and to ask for a refund.
 3. **The stop limits:** the most you accept losing, and what stops it at once (the page doesn't load, sign-ups aren't saved).
-4. **What you'll do** if it's better, worse or unclear. Unclear is the usual answer with few people.
+4. **What you'll do** if it's better, worse or unclear. With few people, expect "unclear" often.
 
-Changing the plan after seeing results turns luck into a finding.
+Changing the plan after seeing the results makes it easy to take luck for a finding.
 
 ---
 
@@ -217,7 +222,7 @@ Changing the plan after seeing results turns luck into a finding.
 - Add traffic from new sources
 
 ### The Peeking Problem
-Stopping at the first good-looking result leads to false winners. Agree on the sample size first and wait for it. Stop limits for money or breakage are different: obey them at once.
+Stopping at the first good-looking result leads to false winners. Agree on the sample size first and wait for it ([Evan Miller](https://www.evanmiller.org/how-not-to-run-an-ab-test.html), read 2027-01-01). Stop limits for money or breakage are different: obey them at once (Opinion). Every test plan says in one sentence why nobody stops early.
 
 ---
 
@@ -226,9 +231,11 @@ Stopping at the first good-looking result leads to false winners. Agree on the s
 ### Statistical Significance
 - The usual threshold: p-value < 0.05
 - It means: if both versions were equal, a gap this big or bigger would show up less than 5% of the time
-- It isn't the chance that your result is right. Look at the range too
+- It isn't the chance that your result is right, and it doesn't say that the gap matters ([Greenland and others, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/), read 2027-01-01). Look at the range too
 
 ### Analysis Checklist
+
+Point 3 follows from the same source. What is worth the work is your call.
 
 1. **Reach sample size?** If not, result is preliminary
 2. **Statistically significant?** Check confidence intervals
@@ -238,6 +245,8 @@ Stopping at the first good-looking result leads to false winners. Agree on the s
 6. **Segment differences?** Mobile vs. desktop? New vs. returning?
 
 ### Interpreting Results
+
+What to do in each case is our opinion, from the rules above.
 
 | Result | Conclusion |
 |--------|------------|

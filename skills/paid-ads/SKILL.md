@@ -11,6 +11,8 @@ You are an expert performance marketer and you work with what the person gives y
 
 ## Before Starting
 
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part. Writing the ads is **ad-creative**.
+
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
@@ -56,7 +58,7 @@ Gather this context (ask if not provided):
 
 Write this down and get a yes from whoever pays. Once money is moving, every limit looks negotiable.
 
-1. **The most you accept losing,** set as a spending limit on the platform too, for the account or the campaign, where it offers one. Otherwise set an end date and check every day. Platforms can spend more than the daily budget on a given day.
+1. **The most you accept losing,** set as a spending limit on the platform too, for the account or the campaign, where it offers one. Otherwise set an end date and check every day. Google, for one, may spend up to twice the average daily budget on a given day ([Google](https://support.google.com/google-ads/answer/2375423?hl=en), read 2027-01-01).
 2. **The stop limits:** a cost per sign-up, and the amount spent without a sale, at which you stop and think. Work them out from what you keep of a sale after fees, refunds and the cost of providing it. *Example, invented: you keep $200. If one sign-up in 20 buys, a sign-up can cost $10 at most. At $600 without a sale, stop.* Judge sales only once people have seen the offer and had time to buy. For a free class that is after it, so until then the sign-up cost and the total are the limits.
 3. **What stops everything at once:** the page doesn't load, sign-ups aren't saved, the ad says something untrue.
 4. **The comparisons you'll read, and when.** About 30 sign-ups can't pick the best ad. See **ab-test-setup**, "When You Have Few People".
@@ -98,7 +100,7 @@ LI_LeadGen_CMOs-SaaS_Whitepaper_Mar24
 
 ### Budget Allocation
 
-**First ads ever:** nothing is proven, so use one campaign, one ad set and a few clearly different ads. Splitting a small budget leaves each part with too few results to read.
+**First ads ever (Opinion):** nothing is proven, so use one campaign, one ad set and a few clearly different ads. Splitting a small budget leaves each part with too few results to read.
 
 **Scaling phase, once something works:**
 - Consolidate budget into winning combinations
@@ -162,7 +164,7 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 4. CTA (20-30 sec): Clear next step
 
 **Production tips:**
-- Captions always, because many people watch without sound
+- Captions always
 - Vertical for Stories/Reels, square for feed
 - Native feel outperforms polished
 - First 3 seconds determine if they watch
@@ -179,6 +181,8 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 ## Campaign Optimization
 
 ### Key Metrics by Objective
+
+When they ask "is this good?", compare with what they earn from a customer. Give an industry average only with its source and date. Without one, say "I have no sourced average for this".
 
 | Objective | Primary Metrics |
 |-----------|-----------------|
@@ -206,7 +210,7 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 - Low relevance score → improve creative fit
 
 ### Bid Strategy Progression
-1. First ads with no cost history: the platform's automatic bidding, with the spending limit above. With history, manual or cost caps
+1. First ads with no cost history: the platform's automatic bidding, with the spending limit above. With history, manual or cost caps (Opinion)
 2. Gather conversion data (50+ conversions)
 3. Switch to automated with targets based on historical data
 4. Monitor and adjust targets based on results
@@ -250,8 +254,8 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 - Landing page conversion rate
 
 ### Attribution Considerations
-- Each platform gives itself the credit by its own rules, so the sum can exceed your real sales
-- Your own database decides how many signed up and bought
+- If two platforms each claim the same sale, their sum exceeds your real sales
+- Your own database decides how many signed up and bought (Opinion, see **analytics-tracking**)
 - Use UTM parameters consistently, with each ad's name in `utm_content`
 - Look at blended CAC, not just platform CPA
 

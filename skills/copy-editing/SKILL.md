@@ -38,7 +38,7 @@ Do this before the sweeps. Most of them add words, so a text can pass all seven 
 4. Delete each block in turn and read what's left. If nobody would miss it, leave it out.
 5. At the end, check every fact again. Short versions turn "if" into "when" and "once" into "always".
 
-Then edit what's left through seven passes, each focusing on one dimension. After each sweep, loop back to check previous sweeps aren't compromised.
+Then edit what's left through seven passes, each focusing on one dimension. For a page or a whole text, show a line for each sweep by its name, with what you found, even if it's "nothing". After each sweep, loop back to check previous sweeps aren't compromised.
 
 ### Sweep 1: Clarity
 

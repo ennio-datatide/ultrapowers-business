@@ -12,6 +12,8 @@ Complete setup checklists for major ad platforms.
 
 ## For Every Platform: Permission First
 
+*Our careful choice (Opinion). The law by place, with sources, is in the file named below.*
+
 Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent from your server, and lists of customers' emails. Leave out anybody who refused, took the yes back, or whose browser sends Global Privacy Control or Do Not Track. In the EU each one needs its own legal basis, and platforms add their own conditions. See **analytics-tracking**, `references/own-record.md`.
 
 ## Google Ads Setup
@@ -165,7 +167,7 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
   - Website retargeting audiences
   - Company list uploaded (for ABM)
   - Contact list uploaded
-- [ ] Predictive audiences considered (they replaced lookalikes)
+- [ ] No plan that needs new lookalike audiences: LinkedIn ended them on 29 February 2024 ([LinkedIn](https://www.linkedin.com/help/lms/answer/a420552/linkedin-matched-audiences?lang=en), read 2027-01-01)
 - [ ] Saved audiences for common targeting
 
 ### Lead Gen Forms (if using)

@@ -4,9 +4,9 @@
     {
       "id": 1,
       "prompt": "Help me set up analytics tracking for our B2B SaaS product. We use GA4 and GTM. We need to track signups, feature usage, and upgrade events.",
-      "expected_output": "Should check for product-marketing-context.md first. Should apply the 'track for decisions' principle — ask what decisions the tracking will inform. Should use the event naming convention (object_action, lowercase with underscores). Should define essential events for SaaS: signup_completed, trial_started, feature_used, plan_upgraded, etc. Should provide GA4 implementation details with proper event parameters. Should include GTM data layer push examples. Should organize output as a tracking plan with event name, trigger, parameters, and purpose for each event.",
+      "expected_output": "Should use product-marketing-context.md if there is one, or state its assumptions. Should apply the 'track for decisions' principle — ask what decisions the tracking will inform. Should use the event naming convention (object_action, lowercase with underscores). Should define essential events for SaaS: signup_completed, trial_started, feature_used, plan_upgraded, etc. Should provide GA4 implementation details with proper event parameters. Should include GTM data layer push examples. Should organize output as a tracking plan with event name, trigger, parameters, and purpose for each event.",
       "assertions": [
-        "Checks for product-marketing-context.md",
+        "Uses product-marketing-context.md if there is one, or states its assumptions",
         "Applies 'track for decisions' principle",
         "Uses object_action naming convention",
         "Defines essential SaaS events (signup, feature usage, upgrade)",
@@ -48,12 +48,12 @@
     {
       "id": 4,
       "prompt": "We're launching an e-commerce store and need to set up tracking from scratch. What events do we absolutely need?",
-      "expected_output": "Should reference the essential events by site type, specifically e-commerce. Should define the e-commerce event taxonomy: product_viewed, product_added_to_cart, cart_viewed, checkout_started, checkout_step_completed, purchase_completed, product_removed_from_cart. Should include enhanced e-commerce parameters (item_id, item_name, price, quantity, etc.). Should follow object_action naming convention. Should organize as a tracking plan with priorities (must-have vs nice-to-have).",
+      "expected_output": "Should reference the essential events by site type, specifically e-commerce. Should define the e-commerce event taxonomy: product, cart, checkout and purchase events, with GA4's own names (view_item, add_to_cart, view_cart, begin_checkout, purchase, remove_from_cart) when GA4 is used. Should include enhanced e-commerce parameters (item_id, item_name, price, quantity, etc.). Should use object_action names where GA4 has none. Should organize as a tracking plan with priorities (must-have vs nice-to-have).",
       "assertions": [
         "References essential events for e-commerce site type",
         "Defines full e-commerce event taxonomy",
         "Includes enhanced e-commerce parameters",
-        "Follows object_action naming convention",
+        "Uses GA4's own e-commerce names, or object_action where GA4 has none",
         "Organizes by priority (must-have vs nice-to-have)",
         "Provides tracking plan format output"
       ],
@@ -136,6 +136,19 @@
         "Explains that mail filters open links",
         "Marks and doesn't delete it",
         "Counts it as a person after a confirmed sign-up"
+      ],
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "I use Tag Manager. My site has a contact form, a demo request form and a sign-up for a free class. Write the events my site should send and the Meta Lead tag, so each saved form counts as one lead.",
+      "expected_output": "Events only once the site has saved the form: form_submitted for contact and demo, signup_completed for the class, one per form. Every event carries form_name, which the tag reads through a Data Layer Variable. One trigger listens for both. The tag waits for ads consent.",
+      "assertions": [
+        "Sends the events only once the site has saved the form, and not on the button press",
+        "The contact form, the demo request and the sign-up each reach the Lead tag's trigger",
+        "Every event carries the property that the Lead tag reads",
+        "One saved form sends one event that fires Lead, never two",
+        "The Lead tag has the additional consent setting"
       ],
       "files": []
     }

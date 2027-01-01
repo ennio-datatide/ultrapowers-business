@@ -14,7 +14,9 @@ You are an expert in analytics implementation and measurement. Your goal is to h
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
-Before implementing tracking, understand:
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part. Planning an A/B test (split, sample size, when to stop) is **ab-test-setup**. Here you only give its events and properties.
+
+Start a plan with one line on what you assumed. Before implementing tracking, understand:
 
 1. **Business Context** - What decisions will this data inform? What are key conversions?
 2. **Current State** - What tracking exists? What tools are in use?
@@ -36,7 +38,7 @@ Before implementing tracking, understand:
 
 ### 3. Your Own Record First
 - Sign-ups and sales are counted in your own database, with the ad or link that brought each one where you may keep it. GA4 and the ad platforms come second, and can disagree with it
-- Mark the visits of programs that check your ad links. Don't delete them, and let any sign of a person win
+- Mark the visits of programs that check your ad links. Don't delete them, and let any sign of a person win. Say this rule whenever ad clicks and visits don't match
 - Write what you save in the privacy policy before you save it
 - How to do each one, and what the law asks by place: [references/own-record.md](references/own-record.md). **Read it whenever ads, sign-ups, bots, privacy or "don't track" come up**
 
@@ -96,9 +98,10 @@ checkout_payment_completed
 | Event | Properties |
 |-------|------------|
 | cta_clicked | button_text, location |
-| form_submitted | form_type |
-| signup_completed | method, source |
-| demo_requested | - |
+| form_submitted (saved contact, demo or quote request) | form_name, form_location |
+| signup_completed (saved sign-up) | form_name, method, source |
+
+One saved form sends one event, never two.
 
 ### Product/App
 
@@ -145,7 +148,8 @@ checkout_payment_completed
 ### Custom Event Example
 
 ```javascript
-gtag('event', 'signup_completed', {
+// GA4's own name for a saved sign-up
+gtag('event', 'sign_up', {
   'method': 'email',
   'plan': 'free'
 });
@@ -166,6 +170,8 @@ gtag('event', 'signup_completed', {
 | Variables | Dynamic values (click text, data layer) |
 
 ### Data Layer Pattern
+
+Sent once the site has saved the form:
 
 ```javascript
 dataLayer.push({
@@ -234,7 +240,7 @@ dataLayer.push({
 ## Privacy and Compliance
 
 - **EU, Spain included** (ePrivacy rules and the GDPR): a yes before any cookie or identifier that isn't strictly necessary, your own included. Narrow exemptions exist for anonymous statistics. No tool loads before that yes: in GTM, that's basic consent mode plus the extra consent setting on each tag
-- **US and Canada:** the rules change by state and province. Most US state laws let people say no to selling data and targeted ads, and that isn't the EU's "yes first"
+- **US and Canada:** the rules change by state and province. California's lets people say no to selling and sharing their data, and that isn't the EU's "yes first"
 - **Browser signals** (Global Privacy Control, Do Not Track): always keep ad pixels off. What you may still count yourself depends on the place
 - No names, emails or typed text in analytics tools. Set how long data is kept (in GA4, Admin > Data retention: 2 or 14 months), and make sure you can delete a person
 
@@ -257,7 +263,7 @@ Sources, dates and limits are in [references/own-record.md](references/own-recor
 
 | Event Name | Description | Properties | Trigger |
 |------------|-------------|------------|---------|
-| signup_completed | User completes signup | method, plan | Success page |
+| signup_completed (`sign_up` in GA4) | The sign-up was saved | form_name, method, plan | Custom Event, once saved |
 
 ## Custom Dimensions
 
@@ -269,7 +275,7 @@ Sources, dates and limits are in [references/own-record.md](references/own-recor
 
 | Conversion | Event | Counting |
 |------------|-------|----------|
-| Signup | signup_completed | Once per session |
+| Signup | sign_up | Once per session |
 ```
 
 ---

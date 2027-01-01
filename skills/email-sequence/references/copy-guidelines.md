@@ -103,7 +103,7 @@ Offers short, only stories long. The sizes by kind are in SKILL.md, "Length".
 
 ### Metrics to Track
 - Sales, sign-ups or replies (the sequence's goal)
-- Click rate. Mail filters open some links by themselves
+- Click rate. Mail filters open some links by themselves ([Mailchimp](https://mailchimp.com/help/troubleshooting-click-tracking/), read 2027-01-01)
 - Unsubscribe rate
-- Open rate last, because some mail apps load the picture without anybody reading
+- Open rate last (Opinion): Apple's Mail can load the pictures of an email that nobody opened ([Apple](https://www.apple.com/legal/privacy/data/en/mail-privacy-protection/), read 2027-01-01)
 - Revenue per email (if applicable)

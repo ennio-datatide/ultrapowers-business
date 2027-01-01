@@ -197,7 +197,7 @@ Present creative in a structured format that maps to the ad platform's upload re
 
 When the user provides performance data, follow this process.
 
-**First, the counts.** Percentages alone can't show a winner: 6% can be 3 people of 50. Ask for the clicks, the conversions and the spend of each ad. Until you have them, call an angle "promising" and never "the winner".
+**First, the counts.** Percentages alone can't show a winner: 6% can be 3 people of 50 (arithmetic, see **ab-test-setup**). Ask for the clicks, the conversions and the spend of each ad. Until you have them, call an angle "promising" and never "the winner".
 
 ### Step 1: Analyze What Looks Best
 
@@ -270,7 +270,15 @@ Descriptions should complement headlines, not repeat them. Use descriptions to:
 
 ### Standard Output
 
-Organize by angle, with character counts. The numbers in these samples are invented: use only yours.
+Organize by angle, with character counts. Besides the texts, every delivery has:
+
+- **For each ad:** the hook, the body, the button or call to action, and the picture or video idea
+- **The format:** which of the platform's formats each ad is for, such as a single image, a carousel or a document on LinkedIn
+- **Google search ads:** sitelinks, callouts and structured snippets too
+- **Which angles to run first,** and why
+- **Regulated or security buyers:** the risk you reduce and the rules they answer to, in the ads themselves. A certificate you haven't been told about goes in as `[CERTIFICATE: only if you hold it]`
+
+The numbers in these samples are invented: use only yours.
 
 ```
 ## Angle: [Pain Point — Manual Reporting]
@@ -317,7 +325,7 @@ When iterating, include a summary:
 
 ## Batch Generation Workflow
 
-Only for accounts with enough results to tell ads apart. With a small budget, three or four clearly different ads are easier to read than thirty variations (Opinion).
+Only for accounts with enough results to tell ads apart. With a small budget, three or four clearly different ads are easier to read than thirty variations (Opinion). Say so, and if the person asks for a batch anyway, give it: the same angles on every platform, with two or more versions of each angle on each.
 
 ### 1. Break into sub-tasks
 - **Headline generation** — Focused on click-through
@@ -345,7 +353,7 @@ Only for accounts with enough results to tell ads apart. With a small budget, th
 - **No CTA headlines** — RSAs need action-oriented headlines to drive clicks; include at least 2-3
 - **Generic descriptions** — "Learn more about our solution" wastes the slot
 - **Iterating without data** — Gut feelings are less reliable than metrics
-- **Testing too many things at once** — First find an idea that works, with clearly different ads. Then change one thing at a time in it
+- **Testing too many things at once** — First find an idea that works, with clearly different ads. Then change one thing at a time in it (Opinion)
 - **Naming a winner too early** — Views don't settle it. Count sign-ups or sales, and see **ab-test-setup**, "When You Have Few People"
 
 ---

@@ -58,7 +58,7 @@ For each field, ask:
 
 The box that asks permission for marketing emails isn't one of these questions. Where the law wants it, it stays on the form: optional, empty at the start, and naming the sender. What to write beside it is in **email-sequence**, "Permission first".
 
-*We use it ourselves. That it costs fewer sign-ups than a field in the form is reasoning: we haven't compared them.*
+*Opinion. We use it ourselves, and haven't compared it with a field in the form.*
 
 ### 2. Value Must Exceed Effort
 - Clear value proposition above form
@@ -94,7 +94,7 @@ The box that asks permission for marketing emails isn't one of these questions. 
 
 ### Company/Organization
 - Auto-suggest for faster entry
-- Looking people up in other databases is a new use of their data. Say it in the privacy policy first, and in the EU check `gdpr-compliance`
+- Looking people up in other databases is another use of their data (Opinion). Say it in the privacy policy first, and in the EU check `gdpr-compliance`
 
 ### Job Title/Role
 - Dropdown if categories matter
@@ -339,7 +339,7 @@ Ideas to A/B test with expected outcomes
 
 ## Experiment Ideas
 
-Only with enough people to read the result (see **ab-test-setup**). Start with the big ones:
+Only with enough people to read the result (see **ab-test-setup**). We'd start with these (Opinion):
 
 - Fewer fields, or one moved to after the sign-up
 - One step against several, for long forms

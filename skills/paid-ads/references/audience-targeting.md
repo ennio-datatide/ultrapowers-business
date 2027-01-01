@@ -50,7 +50,8 @@ Detailed targeting strategies for each major ad platform.
 **Customer match:**
 - Upload email lists
 - Retarget existing customers
-- Only people who may be on such a list. Google ended similar audiences, so a list now works as a signal for its automatic targeting
+- Only people who may be on such a list (our careful choice, Opinion)
+- Don't plan on similar audiences: Google Ads stopped making them on 1 May 2023 ([Google](https://support.google.com/sa360/answer/13388565?hl=en), read 2027-01-01)
 
 ---
 

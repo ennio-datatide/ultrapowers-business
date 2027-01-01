@@ -96,7 +96,7 @@ Consider:
 - 40-60 characters ideal
 - Test emoji (they're polarizing)
 
-**Patterns that work:**
+**Patterns to start from.** When they ask about subject lines, give the pattern and an example of each, filled in with true facts:
 - Question: "Still struggling with X?"
 - How-to: "How to [achieve outcome] in [timeframe]"
 - Number: "3 ways to [benefit]"
@@ -113,7 +113,7 @@ Consider:
 
 ## Sequence Types Overview
 
-**Permission first.** Signing up for a class, a download or an account isn't a yes to offers everywhere. Send what they asked for. Before any offer, check the place: Canada and the EU generally want a separate yes, in an optional box that starts empty and names the sender, with exceptions for some customers. For Canada, the request itself also gives your business name, your mailing address, a phone that somebody or a voicemail answers, or an email or website, and says that they can withdraw the yes ([regulation, section 4](https://gazette.gc.ca/rp-pr/p2/2012/2012-03-28/html/sor-dors36-eng.html), as published in the Canada Gazette in March 2012, read 2027-01-01. Today's version was seen only in search excerpts). Say what you'll send too. See `na-launch-compliance` and `gdpr-compliance`, and a lawyer.
+**Permission first.** Signing up for a class, a download or an account isn't a yes to offers everywhere. Send what they asked for. Before any offer, check the place: Canada and the EU generally want a yes to marketing emails first, with exceptions for some customers (EU: [ePrivacy Directive, article 13](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219), read 2027-01-01). An optional box that starts empty and names the sender is a careful way to ask (Opinion). For Canada, the request stands apart from other consents, and gives your business name, your mailing address, a phone that somebody or a voicemail answers, or an email or website, and says that they can withdraw the yes ([regulation, section 4](https://gazette.gc.ca/rp-pr/p2/2012/2012-03-28/html/sor-dors36-eng.html), as published in the Canada Gazette in March 2012, read 2027-01-01. Today's version was seen only in search excerpts). Say what you'll send too. See `na-launch-compliance` and `gdpr-compliance`, and a lawyer.
 
 ### Welcome Sequence (Post-Signup)
 **Length**: 5-7 emails over 12-14 days

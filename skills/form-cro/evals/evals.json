@@ -33,7 +33,7 @@
     {
       "id": 3,
       "prompt": "should we use a single-step or multi-step form for our quote request? we need company info, project details, timeline, and budget.",
-      "expected_output": "Should trigger on casual phrasing. Should apply the multi-step form guidance — with this many required data types, multi-step is likely better. Should reference the threshold: multi-step recommended when more than 5-6 fields. Should recommend grouping by type (contact info → project details → budget/timeline). Should include progress indicator recommendation. Should apply best practices: easy questions first, save progress, allow back navigation. Should note that multi-step often increases completion for longer forms.",
+      "expected_output": "Should trigger on casual phrasing. Should apply the multi-step form guidance — with this many required data types, multi-step is likely better. Should reference the threshold: multi-step recommended when more than 5-6 fields. Should recommend grouping by type (contact info → project details → budget/timeline). Should include progress indicator recommendation. Should apply best practices: easy questions first, save progress, allow back navigation. Should say that steps can help with longer forms, without promising a result.",
       "assertions": [
         "Triggers on casual phrasing",
         "Recommends multi-step based on field count",
@@ -41,7 +41,7 @@
         "Suggests logical field grouping",
         "Recommends progress indicator",
         "Applies multi-step best practices",
-        "Notes multi-step increases completion for longer forms"
+        "Says that steps can help with longer forms, without promising more completions"
       ],
       "files": []
     },

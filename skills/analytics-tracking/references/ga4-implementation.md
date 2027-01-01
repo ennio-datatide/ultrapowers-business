@@ -34,16 +34,16 @@ Detailed implementation guide for Google Analytics 4.
 
 ### Recommended Events
 
-Use Google's predefined events when possible for enhanced reporting. In GA4, send a saved sign-up as `sign_up`. Elsewhere this skill calls it `signup_completed`. Use one of the two, never both:
+Use Google's predefined events when possible for enhanced reporting. A saved sign-up is `sign_up` in GA4. With Tag Manager, your site pushes `signup_completed` and the GA4 tag sends it as `sign_up`. Without it, send `sign_up` yourself. Never send GA4 both:
 
 **All properties:**
 - login, sign_up
 - share
 - search
 
-**E-commerce:**
+**E-commerce** (keep these names as they are, because GA4's shop reports read them):
 - view_item, view_item_list
-- add_to_cart, remove_from_cart
+- add_to_cart, remove_from_cart, view_cart
 - begin_checkout
 - add_payment_info
 - purchase, refund
@@ -62,7 +62,7 @@ Reference: https://support.google.com/analytics/answer/9267735
 
 ```javascript
 // Basic event
-gtag('event', 'signup_completed', {
+gtag('event', 'sign_up', {
   'method': 'email',
   'plan': 'free'
 });
@@ -94,9 +94,10 @@ gtag('config', 'GA_MEASUREMENT_ID', {
 ### Google Tag Manager (dataLayer)
 
 ```javascript
-// Custom event
+// Saved sign-up (the GA4 tag sends it as sign_up)
 dataLayer.push({
   'event': 'signup_completed',
+  'form_name': 'free_trial',
   'method': 'email',
   'plan': 'free'
 });

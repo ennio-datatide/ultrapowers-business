@@ -4,9 +4,9 @@
     {
       "id": 1,
       "prompt": "Generate ad creative for our Meta (Facebook/Instagram) campaign. We sell an AI writing assistant for content marketers. Main value prop: write blog posts 5x faster. Target audience: content marketing managers at B2B SaaS companies. Budget: $5k/month.",
-      "expected_output": "Should check for product-marketing-context.md first. Should generate creative following the angle-based approach: identify 3-5 angles (speed, quality, ROI, pain of blank page, competitive edge). For each angle, should generate primary text (≤125 chars), headline (≤40 chars), and description (≤30 chars) respecting Meta character limits. Should provide multiple variations per angle. Should suggest image/visual direction for each. Should organize output with angle name, hook, body, CTA for each variation. Should recommend which angles to test first.",
+      "expected_output": "Should use product-marketing-context.md if there is one, or state its assumptions. Should generate creative following the angle-based approach: identify 3-5 angles (speed, quality, ROI, pain of blank page, competitive edge). Should write a few clearly different ads, about one per angle, and explain why there are few. For each, should give primary text (≤125 chars), headline (≤40 chars), and description (≤30 chars) respecting Meta character limits. Should suggest image/visual direction for each. Should organize output with angle name, hook, body, CTA for each ad. Should recommend which angles to test first.",
       "assertions": [
-        "Checks for product-marketing-context.md",
+        "Uses product-marketing-context.md if there is one, or states its assumptions",
         "Uses angle-based generation approach",
         "Identifies multiple angles (3-5)",
         "Respects Meta character limits (125/40/30)",
@@ -20,12 +20,12 @@
     {
       "id": 2,
       "prompt": "I need Google Ads copy for our CRM product. We're targeting the keyword 'best CRM for small business'. Need responsive search ads.",
-      "expected_output": "Should generate Google RSA creative respecting character limits: headlines (≤30 chars each, need 10-15 variations) and descriptions (≤90 chars each, need 4+ variations). Should note that pinning should be used sparingly as it reduces optimization. Should include the target keyword in headlines. Should provide multiple angle-based variations. Should suggest ad extensions (sitelinks, callouts, structured snippets). Should follow Google Ads best practices for RSA.",
+      "expected_output": "Should generate Google RSA creative respecting character limits: headlines (≤30 chars each, need 10-15 variations) and descriptions (≤90 chars each, need 4+ variations). Should note that pinning should be used sparingly as it reduces optimization. Should include the keyword's words (CRM, small business) in headlines, and claim \"best\" only with proof. Should provide multiple angle-based variations. Should suggest ad extensions (sitelinks, callouts, structured snippets). Should follow Google Ads best practices for RSA.",
       "assertions": [
         "Respects Google RSA character limits (30 char headlines, 90 char descriptions)",
         "Generates 10-15 headline variations",
         "Generates 4+ description variations",
-        "Includes target keyword in headlines",
+        "Includes the keyword's words in headlines, and claims to be the best only with proof",
         "Notes pinning should be used sparingly per skill guidance",
         "Suggests ad extensions",
         "Uses angle-based variation approach"
@@ -35,13 +35,13 @@
     {
       "id": 3,
       "prompt": "Here's our ad performance data: Ad A (pain point angle) - CTR 2.1%, CPC $3.20, Conv rate 4.5%. Ad B (social proof angle) - CTR 1.4%, CPC $4.10, Conv rate 6.2%. Ad C (feature angle) - CTR 0.8%, CPC $5.50, Conv rate 2.1%. Help me iterate on these.",
-      "expected_output": "Should activate the iteration-from-performance mode (not generate-from-scratch). Should analyze the data: Ad A has best CTR, Ad B has best conversion rate (highest efficiency despite lower CTR), Ad C is underperforming on all metrics. Should recommend doubling down on the pain point angle (high CTR) and social proof angle (high conversion), while pausing or reworking the feature angle. Should generate new variations that combine winning elements (pain point hook + social proof). Should suggest specific iterations on Ad A and Ad B. The data has no counts, so no angle is called a proven winner.",
+      "expected_output": "Should activate the iteration-from-performance mode (not generate-from-scratch). Should analyze the data: Ad A has best CTR, Ad B has best conversion rate, Ad C is lowest on all metrics. Should say first that there are no counts, ask for clicks, conversions and spend, and call no angle a winner. Should call the pain point angle (CTR) and social proof angle (conversion) promising, and suggest pausing or reworking the feature angle as a judgment. Should generate new variations that combine the promising elements (pain point hook + social proof). Should suggest specific iterations on Ad A and Ad B, and leave moving most of the money until the counts confirm it.",
       "assertions": [
         "Activates iteration mode based on performance data",
         "Analyzes CTR, CPC, and conversion rate for each ad",
         "Names promising angles without calling a winner, and asks for the number of clicks and conversions",
         "Recommends pausing or reworking underperforming creative",
-        "Generates new variations combining winning elements",
+        "Generates new variations combining the promising elements",
         "Provides specific iterations on top performers"
       ],
       "files": []

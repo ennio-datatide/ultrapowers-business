@@ -227,23 +227,23 @@ Maintain consistency, but adjust intensity:
 When writing copy, provide:
 
 ### Page Copy
-Organized by section:
+In a list of features, each line says what the reader gets from it. On an About page, tie your story to the same trouble in the reader's work, in the page's own text. Organized by section:
 - Headline, Subheadline, CTA
 - Section headers and body copy
 - Secondary CTAs
 
 ### Annotations
-For key elements, explain:
+When you review or rewrite a text, say where it speaks the company's language and what a customer would say instead. For key elements, explain:
 - Why you made this choice
 - What principle it applies
 
 ### Alternatives
-For headlines, show 5 to 8 that are really different (Opinion, from working this way), so the person can mix them. When they write their own, polish it and don't replace it. For CTAs, 2-3 options:
+For headlines, show 5 to 8 that are really different (Opinion, from working this way), so the person can mix them. When they write their own, polish it and don't replace it. For CTAs and for short texts you rewrite, 2-3 options. **Every option has its reason beside it:**
 - Option A: [copy] — [rationale]
 - Option B: [copy] — [rationale]
 
 ### Meta Content (if relevant)
-- Page title: plainly what it is and for whom, such as "Free bread class online, March 3" *(invented)*. The headline on the page can play, but the title is read alone in a tab, a search result or a shared link
+- Page title: plainly what it is and for whom, such as "Free bread class online, March 3" *(invented)*. The headline on the page can play, but the title is read alone in a tab, a search result or a shared link (Opinion)
 - Meta description
 
 ---
