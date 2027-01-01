@@ -12,7 +12,7 @@ Your database says who signed up and who paid. Analytics tools and ad platforms 
 
 | Save | Why |
 |---|---|
-| Each visit: page and time. Where it came from and the link's tags too, **where you may** (section 4) | To follow the way from an ad to a page |
+| Each page view: page and time, with nothing that points to a person or a browser. The visit it belongs to, where it came from and the link's tags only **where you may** (section 4) | To follow the way from an ad to a page |
 | Each sign-up and order. The visit or ad that led to it too, **where you may** (section 4). Otherwise the source is "unknown" | To count a person once, and to know what brought them |
 | Which version of the page they really saw | Any comparison needs it |
 | Each ad's spending, by day, copied from the platform | Cost divided by your own sign-ups |
@@ -54,7 +54,7 @@ This isn't legal advice. Ask a lawyer before you rely on it. When you use a row,
 | **France** | [CNIL](https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications): a similar exemption with its own conditions, and people must be able to say no | Other EU countries differ. Check yours |
 | **EU, the signal** | [GDPR, article 21(5)](https://gdpr-info.eu/art-21-gdpr/): people can object by automated means. The GPC authors say that no European regulator had yet said that their signal counts | Treat it as a no (Opinion). No signal is never a yes |
 | **California** | [CPPA](https://cppa.ca.gov/faq.html): businesses covered by its privacy law must treat GPC as a no to selling or sharing. It covers for-profit businesses active in California that pass any of three tests: revenue, the data of 100,000 residents or households bought, sold or shared, or half the yearly income from selling or sharing it. A small one can be covered by the last. Remember the no of a customer you recognize | It's about selling and sharing. Other US states have their own laws, and pixels have brought lawsuits under older ones |
-| **Canada** | [PIPEDA, schedule 1](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/section-sched417658.html), read through search excerpts: the purpose is explained at or before collection, and a new one needs consent. Collecting, using and sharing generally need consent too, with exceptions. Quebec has a stricter law of its own | **A policy alone isn't a yes.** Ask before an ad pixel, and save less when you aren't sure |
+| **Canada** | [PIPEDA, schedule 1](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/section-sched417658.html), read through search excerpts: the purpose is explained at or before collection, and a new one needs consent. Collecting, using and sharing generally need consent too, with exceptions. The privacy commissioner's [position on ads based on browsing](https://www.priv.gc.ca/en/privacy-topics/ai-technology-and-innovation/online-privacy-tracking-cookies/tracking-and-ads/bg_ba_1206/), also read through search excerpts, accepts telling people and letting them say no, under conditions: clear notice up front, outside the privacy policy, an easy no that works at once and lasts, no sensitive data such as health, and no tracking of children. Quebec has a stricter law of its own | **A policy alone isn't enough.** Asking before an ad pixel is the careful choice (Opinion), and the only one we'd make for sensitive subjects or Quebec |
 | **UK and everywhere else** | Not checked | Look it up before you copy any row |
 
 For the EU, continue with `gdpr-compliance`. For a launch in the US or Canada, with `na-launch-compliance`.

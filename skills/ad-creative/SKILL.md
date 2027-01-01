@@ -54,12 +54,12 @@ This skill supports two modes:
 When starting fresh, you generate a full set of ad creative based on product context, audience insights, and platform best practices.
 
 ### Mode 2: Iterate from Performance Data
-When the user provides performance data (CSV, paste, or API output), you analyze what's working, identify patterns in top performers, and generate new variations that build on winning themes while exploring new angles.
+When the user provides performance data (CSV, paste, or API output), you analyze what's working, identify patterns in top performers, and generate new variations that build on promising themes while exploring new angles.
 
 The core loop:
 
 ```
-Pull performance data → Identify winning patterns → Generate new variations → Validate specs → Deliver
+Pull performance data → Identify promising patterns → Generate new variations → Validate specs → Deliver
 ```
 
 ---
@@ -195,15 +195,17 @@ Present creative in a structured format that maps to the ad platform's upload re
 
 ## Iterating from Performance Data
 
-When the user provides performance data, follow this process:
+When the user provides performance data, follow this process.
 
-### Step 1: Analyze Winners
+**First, the counts.** Percentages alone can't show a winner: 6% can be 3 people of 50. Ask for the clicks, the conversions and the spend of each ad. Until you have them, call an angle "promising" and never "the winner".
+
+### Step 1: Analyze What Looks Best
 
 Look at the top-performing creative (by CTR, conversion rate, or ROAS — ask which metric matters most) and identify:
 
-- **Winning themes** — What topics or pain points appear in top performers?
-- **Winning structures** — Questions? Statements? Commands? Numbers?
-- **Winning word patterns** — Specific words or phrases that recur?
+- **Promising themes** — What topics or pain points appear in top performers?
+- **Promising structures** — Questions? Statements? Commands? Numbers?
+- **Promising word patterns** — Specific words or phrases that recur?
 - **Character utilization** — Are top performers shorter or longer?
 
 ### Step 2: Analyze Losers
@@ -216,8 +218,8 @@ Look at the worst performers and identify:
 ### Step 3: Generate New Variations
 
 Create new creative that:
-- **Doubles down** on winning themes with fresh phrasing
-- **Extends** winning angles into new variations
+- **Builds on** the promising themes with fresh phrasing. Put most of the money on them only once the counts confirm it
+- **Extends** promising angles into new variations
 - **Tests** 1-2 new angles not yet explored
 - **Avoids** patterns found in underperformers
 
@@ -230,7 +232,7 @@ Track what was learned and what's being tested:
 - Round: [number]
 - Date: [date]
 - Top performers: [list with metrics]
-- Winning patterns: [summary]
+- Promising patterns: [summary, with counts]
 - New variations: [count] headlines, [count] descriptions
 - New angles being tested: [list]
 - Angles retired: [list]

@@ -34,7 +34,7 @@ Detailed implementation guide for Google Analytics 4.
 
 ### Recommended Events
 
-Use Google's predefined events when possible for enhanced reporting:
+Use Google's predefined events when possible for enhanced reporting. In GA4, send a saved sign-up as `sign_up`. Elsewhere this skill calls it `signup_completed`. Use one of the two, never both:
 
 **All properties:**
 - login, sign_up

@@ -113,7 +113,7 @@ Consider:
 
 ## Sequence Types Overview
 
-**Permission first.** Signing up for a class, a download or an account isn't a yes to offers everywhere. Send what they asked for. Before any offer, check the place: Canada and the EU generally want a separate yes, in an optional box that starts empty and names the sender, with exceptions for some customers. For Canada, say beside the box what they'll get, your postal address, a phone, email or website, and that they can change their mind ([rules, section 4](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-36/section-4.html)). See `na-launch-compliance` and `gdpr-compliance`, and a lawyer.
+**Permission first.** Signing up for a class, a download or an account isn't a yes to offers everywhere. Send what they asked for. Before any offer, check the place: Canada and the EU generally want a separate yes, in an optional box that starts empty and names the sender, with exceptions for some customers. For Canada, the request itself also gives your business name, your mailing address, a phone that somebody or a voicemail answers, or an email or website, and says that they can withdraw the yes ([regulation, section 4](https://gazette.gc.ca/rp-pr/p2/2012/2012-03-28/html/sor-dors36-eng.html), as published in the Canada Gazette in March 2012, read 2027-01-01. Today's version was seen only in search excerpts). Say what you'll send too. See `na-launch-compliance` and `gdpr-compliance`, and a lawyer.
 
 ### Welcome Sequence (Post-Signup)
 **Length**: 5-7 emails over 12-14 days
@@ -210,7 +210,7 @@ Key emails:
 
 - The price, the closing date and the refund stay at normal size. Keep also what the law asks for in a marketing email, such as who sends it, a postal address in the US and Canada (Canada also wants a phone, email or website), and a way to unsubscribe, and any disclosure beside a quote. The rest lives on the page.
 - The email after a sign-up gives the link, the date with its time zone, the calendar file and anything to prepare. It doesn't retell the page.
-- A story has something that happened, with a detail only somebody who was there would know. Cross to the offer in one sentence, and stop.
+- A story has something that happened, with a detail only somebody who was there would know. Use only details they gave you, and ask for one that's missing. Cross to the offer in one sentence, and stop.
 
 *Opinion, from reading about 50 emails that other sellers send and cutting our own. Theirs were mostly longer. Nothing here shows which length sells more.*
 

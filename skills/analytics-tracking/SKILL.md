@@ -233,10 +233,10 @@ dataLayer.push({
 
 ## Privacy and Compliance
 
-- **EU, Spain included:** a yes before any cookie or identifier that isn't strictly necessary, your own included. Narrow exemptions exist for anonymous statistics
+- **EU, Spain included** (ePrivacy rules and the GDPR): a yes before any cookie or identifier that isn't strictly necessary, your own included. Narrow exemptions exist for anonymous statistics. No tool loads before that yes: in GTM, that's basic consent mode plus the extra consent setting on each tag
 - **US and Canada:** the rules change by state and province. Most US state laws let people say no to selling data and targeted ads, and that isn't the EU's "yes first"
 - **Browser signals** (Global Privacy Control, Do Not Track): always keep ad pixels off. What you may still count yourself depends on the place
-- No names, emails or typed text in analytics tools. Set how long data is kept, and make sure you can delete a person
+- No names, emails or typed text in analytics tools. Set how long data is kept (in GA4, Admin > Data retention: 2 or 14 months), and make sure you can delete a person
 
 Sources, dates and limits are in [references/own-record.md](references/own-record.md). None of it is legal advice.
 

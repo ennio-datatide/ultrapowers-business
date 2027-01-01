@@ -51,7 +51,7 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
 ### Campaign Readiness
 
 - [ ] Negative keyword lists created:
-  - Universal negatives (free, jobs, careers, reviews, complaints)
+  - Universal negatives ("free" unless your offer is free, jobs, careers, reviews, complaints)
   - Competitor negatives (if needed)
   - Irrelevant industry terms
 - [ ] Location targeting set (include/exclude)

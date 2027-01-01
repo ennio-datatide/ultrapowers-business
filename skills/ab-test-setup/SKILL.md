@@ -232,7 +232,7 @@ Stopping at the first good-looking result leads to false winners. Agree on the s
 
 1. **Reach sample size?** If not, result is preliminary
 2. **Statistically significant?** Check confidence intervals
-3. **Effect size meaningful?** Compare to MDE, project impact
+3. **Big enough to matter?** This is a separate question from the one above. A clear gap can be too small to be worth the work, and a gap worth having can be unproven. Say both answers
 4. **Secondary metrics consistent?** Support the primary?
 5. **Guardrail concerns?** Anything get worse?
 6. **Segment differences?** Mobile vs. desktop? New vs. returning?
@@ -241,7 +241,7 @@ Stopping at the first good-looking result leads to false winners. Agree on the s
 
 | Result | Conclusion |
 |--------|------------|
-| Significant winner | Implement variant |
+| Significant winner | Implement it if the gap is also big enough to matter |
 | Significant loser | Keep control, learn why |
 | No significant difference | You don't know. Look at the range: is a gap worth having still possible? Then plan a new, bolder test. Don't extend this one until it wins |
 | Mixed signals | Dig deeper, maybe segment |

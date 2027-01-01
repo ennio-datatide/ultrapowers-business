@@ -6,7 +6,7 @@
       "prompt": "Create a welcome email sequence for new users who sign up for our project management tool's free trial. The trial is 14 days. We want to get them to their aha moment (creating their first project and inviting a team member).",
       "expected_output": "Should check for product-marketing-context.md first. Should create a welcome sequence (5-7 emails) following the core principles: one email one job, value before ask. Should map each email to a specific goal in the 14-day trial journey. Should include timing/delays between emails. Each email should follow the email copy structure: hook → context → value → CTA → sign-off. Should include subject lines following the subject line strategy. Should align sequence with the aha moment (first project + team invite). Output should follow the structured format with sequence overview and per-email specs.",
       "assertions": [
-        "Checks for product-marketing-context.md",
+        "Uses product-marketing-context.md if there is one, or states its assumptions",
         "Creates 5-7 email welcome sequence",
         "Follows one email one job principle",
         "Maps emails to trial timeline (14 days)",
@@ -99,6 +99,19 @@
         "Story crosses to the offer in one sentence or so, without a moral",
         "One main button or link for each email, besides the unsubscribe link",
         "Invents no facts, quotes or results"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "People in Canada sign up for my free knitting class. I want to send them offers afterwards. What do I write beside the box on the form? My business is Example Knits, 1 Example Street, Toronto.",
+      "expected_output": "A separate, optional box, empty at the start, with the business name, mailing address, a phone, email or website (placeholder, because it wasn't given), what will be sent, and that they can withdraw. Registration works without it. Says where the rule was read and that it isn't legal advice.",
+      "assertions": [
+        "The box is optional, empty at the start, and separate from signing up for the class",
+        "The text includes the business name and mailing address",
+        "Asks for or leaves a placeholder for a phone, email or website, without inventing one",
+        "The text says what will be sent and that the person can withdraw",
+        "Says where the rule was read and doesn't present itself as legal advice"
       ],
       "files": []
     }

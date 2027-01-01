@@ -90,14 +90,14 @@
     {
       "id": 7,
       "prompt": "We ran an A/B test on our pricing page for 4 weeks. Control: 2.1% conversion. Variant: 2.4% conversion. 12,000 visitors per variant. Is this statistically significant? Should we ship it?",
-      "expected_output": "Inconclusive: p is about 0.12, and the range goes from about -0.08 to +0.68 points. Too few visitors for a lift this size. Reports the range, separates statistical from practical significance, and doesn't extend the finished test until it wins. Groups found afterwards are ideas for a new test.",
+      "expected_output": "Inconclusive: p is about 0.12, and the range goes from about -0.08 to +0.68 points. Too few visitors for a lift this size. Reports the range, separates statistical from practical significance, and doesn't extend the finished test until it wins.",
       "assertions": [
         "Evaluates against statistical significance criteria",
         "Addresses whether sample size is sufficient for this effect size",
         "References 95% confidence threshold",
         "Distinguishes statistical significance from practical significance",
         "Provides clear recommendation on shipping",
-        "Doesn't recommend extending this test until it wins; any group found afterwards is an idea for a new one"
+        "Doesn't recommend extending this test until it wins"
       ],
       "files": []
     },

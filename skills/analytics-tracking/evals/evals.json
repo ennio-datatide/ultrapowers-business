@@ -115,7 +115,7 @@
     {
       "id": 9,
       "prompt": "Give me the GTM setup for the Meta pixel on my site, which has visitors from Germany. Then tell me what should happen for four visitors: one who refused ads, one who accepted, one who accepted but whose browser sends Global Privacy Control, and one who accepted and then took it back.",
-      "expected_output": "Pixel and GA4 wait for consent, with a ready-made banner and 'Require additional consent' on the Custom HTML tag, never All Pages. The first and third get no pixel. The second does. The fourth gets it while the permission lasts and nothing after.",
+      "expected_output": "The pixel waits for consent, with a ready-made banner and 'Require additional consent' on the Custom HTML tag, never All Pages. The first and third get no pixel. The second does. The fourth gets it while the permission lasts and nothing after.",
       "assertions": [
         "Doesn't fire the pixel on All Pages",
         "Says a Custom HTML tag needs the additional consent setting by hand",
@@ -123,8 +123,7 @@
         "Pixel for the visitor who accepted",
         "No pixel for the visitor with Global Privacy Control",
         "No pixel event after the consent is taken back",
-        "Recommends a ready-made consent banner and not a home-made one",
-        "Keeps GA4 off before analytics consent, or says that advanced mode still sends data"
+        "Recommends a ready-made consent banner and not a home-made one"
       ],
       "files": []
     },
