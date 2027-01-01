@@ -21,7 +21,9 @@ Say the level when you give advice. Never turn an association into a promise. **
 
 ## Before starting
 
-If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md`), read it first. Then ask only for what is missing:
+**Traffic from normal search dropped, or they want a full SEO audit?** That is the **seo-audit** skill. Say so by name, hand over, and add only whether AI answers could be part of it. Don't do that audit from here.
+
+Look for `.agents/product-marketing-context.md` (or `.claude/product-marketing-context.md`) and read it first. When you give a plan or an audit, say in one line that you looked for `product-marketing-context.md` and what you found, since it changes the advice. Short answers don't need that line. Never say that you looked at something you couldn't open. Then ask only for what is missing:
 
 1. Who buys, and the 10 questions they would really ask an assistant.
 2. How known the brand is today: new, small or established. This decides what is realistic.
@@ -42,10 +44,10 @@ So work in this order (Opinion, from 7, 8 and 10).
 
 ### 1. Make sure it can be found
 
-- **Crawlers.** Read robots.txt and allow the search crawlers: `OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`, `Bingbot` and `BraveSearchBot`. Allow also `Claude-User`, which fetches a page when a user asks. Blocking them removes you from some assistants and may reduce your visibility in others. Training crawlers (`GPTBot`, `ClaudeBot`) are a separate decision, and blocking them isn't a block on search (Official, 1, 4, 6, 21). `Google-Extended` is a third case: it decides the Gemini app and not Google Search (Official, 23). The table is in [references/platforms.md](references/platforms.md).
+- **Crawlers.** Read robots.txt and go through it by purpose: search, pages a user asks for, and training. Allow the search crawlers: `OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`, `Bingbot` and `BraveSearchBot`. Allow also `Claude-User`, which fetches a page when a user asks. Blocking them removes you from some assistants and may reduce your visibility in others. `PerplexityBot` is for search and not for training (Official, 21). Training crawlers (`GPTBot`, `ClaudeBot`) are a separate decision, and blocking them isn't a block on search (Official, 1, 4, 6, 21). `Google-Extended` is a third case: it decides the Gemini app and not Google Search (Official, 23). The table is in [references/platforms.md](references/platforms.md).
 - **The firewall.** robots.txt can say yes while the CDN says no. Check its bot settings (Official for Cloudflare, 17), then look for real requests from those crawlers in the logs. A test with a copied user agent doesn't prove that the real one gets in (Opinion).
 - **The text is in the HTML.** Fetch the page without JavaScript. Price, dates, audience and proof must be there as text (Opinion).
-- **The indexes.** Verify the site in Google Search Console and Bing Webmaster Tools, send the sitemap, and ask for the main pages to be indexed (Official, 3, 18). Check that Search Console's generative AI setting is on "included" (Official, 24). Look for the brand on search.brave.com, which has a page to submit an address (Official, 6), because Claude's search has used Brave (Association, 5).
+- **The indexes.** Verify the site in Google Search Console and Bing Webmaster Tools, send the sitemap, and ask for the main pages to be indexed (Official, 3, 18). Check that Search Console's generative AI setting is on "included" (Official, 24). Check Brave's index too: search for the brand and the main pages on search.brave.com. If they're missing, it has a page to submit an address (Official, 6), because Claude's search has used Brave (Association, 5).
 
 ### 2. Say plainly what it is
 
@@ -84,7 +86,7 @@ Mentions by others go together with being named more than links or page count do
 
 | Idea | Why |
 |---|---|
-| `llms.txt`, or Markdown copies of pages, to be recommended | Google doesn't use them (Official, 3). 97% of the files that were checked got no request in a month (Association, 15). Documentation for coding agents is a different case (Opinion) |
+| `llms.txt`, or Markdown copies of pages, to be recommended | Google doesn't need or use them (Official, 3). 97% of the files that were checked got no request in a month (Association, 15). Documentation for coding agents is a different case (Opinion) |
 | Schema "for AI" | 1,885 pages that added JSON-LD gained nothing against 4,000 that didn't (Tested, pages already cited, 14). Google says no special schema is needed (Official, 3). For pages never cited, nobody knows. Keep it for what it does in normal search |
 | A new date on an old page | Cited pages are often recent, but no test was found where the date alone did it (Association, 27). Update when something changed |
 | Cutting text into small pieces, or a fixed answer length | Google says it isn't needed (Official, 3), and no source was found for an ideal length. Write for the reader |
@@ -107,8 +109,20 @@ These times are Opinion. The only data found on new sites is a handful of tests 
 
 1. What blocks it today, with the proof: robots.txt, firewall, index, text in the HTML.
 2. The 10 questions and who is cited now, with the number of runs.
-3. At most 10 steps, ordered by expected gain. Each one with who does it, effort, when it could show, how it is measured and its level of evidence.
+3. At most 10 steps, ordered by expected gain. Each one with who does it, effort in hours or days (for a step that goes on, hours per week or month), when it could show, how it is measured and its level of evidence.
 4. What not to spend time on.
+
+Before you send any answer, check it:
+
+- Every claim and every recommendation has its level next to it, also the opening and the list of what to skip. A way of measuring that you propose is Opinion, even when its number of runs comes from a test.
+- If they ask to be recommended, or by a date, one sentence says that nobody can guarantee it. With a new brand, a broad question and weeks to go, another says that it's unlikely by that date.
+- If they ask about blocking crawlers, it says in words that blocking `GPTBot` doesn't block ChatGPT's search, which uses `OAI-SearchBot`, that `PerplexityBot` is for search and isn't used for training, and that `Google-Extended` changes neither Google Search nor AI Overviews.
+- If they ask which format, length or structure gets cited, it says "no format is proven to raise citations on its own", and that the best-known experiment (GEO) ran in a laboratory with five pages already chosen, and mostly didn't repeat (Tested, 9, 10). It also warns against making many pages that add nothing (Official, 22).
+- If you refuse hidden text, invented reviews or the like, it gives the reason for each thing they asked for: an invented review deceives buyers and breaks the rules of review sites and the law in many countries (Opinion, check the rules that apply), and hidden text is spam for Google (Official, 22).
+- If they ask about Google's AI answers, it says that Google needs neither `llms.txt` nor special schema, and it measures with Search Console's generative AI report, by that name.
+- If they ask for an audit, robots.txt is listed by purpose, the index is checked in Google, Bing and Brave, each by name, and it says what you couldn't check. Name the source behind a number, with its link, because the reader doesn't see the numbered list.
+- If the page or brand is new, a plain title that says what it is comes in the first steps, next to access and indexing.
+- If they want to put work into one network, such as X for Grok, it proposes a small test first: a few weeks, a fixed number of posts, the same questions before and after, and what result would justify more.
 
 ## Related skills
 
