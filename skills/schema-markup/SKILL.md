@@ -2,7 +2,7 @@
 name: schema-markup
 description: When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user mentions "schema markup," "structured data," "JSON-LD," "rich snippets," "schema.org," "FAQ schema," "product schema," "review schema," "breadcrumb schema," "Google rich results," "knowledge panel," "star ratings in search," or "add structured data." Use this whenever someone wants their pages to show enhanced results in Google. For broader SEO issues, see seo-audit. For AI search optimization, see ai-seo.
 metadata:
-  version: 1.1.0
+  version: 1.1.1
 ---
 
 # Schema Markup
@@ -57,11 +57,13 @@ Before implementing schema, understand:
 | Article | Blog posts, news | headline, image, datePublished, author |
 | Product | Product pages | name, image, offers |
 | SoftwareApplication | SaaS/app pages | name, offers |
-| FAQPage | FAQ content | mainEntity (Q&A array) |
-| HowTo | Tutorials | name, step |
+| FAQPage | FAQ content (no Google rich result, see below) | mainEntity (Q&A array) |
+| HowTo | Tutorials (no Google rich result, see below) | name, step |
 | BreadcrumbList | Any page with breadcrumbs | itemListElement |
 | LocalBusiness | Local business pages | name, address |
 | Event | Events, webinars | name, startDate, location |
+
+**FAQPage and HowTo no longer give a rich result in Google.** Google stopped showing How-to results in September 2023 ([Google](https://developers.google.com/search/blog/2023/08/howto-faq-changes)) and FAQ results on 7 May 2026 ([Google](https://developers.google.com/search/updates)). Both are still valid schema.org types, so existing markup can stay. Say this first when someone asks for FAQ or how-to rich results, and don't promise any. Visible questions and answers can still help readers.
 
 **For complete JSON-LD examples**: See [references/schema-examples.md](references/schema-examples.md)
 
@@ -83,6 +85,7 @@ Recommended: sku, brand, aggregateRating, review
 
 ### FAQPage
 Required: mainEntity (array of Question/Answer pairs)
+No Google rich result since 7 May 2026, and the Rich Results Test no longer covers it: use the Schema.org Validator
 
 ### BreadcrumbList
 Required: itemListElement (array with position, name, item)
@@ -154,7 +157,7 @@ You can combine multiple schema types on one page using `@graph`:
 ```
 
 ### Testing Checklist
-- [ ] Validates in Rich Results Test
+- [ ] Validates in Rich Results Test (FAQPage and HowTo: Schema.org Validator)
 - [ ] No errors or warnings
 - [ ] Matches page content
 - [ ] All required properties included
@@ -174,11 +177,11 @@ You can combine multiple schema types on one page using `@graph`:
 ## Related Skills
 
 - **seo-audit**: For overall SEO including schema review
-- **ai-seo**: For AI search optimization (schema helps AI understand content)
+- **ai-seo**: For AI search optimization. Don't add schema for that reason: Google says its AI answers need [no special markup](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), and [1,885 pages that added JSON-LD](https://ahrefs.com/blog/schema-ai-citations/) gained no AI citations against 4,000 that didn't (pages already cited)
 - **programmatic-seo**: For templated schema at scale
 - **site-architecture**: For breadcrumb structure and navigation schema planning
 
 ## Attribution
 **Forked from** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — MIT licensed, Copyright (c) Corey Haines.
 
-Tracks upstream `schema-markup` 1.1.0 (commit e4283c6, 2026-03-04). Upstream is now `schema` 2.0.2 (commit 88c79f6, checked 2026-11-01). Full license: `licenses/marketingskills-MIT.txt`.
+Tracks upstream `schema-markup` 1.1.0 (commit e4283c6, 2026-03-04). Upstream is now `schema` 2.0.2 (commit 88c79f6, checked 2026-11-01). Corrected here on 2027-01-01 (local 1.1.1): FAQ and How-to rich results have ended, and schema isn't a way into AI answers. Full license: `licenses/marketingskills-MIT.txt`.
