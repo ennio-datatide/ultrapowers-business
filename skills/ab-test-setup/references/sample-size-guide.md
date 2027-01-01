@@ -31,7 +31,7 @@ Reference for calculating sample sizes and test duration.
 - Implementation cost (worth the effort?)
 - Realistic expectations (what have past tests shown?)
 
-**Statistical significance (95%)**: Means there's less than 5% chance the observed difference is due to random chance.
+**Statistical significance (95%)**: If both versions were equal, you'd see a difference this big less than 5% of the time ([Greenland and others, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/), read 2027-01-01).
 
 **Statistical power (80%)**: Means if there's a real effect of size MDE, you have 80% chance of detecting it.
 
@@ -39,55 +39,57 @@ Reference for calculating sample sizes and test duration.
 
 ## Sample Size Quick Reference Tables
 
+Recalculated on 2027-01-01 with the standard formula for two proportions: 95% confidence in both directions, 80% power, rounded.
+
 ### Conversion Rate: 1%
 
 | Lift to Detect | Sample per Variant | Total Sample |
 |----------------|-------------------|--------------|
-| 5% (1% → 1.05%) | 1,500,000 | 3,000,000 |
-| 10% (1% → 1.1%) | 380,000 | 760,000 |
-| 20% (1% → 1.2%) | 97,000 | 194,000 |
-| 50% (1% → 1.5%) | 16,000 | 32,000 |
-| 100% (1% → 2%) | 4,200 | 8,400 |
+| 5% (1% → 1.05%) | 640,000 | 1,280,000 |
+| 10% (1% → 1.1%) | 160,000 | 320,000 |
+| 20% (1% → 1.2%) | 43,000 | 86,000 |
+| 50% (1% → 1.5%) | 7,700 | 15,400 |
+| 100% (1% → 2%) | 2,300 | 4,600 |
 
 ### Conversion Rate: 3%
 
 | Lift to Detect | Sample per Variant | Total Sample |
 |----------------|-------------------|--------------|
-| 5% (3% → 3.15%) | 480,000 | 960,000 |
-| 10% (3% → 3.3%) | 120,000 | 240,000 |
-| 20% (3% → 3.6%) | 31,000 | 62,000 |
-| 50% (3% → 4.5%) | 5,200 | 10,400 |
-| 100% (3% → 6%) | 1,400 | 2,800 |
+| 5% (3% → 3.15%) | 210,000 | 420,000 |
+| 10% (3% → 3.3%) | 53,000 | 106,000 |
+| 20% (3% → 3.6%) | 14,000 | 28,000 |
+| 50% (3% → 4.5%) | 2,500 | 5,000 |
+| 100% (3% → 6%) | 750 | 1,500 |
 
 ### Conversion Rate: 5%
 
 | Lift to Detect | Sample per Variant | Total Sample |
 |----------------|-------------------|--------------|
-| 5% (5% → 5.25%) | 280,000 | 560,000 |
-| 10% (5% → 5.5%) | 72,000 | 144,000 |
-| 20% (5% → 6%) | 18,000 | 36,000 |
-| 50% (5% → 7.5%) | 3,100 | 6,200 |
-| 100% (5% → 10%) | 810 | 1,620 |
+| 5% (5% → 5.25%) | 120,000 | 240,000 |
+| 10% (5% → 5.5%) | 31,000 | 62,000 |
+| 20% (5% → 6%) | 8,200 | 16,400 |
+| 50% (5% → 7.5%) | 1,500 | 3,000 |
+| 100% (5% → 10%) | 430 | 860 |
 
 ### Conversion Rate: 10%
 
 | Lift to Detect | Sample per Variant | Total Sample |
 |----------------|-------------------|--------------|
-| 5% (10% → 10.5%) | 130,000 | 260,000 |
-| 10% (10% → 11%) | 34,000 | 68,000 |
-| 20% (10% → 12%) | 8,700 | 17,400 |
-| 50% (10% → 15%) | 1,500 | 3,000 |
-| 100% (10% → 20%) | 400 | 800 |
+| 5% (10% → 10.5%) | 58,000 | 116,000 |
+| 10% (10% → 11%) | 15,000 | 30,000 |
+| 20% (10% → 12%) | 3,800 | 7,600 |
+| 50% (10% → 15%) | 690 | 1,380 |
+| 100% (10% → 20%) | 200 | 400 |
 
 ### Conversion Rate: 20%
 
 | Lift to Detect | Sample per Variant | Total Sample |
 |----------------|-------------------|--------------|
-| 5% (20% → 21%) | 60,000 | 120,000 |
-| 10% (20% → 22%) | 16,000 | 32,000 |
-| 20% (20% → 24%) | 4,000 | 8,000 |
-| 50% (20% → 30%) | 700 | 1,400 |
-| 100% (20% → 40%) | 200 | 400 |
+| 5% (20% → 21%) | 26,000 | 52,000 |
+| 10% (20% → 22%) | 6,500 | 13,000 |
+| 20% (20% → 24%) | 1,700 | 3,400 |
+| 50% (20% → 30%) | 290 | 580 |
+| 100% (20% → 40%) | 81 | 162 |
 
 ---
 
@@ -98,6 +100,8 @@ Reference for calculating sample sizes and test duration.
 ```
 Duration (days) = (Sample per variant × Number of variants) / (Daily traffic × % exposed)
 ```
+
+For equal splits only (our calculation). With 90/10 or 80/20, work out the days for the smaller version alone, from its own share of the traffic: 1,500 people at 10% of 300 a day are 50 days.
 
 ### Examples
 
@@ -254,7 +258,12 @@ Baseline conversion rate: _____
 MDE I care about: _____
 
 Sample needed per variant: _____ (from tables above)
-Days to run: Sample / Daily traffic = _____
+Number of variants: _____ (2 for A/B)
+Share of traffic in the test: _____ (1 for everybody, 0.5 for half)
+Days to run: (Sample × Variants) / (Daily traffic × Share) = _____
+
+Our calculation. Example: 1,500 per variant, 2 variants, 300 visitors a day.
+Everybody in the test: 3,000 / 300 = 10 days. Half of them: 3,000 / 150 = 20 days.
 
 If days > 60: Consider alternatives
 If days > 30: Acceptable for high-impact tests

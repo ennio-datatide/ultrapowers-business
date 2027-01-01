@@ -72,7 +72,7 @@ Start a new session and ask for something like "write me a cold email sequence" 
 | Skill | What it covers |
 |-------|---------------|
 | `seo-audit` | Site-wide SEO analysis, technical issues, content gaps |
-| `ai-seo` | AI search optimization, LLM visibility, answer engine strategy |
+| `ai-seo` | Getting found, cited and recommended by ChatGPT, Claude, Gemini, Google's AI answers and Grok, with the evidence for each step |
 | `programmatic-seo` | Template-driven pages at scale, dynamic content generation |
 | `site-architecture` | Information architecture, URL structure, internal linking |
 | `schema-markup` | Structured data, rich snippets, JSON-LD implementation |
@@ -97,7 +97,7 @@ Start a new session and ask for something like "write me a cold email sequence" 
 | `popup-cro` | Exit intent, scroll triggers, timing, frequency capping |
 | `paywall-upgrade-cro` | Free-to-paid conversion, plan comparison, upgrade triggers |
 | `ab-test-setup` | Experiment design, statistical significance, test duration |
-| `analytics-tracking` | Event tracking, funnel analysis, attribution |
+| `analytics-tracking` | Event tracking, your own record of sign-ups and sales, programs that open ad links, "don't track" signals |
 
 ### Outbound and Sales
 

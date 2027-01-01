@@ -1,8 +1,8 @@
 ---
 name: form-cro
-description: When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or checkout forms. Also use when the user mentions "form optimization," "lead form conversions," "form friction," "form fields," "form completion rate," "contact form," "nobody fills out our form," "form abandonment," "too many fields," "demo request form," or "lead form isn't converting." Use this for any non-signup form that captures information. For signup/registration forms, see signup-flow-cro. For popups containing forms, see popup-cro.
+description: When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or checkout forms. Also use when the user mentions "form optimization," "lead form conversions," "form friction," "form fields," "form completion rate," "contact form," "nobody fills out our form," "form abandonment," "too many fields," "demo request form," or "lead form isn't converting." Use this for any non-signup form that captures information. Signing up for a free class or a list counts as a lead form and belongs here. For creating an account or starting a trial, see signup-flow-cro. For popups containing forms, see popup-cro.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Form CRO
@@ -41,15 +41,24 @@ Before providing recommendations, identify:
 ## Core Principles
 
 ### 1. Every Field Has a Cost
-Each field reduces completion rate. Rule of thumb:
-- 3 fields: Baseline
-- 4-6 fields: 10-25% reduction
-- 7+ fields: 25-50%+ reduction
+Each field can lose people, and how many depends on the form. In one test, the form that also asked for a job title got 51%, and the same offer without it 57% ([MarketingSherpa, 2013](https://marketingsherpa.com/article/case-study/how-one-additional-form-field), warm email readers, read 2027-01-01). Don't promise a percentage for yours (Opinion).
 
 For each field, ask:
 - Is this absolutely necessary before we can help them?
 - Can we get this information another way?
 - Can we ask this later?
+
+**Ask one question after the sign-up, not a longer form.** When you'd like to know something but don't need it to help them, put it on the thank-you page:
+
+- One question, optional, with a button of its own. The sign-up is already saved, so it can't be lost.
+- Something they can answer in a line. *Example, invented: "What do you bake most, and who for?"*
+- Ask everybody, not only buyers. Otherwise you can't compare the two.
+- Save "didn't answer" apart from "no". Few answers describe those people and prove nothing about the rest.
+- Before it goes live, the privacy policy says what you'll use the answer for. Never ask there for health, beliefs or money trouble.
+
+The box that asks permission for marketing emails isn't one of these questions. Where the law wants it, it stays on the form: optional, empty at the start, and naming the sender. What to write beside it, with the sources, is in **email-sequence**, "Permission first".
+
+*Opinion. We use it ourselves, and haven't compared it with a field in the form.*
 
 ### 2. Value Must Exceed Effort
 - Clear value proposition above form
@@ -85,8 +94,7 @@ For each field, ask:
 
 ### Company/Organization
 - Auto-suggest for faster entry
-- Enrichment after submission (Clearbit, etc.)
-- Consider inferring from email domain
+- Looking people up in other databases is another use of their data (Opinion). Say it in the privacy policy first, and in the EU check `gdpr-compliance`
 
 ### Job Title/Role
 - Dropdown if categories matter
@@ -225,7 +233,7 @@ Examples:
 ## Trust and Friction Reduction
 
 ### Near the Form
-- Privacy statement: "We'll never share your info"
+- One true sentence on what happens with their data. "We'll never share your info" is false if an email service, an ad pixel or an AI tool gets it (Opinion)
 - Security badges if collecting sensitive data
 - Testimonial or social proof
 - Expected response time
@@ -237,8 +245,7 @@ Examples:
 - Generous white space
 
 ### Addressing Objections
-- "No spam, unsubscribe anytime"
-- "We won't share your number"
+- "Unsubscribe anytime", if it's true (Opinion)
 - "No credit card required"
 
 ---
@@ -248,7 +255,7 @@ Examples:
 ### Lead Capture (Gated Content)
 - Minimum viable fields (often just email)
 - Clear value proposition for what they get
-- Consider asking enrichment questions post-download
+- Ask one optional question after the download (Opinion)
 - Test email-only vs. email + name
 
 ### Contact Form
@@ -313,7 +320,7 @@ Examples:
 ### Form Audit
 For each issue:
 - **Issue**: What's wrong
-- **Impact**: Estimated effect on conversions
+- **Impact**: High, medium or low, and why. No invented percentage (Opinion)
 - **Fix**: Specific recommendation
 - **Priority**: High/Medium/Low
 
@@ -332,81 +339,13 @@ Ideas to A/B test with expected outcomes
 
 ## Experiment Ideas
 
-### Form Structure Experiments
+Only with enough people to read the result (see **ab-test-setup**). We'd start with these (Opinion):
 
-**Layout & Flow**
-- Single-step form vs. multi-step with progress bar
-- 1-column vs. 2-column field layout
-- Form embedded on page vs. separate page
-- Vertical vs. horizontal field alignment
-- Form above fold vs. after content
-
-**Field Optimization**
-- Reduce to minimum viable fields
-- Add or remove phone number field
-- Add or remove company/organization field
-- Test required vs. optional field balance
-- Use field enrichment to auto-fill known data
-- Hide fields for returning/known visitors
-
-**Smart Forms**
-- Add real-time validation for emails and phone numbers
-- Progressive profiling (ask more over time)
-- Conditional fields based on earlier answers
-- Auto-suggest for company names
-
----
-
-### Copy & Design Experiments
-
-**Labels & Microcopy**
-- Test field label clarity and length
-- Placeholder text optimization
-- Help text: show vs. hide vs. on-hover
-- Error message tone (friendly vs. direct)
-
-**CTAs & Buttons**
-- Button text variations ("Submit" vs. "Get My Quote" vs. specific action)
-- Button color and size testing
-- Button placement relative to fields
-
-**Trust Elements**
-- Add privacy assurance near form
-- Show trust badges next to submit
-- Add testimonial near form
-- Display expected response time
-
----
-
-### Form Type-Specific Experiments
-
-**Demo Request Forms**
-- Test with/without phone number requirement
-- Add "preferred contact method" choice
-- Include "What's your biggest challenge?" question
-- Test calendar embed vs. form submission
-
-**Lead Capture Forms**
-- Email-only vs. email + name
-- Test value proposition messaging above form
-- Gated vs. ungated content strategies
-- Post-submission enrichment questions
-
-**Contact Forms**
-- Add department/topic routing dropdown
-- Test with/without message field requirement
-- Show alternative contact methods (chat, phone)
-- Expected response time messaging
-
----
-
-### Mobile & UX Experiments
-
-- Larger touch targets for mobile
-- Test appropriate keyboard types by field
-- Sticky submit button on mobile
-- Auto-focus first field on page load
-- Test form container styling (card vs. minimal)
+- Fewer fields, or one moved to after the sign-up
+- One step against several, for long forms
+- What they get, said above the form
+- The button's words
+- A phone number: required, optional or gone
 
 ---
 

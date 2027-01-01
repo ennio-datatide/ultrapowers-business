@@ -4,15 +4,15 @@
     {
       "id": 1,
       "prompt": "Audit our demo request form. It currently has these fields: First Name, Last Name, Work Email, Phone Number, Company Name, Company Size, Job Title, Industry, Current Solution, Budget Range, and a 'Tell us about your needs' textarea. Our conversion rate is 3.1% and we want to improve it.",
-      "expected_output": "Should check for product-marketing-context.md first. Should apply the 'every field has a cost' principle — 11 fields is excessive for a demo form. Should reference the field cost data (3 fields baseline, 7+ fields = 25-50% conversion reduction). Should evaluate each field: which are essential for demo prep, which can be collected later or inferred. Should recommend cutting to essential fields (likely Work Email, Company Name, and maybe one qualifier). Should provide audit findings in the structured format (Issue, Impact, Fix, Priority). Should recommend Quick Wins, High-Impact Changes, and Test Ideas.",
+      "expected_output": "Should use product-marketing-context.md if it exists, or state its assumptions. Should apply the 'every field has a cost' principle — 11 fields is excessive for a demo form. Should say that each extra field can lose people, without promising a percentage. Should evaluate each field: which are essential for demo prep, which can be collected later or inferred. Should recommend cutting to essential fields (likely Work Email, Company Name, and maybe one qualifier). Should provide audit findings in the structured format (Issue, Impact, Fix, Priority). Should give the recommended form (fields, order, wording) and ideas to test.",
       "assertions": [
-        "Checks for product-marketing-context.md",
+        "Uses product-marketing-context.md if there is one, or says what it assumes without it",
         "Applies 'every field has a cost' principle",
-        "References field count impact data",
+        "Says that each extra field can lose people, without promising a percentage",
         "Evaluates each field for necessity",
         "Recommends cutting to essential fields",
         "Provides findings in structured format (Issue, Impact, Fix, Priority)",
-        "Includes Quick Wins, High-Impact Changes, Test Ideas"
+        "Includes a recommended form (fields, order, wording) and ideas to test"
       ],
       "files": []
     },
@@ -33,7 +33,7 @@
     {
       "id": 3,
       "prompt": "should we use a single-step or multi-step form for our quote request? we need company info, project details, timeline, and budget.",
-      "expected_output": "Should trigger on casual phrasing. Should apply the multi-step form guidance — with this many required data types, multi-step is likely better. Should reference the threshold: multi-step recommended when more than 5-6 fields. Should recommend grouping by type (contact info → project details → budget/timeline). Should include progress indicator recommendation. Should apply best practices: easy questions first, save progress, allow back navigation. Should note that multi-step often increases completion for longer forms.",
+      "expected_output": "Should trigger on casual phrasing. Should apply the multi-step form guidance — with this many required data types, multi-step is likely better. Should reference the threshold: multi-step recommended when more than 5-6 fields. Should recommend grouping by type (contact info → project details → budget/timeline). Should include progress indicator recommendation. Should apply best practices: easy questions first, save progress, allow back navigation. Should say that steps can help with longer forms, without promising a result.",
       "assertions": [
         "Triggers on casual phrasing",
         "Recommends multi-step based on field count",
@@ -41,7 +41,7 @@
         "Suggests logical field grouping",
         "Recommends progress indicator",
         "Applies multi-step best practices",
-        "Notes multi-step increases completion for longer forms"
+        "Says that steps can help with longer forms, without promising more completions"
       ],
       "files": []
     },
@@ -83,6 +83,19 @@
         "Recognizes this as signup flow optimization",
         "References or defers to signup-flow-cro skill",
         "Does not attempt full signup form optimization using general form CRO patterns"
+      ],
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "My sign-up for a free gardening class asks only for name and email. I'd love to know what kind of garden people have and how big. Should I add two fields? We say 'we never share your data' under the button, and we use an email service and a Meta pixel.",
+      "expected_output": "Keep the form. One optional question after the sign-up. Policy first. The 'never share' line is false with an email service and a pixel. No invented percentage.",
+      "assertions": [
+        "Keeps name and email as the only required fields",
+        "Puts one optional question after the sign-up",
+        "Says that the 'never share' line isn't true and rewrites it",
+        "Says the privacy policy must cover the answer before asking",
+        "Doesn't promise a percentage of lost or gained sign-ups as a fact"
       ],
       "files": []
     }

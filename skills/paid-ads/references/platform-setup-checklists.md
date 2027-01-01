@@ -4,11 +4,17 @@ Complete setup checklists for major ad platforms.
 
 ## Contents
 - Google Ads Setup (Account Foundation, Conversion Tracking, Analytics Integration, Audience Setup, Campaign Readiness, Ad Extensions, Brand Protection)
-- Meta Ads Setup (Business Manager Foundation, Pixel & Tracking, Domain & Aggregated Events, Audience Setup, Catalog, Creative Assets, Compliance)
+- Meta Ads Setup (Business Manager Foundation, Pixel & Tracking, Domain, Audience Setup, Catalog, Creative Assets, Compliance)
 - LinkedIn Ads Setup (Campaign Manager Foundation, Insight Tag & Tracking, Audience Setup, Lead Gen Forms, Document Ads, Creative Assets, Budget Considerations)
 - Twitter/X Ads Setup (Account Foundation, Tracking, Audience Setup, Creative)
 - TikTok Ads Setup (Account Foundation, Pixel & Tracking, Audience Setup, Creative)
 - Universal Pre-Launch Checklist
+
+## For Every Platform: Permission First
+
+*Our careful choice (Opinion). The law by place, with sources, is in the file named below. The consent lines in the lists further down follow it and have the same backing.*
+
+Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent from your server, and lists of customers' emails. Leave out anybody who refused, took the yes back, or whose browser sends Global Privacy Control or Do Not Track. In the EU each one needs its own legal basis, and platforms add their own conditions. See **analytics-tracking**, `references/own-record.md`.
 
 ## Google Ads Setup
 
@@ -21,7 +27,7 @@ Complete setup checklists for major ad platforms.
 
 ### Conversion Tracking
 
-- [ ] Google tag installed on all pages
+- [ ] Google tag installed, waiting for consent where the visitor's place asks for it
 - [ ] Conversion actions created (purchase, lead, signup)
 - [ ] Conversion values assigned (if applicable)
 - [ ] Enhanced conversions enabled
@@ -42,13 +48,12 @@ Complete setup checklists for major ad platforms.
   - All visitors (180 days)
   - Key page visitors (pricing, demo, features)
   - Converters (for exclusion)
-- [ ] Customer match lists uploaded
-- [ ] Similar audiences enabled
+- [ ] Customer match lists uploaded, only with people who may be on them
 
 ### Campaign Readiness
 
 - [ ] Negative keyword lists created:
-  - Universal negatives (free, jobs, careers, reviews, complaints)
+  - Universal negatives ("free" unless your offer is free, jobs, careers, reviews, complaints) (Opinion)
   - Competitor negatives (if needed)
   - Irrelevant industry terms
 - [ ] Location targeting set (include/exclude)
@@ -86,24 +91,21 @@ Complete setup checklists for major ad platforms.
 
 ### Pixel & Tracking
 
-- [ ] Meta Pixel installed on all pages
+- [ ] Meta Pixel installed, waiting for consent where the visitor's place asks for it, and off for browsers that send Global Privacy Control or Do Not Track (see **analytics-tracking**)
 - [ ] Standard events configured:
   - PageView (automatic)
   - ViewContent (product/feature pages)
-  - Lead (form submissions)
+  - Lead (once the lead has been saved) (Opinion)
   - Purchase (conversions)
   - AddToCart (if e-commerce)
   - InitiateCheckout (if e-commerce)
-- [ ] Conversions API (CAPI) set up for server-side tracking
+- [ ] Conversions API (CAPI) set up for server-side tracking, with the same yes or no as the pixel. Sending from your server doesn't get around a refusal
 - [ ] Event Match Quality score > 6
 - [ ] Test events in Events Manager
 
-### Domain & Aggregated Events
+### Domain
 
 - [ ] Domain verified in Business Manager
-- [ ] Aggregated Event Measurement configured
-- [ ] Top 8 events prioritized in order of importance
-- [ ] Web events prioritized for iOS 14+ tracking
 
 ### Audience Setup
 
@@ -152,7 +154,7 @@ Complete setup checklists for major ad platforms.
 
 ### Insight Tag & Tracking
 
-- [ ] LinkedIn Insight Tag installed on all pages
+- [ ] LinkedIn Insight Tag installed, with the same consent rules
 - [ ] Tag verified and firing
 - [ ] Conversion tracking configured:
   - URL-based conversions
@@ -165,7 +167,7 @@ Complete setup checklists for major ad platforms.
   - Website retargeting audiences
   - Company list uploaded (for ABM)
   - Contact list uploaded
-- [ ] Lookalike audiences created
+- [ ] No plan that needs new lookalike audiences: LinkedIn ended them on 29 February 2024 ([LinkedIn](https://www.linkedin.com/help/lms/answer/a420552/linkedin-matched-audiences?lang=en), read 2027-01-01)
 - [ ] Saved audiences for common targeting
 
 ### Lead Gen Forms (if using)
@@ -265,7 +267,7 @@ Complete setup checklists for major ad platforms.
 
 Before launching any campaign:
 
-- [ ] Conversion tracking tested with real conversion
+- [ ] One test sign-up and one test sale recorded once, marked as tests and out of the totals (Opinion)
 - [ ] Landing page loads fast (<3 sec)
 - [ ] Landing page mobile-friendly
 - [ ] UTM parameters working
