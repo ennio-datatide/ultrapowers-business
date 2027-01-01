@@ -12,7 +12,7 @@ Complete setup checklists for major ad platforms.
 
 ## For Every Platform: Permission First
 
-*Our careful choice (Opinion). The law by place, with sources, is in the file named below.*
+*Our careful choice (Opinion). The law by place, with sources, is in the file named below. The consent lines in the lists further down follow it and have the same backing.*
 
 Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent from your server, and lists of customers' emails. Leave out anybody who refused, took the yes back, or whose browser sends Global Privacy Control or Do Not Track. In the EU each one needs its own legal basis, and platforms add their own conditions. See **analytics-tracking**, `references/own-record.md`.
 
@@ -53,7 +53,7 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
 ### Campaign Readiness
 
 - [ ] Negative keyword lists created:
-  - Universal negatives ("free" unless your offer is free, jobs, careers, reviews, complaints)
+  - Universal negatives ("free" unless your offer is free, jobs, careers, reviews, complaints) (Opinion)
   - Competitor negatives (if needed)
   - Irrelevant industry terms
 - [ ] Location targeting set (include/exclude)
@@ -95,7 +95,7 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
 - [ ] Standard events configured:
   - PageView (automatic)
   - ViewContent (product/feature pages)
-  - Lead (once the lead has been saved)
+  - Lead (once the lead has been saved) (Opinion)
   - Purchase (conversions)
   - AddToCart (if e-commerce)
   - InitiateCheckout (if e-commerce)
@@ -267,7 +267,7 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
 
 Before launching any campaign:
 
-- [ ] One test sign-up and one test sale recorded once, marked as tests and out of the totals
+- [ ] One test sign-up and one test sale recorded once, marked as tests and out of the totals (Opinion)
 - [ ] Landing page loads fast (<3 sec)
 - [ ] Landing page mobile-friendly
 - [ ] UTM parameters working

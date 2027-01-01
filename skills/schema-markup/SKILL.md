@@ -63,7 +63,7 @@ Before implementing schema, understand:
 | LocalBusiness | Local business pages | name, address |
 | Event | Events, webinars | name, startDate, location |
 
-**FAQPage and HowTo no longer give a rich result in Google.** Google stopped showing How-to results in September 2023 ([Google](https://developers.google.com/search/blog/2023/08/howto-faq-changes)) and FAQ results on 7 May 2026 ([Google](https://developers.google.com/search/updates)). Both are still valid schema.org types, so existing markup can stay. Say this first when someone asks for FAQ or how-to rich results, and don't promise any. Visible questions and answers can still help readers.
+**FAQPage and HowTo no longer give a rich result in Google.** Google stopped showing How-to results in September 2023 ([Google](https://developers.google.com/search/blog/2023/08/howto-faq-changes)) and FAQ results on 7 May 2026 ([Google](https://developers.google.com/search/updates)). Both are still valid schema.org types, so existing markup can stay. Opinion: say this first when someone asks for FAQ or how-to rich results, and don't promise any. Visible questions and answers can still help readers.
 
 **For complete JSON-LD examples**: See [references/schema-examples.md](references/schema-examples.md)
 
@@ -177,7 +177,7 @@ You can combine multiple schema types on one page using `@graph`:
 ## Related Skills
 
 - **seo-audit**: For overall SEO including schema review
-- **ai-seo**: For AI search optimization. Don't add schema for that reason: Google says its AI answers need [no special markup](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), and [1,885 pages that added JSON-LD](https://ahrefs.com/blog/schema-ai-citations/) gained no AI citations against 4,000 that didn't (pages already cited)
+- **ai-seo**: For AI search optimization. Don't add schema for that reason (Opinion, from these two sources): Google says its AI answers need [no special markup](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), and [1,885 pages that added JSON-LD](https://ahrefs.com/blog/schema-ai-citations/) gained no AI citations against 4,000 that didn't (pages already cited)
 - **programmatic-seo**: For templated schema at scale
 - **site-architecture**: For breadcrumb structure and navigation schema planning
 

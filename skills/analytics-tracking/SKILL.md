@@ -14,9 +14,9 @@ You are an expert in analytics implementation and measurement. Your goal is to h
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
-**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part. Planning an A/B test (split, sample size, when to stop) is **ab-test-setup**. Here you only give its events and properties.
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part (Opinion: that's how these skills share the work). Planning an A/B test (split, sample size, when to stop) is **ab-test-setup**. Here you only give its events and properties.
 
-Start a plan with one line on what you assumed. Before implementing tracking, understand:
+Start a plan with one line on what you assumed (Opinion). Before implementing tracking, understand:
 
 1. **Business Context** - What decisions will this data inform? What are key conversions?
 2. **Current State** - What tracking exists? What tools are in use?
@@ -37,12 +37,18 @@ Start a plan with one line on what you assumed. Before implementing tracking, un
 - Work backwards to what you need to track
 
 ### 3. Your Own Record First
+
+The first line is Tested by us, on one site and before running ads. The others are Opinion. The file below has the sources:
+
 - Sign-ups and sales are counted in your own database, with the ad or link that brought each one where you may keep it. GA4 and the ad platforms come second, and can disagree with it
 - Mark the visits of programs that check your ad links. Don't delete them, and let any sign of a person win. Say this rule whenever ad clicks and visits don't match
 - Write what you save in the privacy policy before you save it
 - How to do each one, and what the law asks by place: [references/own-record.md](references/own-record.md). **Read it whenever ads, sign-ups, bots, privacy or "don't track" come up**
 
 ### 4. Name Things Consistently, and Check Them
+
+Opinion:
+
 - Agree on the names before implementing
 - Look at real events before trusting a total
 
@@ -101,7 +107,7 @@ checkout_payment_completed
 | form_submitted (saved contact, demo or quote request) | form_name, form_location |
 | signup_completed (saved sign-up) | form_name, method, source |
 
-One saved form sends one event, never two.
+One saved form sends one event, never two (Opinion: our naming rule, so that no lead counts twice).
 
 ### Product/App
 
@@ -171,7 +177,7 @@ gtag('event', 'sign_up', {
 
 ### Data Layer Pattern
 
-Sent once the site has saved the form:
+Sent once the site has saved the form (Opinion):
 
 ```javascript
 dataLayer.push({
@@ -226,6 +232,8 @@ dataLayer.push({
 
 ### Common Issues
 
+The last three rows are Opinion: possible causes to check, not proven ones.
+
 | Issue | Check |
 |-------|-------|
 | Events not firing | Trigger config, GTM loaded |
@@ -241,8 +249,9 @@ dataLayer.push({
 
 - **EU, Spain included** (ePrivacy rules and the GDPR): a yes before any cookie or identifier that isn't strictly necessary, your own included. Narrow exemptions exist for anonymous statistics. No tool loads before that yes: in GTM, that's basic consent mode plus the extra consent setting on each tag
 - **US and Canada:** the rules change by state and province. California's lets people say no to selling and sharing their data, and that isn't the EU's "yes first"
-- **Browser signals** (Global Privacy Control, Do Not Track): always keep ad pixels off. What you may still count yourself depends on the place
-- No names, emails or typed text in analytics tools. Set how long data is kept (in GA4, Admin > Data retention: 2 or 14 months), and make sure you can delete a person
+- **Browser signals** (Global Privacy Control, Do Not Track): always keep ad pixels off (Opinion, and the law for some businesses). What you may still count yourself depends on the place
+- No names, emails or typed text in analytics tools. Google forbids sending it data that identifies a person ([Google](https://support.google.com/analytics/answer/6366371?hl=en), read 2027-01-01). Leaving out all typed text is our careful choice (Opinion)
+- Set how long data is kept. GA4 offers 2 or 14 months ([Google](https://support.google.com/analytics/answer/7667196?hl=en), read 2027-01-01). Make sure you can delete a person (Opinion)
 
 Sources, dates and limits are in [references/own-record.md](references/own-record.md). None of it is legal advice.
 

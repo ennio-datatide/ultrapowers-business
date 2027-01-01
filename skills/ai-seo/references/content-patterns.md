@@ -1,6 +1,6 @@
 # Page shapes
 
-For readers first. No format has been shown to raise citations on its own. In one large study FAQ blocks and structured data stopped mattering once pages of the same site were compared (Association, evidence.md 7). What helps is that the page is about the question and has something in it that others don't.
+For readers first. No format has been shown to raise citations on its own. In one large study FAQ blocks and structured data stopped mattering once pages of the same site were compared (Association, evidence.md 7). What helps is that the page is about the question and has something in it that others don't (Opinion). The lists below are Opinion too, except where a level is given.
 
 ## The facts page
 

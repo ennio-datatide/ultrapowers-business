@@ -41,7 +41,7 @@ Before providing recommendations, identify:
 ## Core Principles
 
 ### 1. Every Field Has a Cost
-Each field can lose people, and how many depends on the form. In one test, the form that also asked for a job title got 51%, and the same offer without it 57% ([MarketingSherpa, 2013](https://marketingsherpa.com/article/case-study/how-one-additional-form-field), warm email readers, read 2027-01-01). Don't promise a percentage for yours.
+Each field can lose people, and how many depends on the form. In one test, the form that also asked for a job title got 51%, and the same offer without it 57% ([MarketingSherpa, 2013](https://marketingsherpa.com/article/case-study/how-one-additional-form-field), warm email readers, read 2027-01-01). Don't promise a percentage for yours (Opinion).
 
 For each field, ask:
 - Is this absolutely necessary before we can help them?
@@ -56,7 +56,7 @@ For each field, ask:
 - Save "didn't answer" apart from "no". Few answers describe those people and prove nothing about the rest.
 - Before it goes live, the privacy policy says what you'll use the answer for. Never ask there for health, beliefs or money trouble.
 
-The box that asks permission for marketing emails isn't one of these questions. Where the law wants it, it stays on the form: optional, empty at the start, and naming the sender. What to write beside it is in **email-sequence**, "Permission first".
+The box that asks permission for marketing emails isn't one of these questions. Where the law wants it, it stays on the form: optional, empty at the start, and naming the sender. What to write beside it, with the sources, is in **email-sequence**, "Permission first".
 
 *Opinion. We use it ourselves, and haven't compared it with a field in the form.*
 
@@ -233,7 +233,7 @@ Examples:
 ## Trust and Friction Reduction
 
 ### Near the Form
-- One true sentence on what happens with their data. "We'll never share your info" is false if an email service, an ad pixel or an AI tool gets it
+- One true sentence on what happens with their data. "We'll never share your info" is false if an email service, an ad pixel or an AI tool gets it (Opinion)
 - Security badges if collecting sensitive data
 - Testimonial or social proof
 - Expected response time
@@ -245,7 +245,7 @@ Examples:
 - Generous white space
 
 ### Addressing Objections
-- "Unsubscribe anytime", if it's true
+- "Unsubscribe anytime", if it's true (Opinion)
 - "No credit card required"
 
 ---
@@ -255,7 +255,7 @@ Examples:
 ### Lead Capture (Gated Content)
 - Minimum viable fields (often just email)
 - Clear value proposition for what they get
-- Ask one optional question after the download
+- Ask one optional question after the download (Opinion)
 - Test email-only vs. email + name
 
 ### Contact Form
@@ -320,7 +320,7 @@ Examples:
 ### Form Audit
 For each issue:
 - **Issue**: What's wrong
-- **Impact**: High, medium or low, and why. No invented percentage
+- **Impact**: High, medium or low, and why. No invented percentage (Opinion)
 - **Fix**: Specific recommendation
 - **Priority**: High/Medium/Low
 

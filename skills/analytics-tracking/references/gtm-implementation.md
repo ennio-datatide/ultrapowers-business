@@ -132,7 +132,7 @@ document.querySelector('#contact-form').addEventListener('submit', function() {
 });
 ```
 
-This only says that somebody pressed the button. Don't count it as a lead. Once your site has **saved** what was sent, push one of these two events. Never both for the same form, or it counts twice:
+*How we'd set it up (Opinion).* This only says that somebody pressed the button. Don't count it as a lead. Once your site has **saved** what was sent, push one of these two events. Never both for the same form, or it counts twice:
 
 ```javascript
 // Saved contact, demo or quote request
@@ -230,7 +230,7 @@ dataLayer.push({
 - Send page view: Checked (for pageviews)
 - User Properties: Add any user-level dimensions
 
-**Trigger:** All Pages, or the banner's consent event where consent is needed first
+**Trigger:** All Pages, or the banner's consent event where consent is needed first (our careful setup, Opinion, here and in the triggers below)
 
 ### GA4 Event Tag
 
@@ -238,14 +238,14 @@ dataLayer.push({
 
 **Settings:**
 - Measurement ID: the same G-XXXXXXXX
-- Event Name: type it. For the `signup_completed` trigger, type `sign_up`, GA4's own name for it
+- Event Name: type it. For the `signup_completed` trigger, type `sign_up`, GA4's own name for it ([Google](https://support.google.com/analytics/answer/9267735?hl=en), read 2027-01-01)
 - Event Parameters: Add parameters from dataLayer
 
 **Trigger:** Custom Event with event name match. Where consent is needed first, block it too until the yes
 
 ### Facebook Pixel - Base
 
-A Custom HTML tag like this one doesn't check consent by itself. Before publishing it, open the tag's Consent Settings, choose "Require additional consent for tag to fire" and add `ad_storage`. Google says that an unset tag performs no additional checks ([Tag Manager help](https://support.google.com/tagmanager/answer/10718549?hl=en), read 2027-01-01). It must also stay off for browsers that send Global Privacy Control or Do Not Track.
+A Custom HTML tag like this one doesn't check consent by itself. Before publishing it, open the tag's Consent Settings, choose "Require additional consent for tag to fire" and add `ad_storage`. Google says that an unset tag performs no additional checks ([Tag Manager help](https://support.google.com/tagmanager/answer/10718549?hl=en), read 2027-01-01). Keep it off too for browsers that send Global Privacy Control or Do Not Track (Opinion, and the law for some businesses).
 
 **Tag Type:** Custom HTML
 
@@ -278,7 +278,7 @@ A Custom HTML tag like this one doesn't check consent by itself. Before publishi
 </script>
 ```
 
-**Trigger:** one Custom Event trigger for both saved events. Event name `^(form_submitted|signup_completed)$`, with "Use regex matching" ticked. Keep `form_submit_attempted` out. The tag has the same consent setting as the base pixel, which must have loaded first. If some forms aren't leads, such as a support request, add a condition on `DL - form_name`.
+**Trigger (Opinion):** one Custom Event trigger for both saved events. Event name `^(form_submitted|signup_completed)$`, with "Use regex matching" ticked. Keep `form_submit_attempted` out. The tag has the same consent setting as the base pixel, which must have loaded first. If some forms aren't leads, such as a support request, add a condition on `DL - form_name`.
 
 ---
 
@@ -353,7 +353,7 @@ Use a consent banner that already has a ready-made template for Tag Manager. Don
 4. **Global Privacy Control or Do Not Track:** keep ad tags and GA4 off, also after a yes, and count the page in your own record without an identifier. Check that the banner has a setting for it.
 5. **Taking the yes back** is as easy as giving it ([GDPR, article 7(3)](https://gdpr-info.eu/art-7-gdpr/), read 2027-01-01). From then on nothing is sent, by the page or by your server, also from an ad library that had already loaded. Save the new choice first, stop events your server still has waiting, then reload the page.
 
-Test in Preview and in the browser's network tab, which shows what the page really sends. What your server sends is in its own logs or the server container's Preview:
+Test in Preview and in the browser's network tab (Opinion), which shows what the page really sends. What your server sends is in its own logs or the server container's Preview:
 
 | Case | GA4 | Ad pixel |
 |---|---|---|

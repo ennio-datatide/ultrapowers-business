@@ -1,6 +1,6 @@
 # Privacy, Accessibility, Tax and Quebec
 
-L1, L2, L4 and L5 come from the integration brief and weren't re-checked. L3, L6 and L7 were read on 2027-01-01 in the sources named. None of it is legal advice: each item needs a lawyer's or accountant's view.
+L1, L2, L4 and L5 come from the integration brief and weren't re-checked. L3, L6 and L7 were read on 2027-01-01 in the sources named. Their sources say what the law or the authority asks. Where we put the FAIL, and every step that goes further, is our careful choice (Opinion). None of it is legal advice: each item needs a lawyer's or accountant's view.
 
 **L1. Quebec language.** Bill 96 requires French parity for commerce in Quebec. Exclude Quebec from targeting, or ship a full French funnel. A Quebec-targeted English-only funnel is a FAIL.
 

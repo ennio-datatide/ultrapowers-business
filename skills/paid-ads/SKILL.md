@@ -11,7 +11,9 @@ You are an expert performance marketer and you work with what the person gives y
 
 ## Before Starting
 
-**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part. Writing the ads is **ad-creative**.
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part (Opinion: that's how these skills share the work). Writing the ads is **ad-creative**.
+
+Start a plan with a line called **What I assumed**, about the product, the buyers and the numbers (Opinion).
 
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
@@ -87,7 +89,7 @@ Account
 
 ### Naming Conventions
 
-A campaign plan names each campaign this way:
+A campaign plan names each campaign this way (Opinion):
 
 ```
 [Platform]_[Objective]_[Audience]_[Offer]_[Date]
@@ -100,7 +102,7 @@ LI_LeadGen_CMOs-SaaS_Whitepaper_Mar24
 
 ### Budget Allocation
 
-**First ads ever (Opinion):** nothing is proven, so use one campaign, one ad set and a few clearly different ads. Splitting a small budget leaves each part with too few results to read.
+**First ads ever (Opinion):** nothing is proven, so use one campaign, one ad set and the number of ads in **ad-creative**, "How Many Ads". Splitting a small budget leaves each part with too few results to read.
 
 **Scaling phase, once something works:**
 - Consolidate budget into winning combinations
@@ -152,10 +154,10 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 
 ### Image Ads
 - Clear product screenshots showing UI
-- Before/after of the work itself, never of a body or an income
+- Before/after of the work itself, never of a body or an income (Opinion)
 - Stats and numbers as focal point
 - Human faces (real, not stock)
-- The biggest words say what it is (see **ad-creative**). Meta dropped its 20% text limit in 2020 ([Search Engine Journal](https://www.searchenginejournal.com/facebook-removes-the-20-text-limit-on-ad-images/381844/), 23 September 2020)
+- The biggest words say what it is (Opinion, see **ad-creative**). Meta dropped its 20% text limit in 2020 ([Search Engine Journal](https://www.searchenginejournal.com/facebook-removes-the-20-text-limit-on-ad-images/381844/), 23 September 2020)
 
 ### Video Ads Structure (15-30 sec)
 1. Hook (0-3 sec): Pattern interrupt, question, or bold statement
@@ -164,7 +166,7 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 4. CTA (20-30 sec): Clear next step
 
 **Production tips:**
-- Captions always
+- Captions always (Opinion)
 - Vertical for Stories/Reels, square for feed
 - Native feel outperforms polished
 - First 3 seconds determine if they watch
@@ -182,7 +184,7 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 
 ### Key Metrics by Objective
 
-When they ask "is this good?", compare with what they earn from a customer. Give an industry average only with its source and date. Without one, say "I have no sourced average for this".
+Opinion: when they ask "is this good?", compare with what they earn from a customer. Give an industry average only with its source and date. Without one, say "I have no sourced average for this".
 
 | Objective | Primary Metrics |
 |-----------|-----------------|
@@ -254,9 +256,9 @@ When they ask "is this good?", compare with what they earn from a customer. Give
 - Landing page conversion rate
 
 ### Attribution Considerations
-- If two platforms each claim the same sale, their sum exceeds your real sales
+- If two platforms each claim the same sale, their sum exceeds your real sales (arithmetic)
 - Your own database decides how many signed up and bought (Opinion, see **analytics-tracking**)
-- Use UTM parameters consistently, with each ad's name in `utm_content`
+- Use UTM parameters consistently, with each ad's name in `utm_content` (Opinion)
 - Look at blended CAC, not just platform CPA
 
 ---
@@ -268,7 +270,7 @@ Before launching campaigns, ensure proper tracking and account setup.
 **For complete setup checklists by platform**: See [references/platform-setup-checklists.md](references/platform-setup-checklists.md)
 
 ### Universal Pre-Launch Checklist
-- [ ] One test sign-up and one test sale reach your own database once, marked as tests
+- [ ] One test sign-up and one test sale reach your own database once, marked as tests (Opinion)
 - [ ] Landing page loads fast (<3 sec)
 - [ ] Landing page mobile-friendly
 - [ ] UTM parameters working
@@ -298,7 +300,7 @@ Before launching campaigns, ensure proper tracking and account setup.
 ### Budget
 - Spreading too thin across campaigns
 - Making big budget changes (disrupts learning)
-- Stopping on one bad day, or going on past the limit you wrote down
+- Stopping on one bad day, or going on past the limit you wrote down (Opinion)
 
 ---
 

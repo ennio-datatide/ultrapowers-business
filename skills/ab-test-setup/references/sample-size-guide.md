@@ -31,7 +31,7 @@ Reference for calculating sample sizes and test duration.
 - Implementation cost (worth the effort?)
 - Realistic expectations (what have past tests shown?)
 
-**Statistical significance (95%)**: If both versions were equal, you'd see a difference this big less than 5% of the time.
+**Statistical significance (95%)**: If both versions were equal, you'd see a difference this big less than 5% of the time ([Greenland and others, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/), read 2027-01-01).
 
 **Statistical power (80%)**: Means if there's a real effect of size MDE, you have 80% chance of detecting it.
 
@@ -101,7 +101,7 @@ Recalculated on 2027-01-01 with the standard formula for two proportions: 95% co
 Duration (days) = (Sample per variant × Number of variants) / (Daily traffic × % exposed)
 ```
 
-For equal splits only. With 90/10 or 80/20, work out the days for the smaller version alone, from its own share of the traffic: 1,500 people at 10% of 300 a day are 50 days.
+For equal splits only (our calculation). With 90/10 or 80/20, work out the days for the smaller version alone, from its own share of the traffic: 1,500 people at 10% of 300 a day are 50 days.
 
 ### Examples
 
@@ -262,7 +262,7 @@ Number of variants: _____ (2 for A/B)
 Share of traffic in the test: _____ (1 for everybody, 0.5 for half)
 Days to run: (Sample × Variants) / (Daily traffic × Share) = _____
 
-Example: 1,500 per variant, 2 variants, 300 visitors a day.
+Our calculation. Example: 1,500 per variant, 2 variants, 300 visitors a day.
 Everybody in the test: 3,000 / 300 = 10 days. Half of them: 3,000 / 150 = 20 days.
 
 If days > 60: Consider alternatives

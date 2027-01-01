@@ -25,11 +25,13 @@ Checked 2027-01-01. Levels: Official, Tested, Association, Opinion (see SKILL.md
 | A switch, not a crawler | `Google-Extended` | Out of Gemini's training **and** out of the sources of the Gemini app. Google Search and its AI answers don't change (Official, 23) |
 
 - `BraveSearchBot` follows the rules for Googlebot when it has no group of its own. It replaced `Bravebot` on 2026-12-30 (Official, 6).
-- A group for one bot replaces the `*` group for it, so repeat the rules you still want.
-- The simplest file is one `User-agent: *` group that allows everything public. Add others only for a decision that somebody made.
+- A group for one bot replaces the `*` group for it, so repeat the rules you still want (Opinion here, check each crawler's help).
+- The simplest file is one `User-agent: *` group that allows everything public. Add others only for a decision that somebody made (Opinion).
 - On Cloudflare: since 2026-09-15 there are separate controls for Search, Agent and Training. "Block" on Training also stops crawlers that do both jobs, Googlebot included. "Disallow AI Training" leaves search crawlers alone (Official, 17).
 
 ## A test for the firewall
+
+Opinion:
 
 1. Ask for the page with each user agent and compare the status and the size. This finds rules by name.
 2. Look in the CDN's bot report or the access log for real visits from the published addresses. Only this proves that they get in.

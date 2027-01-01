@@ -30,7 +30,7 @@ Good copy editing isn't about rewriting—it's about enhancing. Each pass focuse
 
 ### First, What Can Go?
 
-Do this before the sweeps. Most of them add words, so a text can pass all seven and still be too long. It happened to us: our own writing guide had many rules that added words and few that cut, and our pages grew with it (Tested by us, on length only).
+Do this before the sweeps. Most of them add words, so a text can pass all seven and still be too long. It happened to us: our own writing guide had many rules that added words and few that cut, and our pages grew with it (Tested by us, on length only). The five steps are Opinion.
 
 1. For each sentence ask: **what does the reader get here that they don't have yet?** Keep it for a benefit they want, proof, the answer to a real doubt, or a fact they need to decide.
 2. **Cut explanations, never proof.** Out: how it works inside, your reasons, a second example, a line that repeats the headline. Real quotes, real results and real work stay.
@@ -38,7 +38,7 @@ Do this before the sweeps. Most of them add words, so a text can pass all seven 
 4. Delete each block in turn and read what's left. If nobody would miss it, leave it out.
 5. At the end, check every fact again. Short versions turn "if" into "when" and "once" into "always".
 
-Then edit what's left through seven passes, each focusing on one dimension. For a page or a whole text, show a line for each sweep by its name, with what you found, even if it's "nothing". After each sweep, loop back to check previous sweeps aren't compromised.
+Then edit what's left through seven passes, each focusing on one dimension. For a page or a whole text, show a line for each sweep by its name, with what you found, even if it's "nothing" (Opinion). After each sweep, loop back to check previous sweeps aren't compromised.
 
 ### Sweep 1: Clarity
 
@@ -101,7 +101,7 @@ Then edit what's left through seven passes, each focusing on one dimension. For 
 - Features without benefits
 - Claims without consequences
 - Statements that don't connect to reader's life
-- Benefits the reader couldn't work out alone
+- Benefits the reader couldn't work out alone (Opinion)
 
 **The So What test:**
 For every statement, ask "Okay, so what?" If the copy doesn't answer that question with a deeper benefit, it needs work.
@@ -119,7 +119,7 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 **Process:**
 1. Read each claim and literally ask "so what?"
 2. Highlight claims missing the answer
-3. Say the benefit **instead of** the feature when you can. If the reader already sees it, add nothing
+3. Say the benefit **instead of** the feature when you can. If the reader already sees it, add nothing (Opinion)
 4. Ensure benefits connect to real reader desires
 
 **After this sweep:** Return to Voice and Tone, then Clarity.
@@ -190,7 +190,7 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 **Process:**
 1. Highlight vague words and phrases
 2. Ask "Can this be more specific?"
-3. Add numbers, timeframes, or examples that are true and that the author gave you. Otherwise leave `[NUMBER: source]`
+3. Add numbers, timeframes, or examples that are true and that the author gave you. Otherwise leave `[NUMBER: source]` (Opinion)
 4. Remove content that can't be made specific (it's probably filler)
 
 **After this sweep:** Return to Prove It, So What, Voice and Tone, then Clarity.
@@ -319,6 +319,8 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 
 ## Final Checks
 
+Opinion, from the steps above:
+
 - [ ] Shorter than it was, unless what was added is proof or an answer
 - [ ] Nothing that was proof has gone
 - [ ] Every claim, number and quote is true and has a source
@@ -332,7 +334,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 
 ### Problem: Wall of Features
 **Symptom:** List of what the product does without why it matters
-**Fix:** Keep the three to five that matter, each said as what the reader gets
+**Fix:** Keep the three to five that matter, each said as what the reader gets (Opinion)
 
 ### Problem: Corporate Speak
 **Symptom:** "Leverage synergies to optimize outcomes"
@@ -344,7 +346,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 
 ### Problem: Buried CTA
 **Symptom:** The ask comes after too much buildup, or isn't clear
-**Fix:** Make the CTA obvious and early, and repeat the button, not the explanation
+**Fix:** Make the CTA obvious and early, and repeat the button, not the explanation (Opinion)
 
 ### Problem: No Proof
 **Symptom:** "Customers love us" with no evidence

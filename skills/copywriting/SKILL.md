@@ -65,7 +65,7 @@ Keep a line if it gives the reader something they'd want, proof, the answer to a
 - Say each date, price and condition once. Exception: whatever has to sit beside an offer is repeated beside each one, such as the total of a payment plan, the currency or a disclosure by a quote. See **pricing-display-na**.
 - A free sign-up page needs little. A paid page can be longer, when the length is proof and answers.
 
-*Tested by us as editing: our own pages got clearer and shorter this way. We have no sales figures for it. Research: across 41,000 landing pages, more words went together with fewer conversions ([Unbounce](https://unbounce.com/conversion-benchmark-report/), 2024 data, read 2027-01-01). That's a correlation from a company that sells landing pages, and harder things to sell often need longer pages.*
+*Opinion, from using it on our own pages, which got shorter (Tested by us, on length only). We have no sales figures for it. Research: across 41,000 landing pages, more words went together with fewer conversions ([Unbounce](https://unbounce.com/conversion-benchmark-report/), 2024 data, read 2027-01-01). That's a correlation from a company that sells landing pages, and harder things to sell often need longer pages.*
 
 ---
 
@@ -227,18 +227,18 @@ Maintain consistency, but adjust intensity:
 When writing copy, provide:
 
 ### Page Copy
-In a list of features, each line says what the reader gets from it. On an About page, tie your story to the same trouble in the reader's work, in the page's own text. Organized by section:
+Opinion, for the next two: in a list of features, each line says what the reader gets from it. On an About page, tie your story to the same trouble in the reader's work, in the page's own text. Organized by section:
 - Headline, Subheadline, CTA
 - Section headers and body copy
 - Secondary CTAs
 
 ### Annotations
-When you review or rewrite a text, say where it speaks the company's language and what a customer would say instead. For key elements, explain:
+Opinion: when you review or rewrite a text, say where it speaks the company's language and what a customer would say instead. For key elements, explain:
 - Why you made this choice
 - What principle it applies
 
 ### Alternatives
-For headlines, show 5 to 8 that are really different (Opinion, from working this way), so the person can mix them. When they write their own, polish it and don't replace it. For CTAs and for short texts you rewrite, 2-3 options. **Every option has its reason beside it:**
+For headlines, show 5 to 8 that are really different (Opinion, from working this way), so the person can mix them. When they write their own, polish it and don't replace it. For CTAs and for short texts you rewrite, 2-3 options. **Every option has its reason beside it** (all Opinion):
 - Option A: [copy] — [rationale]
 - Option B: [copy] — [rationale]
 

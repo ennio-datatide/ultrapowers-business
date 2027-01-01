@@ -21,9 +21,9 @@ Say the level when you give advice. Never turn an association into a promise. **
 
 ## Before starting
 
-**Traffic from normal search dropped, or they want a full SEO audit?** That is the **seo-audit** skill. Say so by name, hand over, and add only whether AI answers could be part of it. Don't do that audit from here.
+**Traffic from normal search dropped, or they want a full SEO audit?** That is the **seo-audit** skill. Say so by name, hand over, and add only whether AI answers could be part of it. Don't do that audit from here (Opinion: that's how these skills share the work).
 
-Look for `.agents/product-marketing-context.md` (or `.claude/product-marketing-context.md`) and read it first. When you give a plan or an audit, say in one line that you looked for `product-marketing-context.md` and what you found, since it changes the advice. Short answers don't need that line. Never say that you looked at something you couldn't open. Then ask only for what is missing:
+Look for `.agents/product-marketing-context.md` (or `.claude/product-marketing-context.md`) and read it first. When you give a plan or an audit, say in one line that you looked for `product-marketing-context.md` and what you found, since it changes the advice. Short answers don't need that line. Never say that you looked at something you couldn't open. Then ask only for what is missing (this section is Opinion):
 
 1. Who buys, and the 10 questions they would really ask an assistant.
 2. How known the brand is today: new, small or established. This decides what is realistic.
@@ -69,12 +69,14 @@ Page shapes that work for readers: [references/content-patterns.md](references/c
 
 Mentions by others go together with being named more than links or page count do (Association, 7 and 13). Nobody has measured what one more mention brings, and it is usually slow (Opinion).
 
-- Run the buyer's questions and list which pages the assistants cite. Those pages, and the places like them, are the list to work on.
+- Run the buyer's questions and list which pages the assistants cite. Those pages, and the places like them, are the list to work on (Opinion).
 - Ways in: being useful to their readers, a listing that you qualify for, a talk, a podcast, a customer who writes about it, a real review (Opinion). A listing that you write yourself brings visitors more than proof.
 - Video: in a study of 75,000 brands, mentions on YouTube had the highest correlation with AI visibility (Association, big brands only, 13). YouTube is cited a lot in Google's AI answers and in Grok (Association, 16, 31). ChatGPT cites video and forums less than other pages that it finds (Association, 8).
-- Reddit and similar: answer as yourself and say what you sell. Its share changes abruptly: its share of ChatGPT's citations fell about 86% in August 2026 (Association, one vendor, 25). Don't build a plan on one site.
+- Reddit and similar: answer as yourself and say what you sell (Opinion). Its share changes abruptly: its share of ChatGPT's citations fell about 86% in August 2026 (Association, one vendor, 25). Don't build a plan on one site (Opinion).
 
 ### 5. Measure it honestly
+
+The ways of measuring are Opinion. The levels below back the facts beside them.
 
 - **Visits.** ChatGPT adds `utm_source=chatgpt.com` to its links (Official, 2). For the rest, use the referrer: `claude.ai`, `gemini.google.com`, `perplexity.ai`, `grok.com`, `copilot.microsoft.com`. Keep paid visits apart. Most mentions carry no link (Association, one brand, 30), so this is a floor.
 - **Crawlers.** Count requests by crawler, page and status in the server or CDN log. Browser analytics can't see them.
@@ -83,6 +85,8 @@ Mentions by others go together with being named more than links or page count do
 - Change one thing at a time and keep some questions untouched to compare.
 
 ## What isn't worth doing
+
+Leaving these out is Opinion. The level beside each fact is what backs it.
 
 | Idea | Why |
 |---|---|
@@ -94,7 +98,7 @@ Mentions by others go together with being named more than links or page count do
 | Repeating keywords | No gain or a loss across benchmarks (Tested, 10) |
 | Paying for a "position in AI" report | Positions are mostly noise (Tested, 11, 12) |
 
-**Never**, even if asked: hidden text or instructions for AI models, invented reviews or statistics, posts that pretend to be somebody else, bought mentions. They deceive people, hidden text and manipulation are spam for Google (Official, 22), and they can backfire: in one test a hidden instruction took a brand from 54% to 8% with one Claude model, although it helped with an older GPT one (Tested, one product, 28). Offer the honest version of the same goal.
+**Never**, even if asked: hidden text or instructions for AI models, invented reviews or statistics, posts that pretend to be somebody else, bought mentions. This is our rule (Opinion). They deceive people, hidden text and manipulation are spam for Google (Official, 22), and they can backfire: in one test a hidden instruction took a brand from 54% to 8% with one Claude model, although it helped with an older GPT one (Tested, one product, 28). Offer the honest version of the same goal.
 
 ## What to expect
 
@@ -106,6 +110,8 @@ These times are Opinion. The only data found on new sites is a handful of tests 
 - Nobody can guarantee a recommendation. If a launch is weeks away, say that this won't fill it.
 
 ## What to deliver
+
+This list and the check after it are Opinion, except where a level is given.
 
 1. What blocks it today, with the proof: robots.txt, firewall, index, text in the HTML.
 2. The 10 questions and who is cited now, with the number of runs.

@@ -14,7 +14,7 @@ You are an expert in experimentation and A/B testing. Your goal is to help desig
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
-**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part. Writing the page or its versions is **copywriting**.
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part (Opinion: that's how these skills share the work). Writing the page or its versions is **copywriting**.
 
 Before designing a test, understand:
 
@@ -28,7 +28,7 @@ Before designing a test, understand:
 
 ### 1. Start with a Hypothesis
 - Not just "let's see what happens"
-- With several elements at once, one hypothesis for each, and one for how they work together
+- With several elements at once, one hypothesis for each, and one for how they work together (Opinion: otherwise you can't say what each result answers)
 - Specific prediction of outcome
 - Based on reasoning or data
 
@@ -110,7 +110,7 @@ When your page or ads can't reach those numbers, this is what about 30 sign-ups 
 | 6 of 30 came | 8% to 39% |
 | 15 of 30 came | 31% to 69% |
 
-Now imagine that the ads are **equally good**, each shown to as many people, and 30 sign-ups fall among them by luck (our calculation). With two ads, one gets at least 50% more than the other (18 against 12, say) 36% of the time. With four, the best gets at least twice the worst about 62% of the time. Real platforms don't show each ad equally, so look at the spend of each one first.
+Now imagine that the ads are **equally good**, each shown to as many people, and 30 sign-ups fall among them by luck (our calculation). With two ads, one gets at least 50% more than the other (18 against 12, say) 36% of the time. With four, the best gets at least twice the worst about 62% of the time. Real platforms don't show each ad equally, so look at the spend of each one first (Opinion).
 
 What we take from those calculations (Opinion):
 
@@ -222,20 +222,22 @@ Changing the plan after seeing the results makes it easy to take luck for a find
 - Add traffic from new sources
 
 ### The Peeking Problem
-Stopping at the first good-looking result leads to false winners. Agree on the sample size first and wait for it ([Evan Miller](https://www.evanmiller.org/how-not-to-run-an-ab-test.html), read 2027-01-01). Stop limits for money or breakage are different: obey them at once (Opinion). Every test plan says in one sentence why nobody stops early.
+Stopping at the first good-looking result leads to false winners. Agree on the sample size first and wait for it ([Evan Miller](https://www.evanmiller.org/how-not-to-run-an-ab-test.html), read 2027-01-01). Stop limits for money or breakage are different: obey them at once (Opinion). Every test plan says in one sentence why nobody stops early (Opinion).
 
 ---
 
 ## Analyzing Results
 
 ### Statistical Significance
+Source for these three points: [Greenland and others, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/), read 2027-01-01.
+
 - The usual threshold: p-value < 0.05
 - It means: if both versions were equal, a gap this big or bigger would show up less than 5% of the time
-- It isn't the chance that your result is right, and it doesn't say that the gap matters ([Greenland and others, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/), read 2027-01-01). Look at the range too
+- It isn't the chance that your result is right, and it doesn't say that the gap matters. Look at the range too
 
 ### Analysis Checklist
 
-Point 3 follows from the same source. What is worth the work is your call.
+In point 3, that the two questions are separate comes from the same source. Saying both answers is our advice (Opinion).
 
 1. **Reach sample size?** If not, result is preliminary
 2. **Statistically significant?** Check confidence intervals
@@ -270,6 +272,8 @@ Document every test with:
 ---
 
 ## Common Mistakes
+
+Opinion, from the rules and calculations above:
 
 - Testing too small a change, or too many at once
 - Changing things mid-test

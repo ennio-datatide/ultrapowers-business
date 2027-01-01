@@ -20,13 +20,13 @@ Your database says who signed up and who paid. Analytics tools and ad platforms 
 
 - Put a short, different label in each ad's link, such as `utm_content=rose_pruning` *(invented)*, to see which ad brought a visit. Write down one rule for which ad gets the credit, before the first result.
 - Don't save what people type and don't send, nor anything about health, money trouble or beliefs (Opinion).
-- Somebody who doesn't program can ask their coding agent for it: separate lists of visits, sign-ups and orders, and one page with the totals. A spreadsheet of sign-ups is a fine start.
+- (Opinion) Somebody who doesn't program can ask their coding agent for it: separate lists of visits, sign-ups and orders, and one page with the totals. A spreadsheet of sign-ups is a fine start.
 
-**Order of work:** section 4 first, then the privacy policy (section 5), and only then the saving. Joining a visit to a person is personal data.
+**Order of work:** section 4 first, then the privacy policy (section 5), and only then the saving (Opinion). In the EU, data about a person who can be identified is personal data, online identifiers included ([GDPR, article 4](https://gdpr-info.eu/art-4-gdpr/)), so joining a visit to a person counts.
 
 ## 2. Tell people from programs that open your links
 
-Ad services open the links in your ads to check them. Google names its checkers and publishes their addresses ([Google](https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers)). Meta names its crawlers, and its page says nothing about checks with an ordinary browser's name ([Meta](https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers)). On our site we saw visits with an ordinary browser's name that behaved like programs, in the days before our ads (Tested by us, a few days and one site). So filtering by name isn't enough. The rules below are our own working method. They're clues and can be wrong both ways.
+Ad services open the links in your ads to check them. Google names its checkers and publishes their addresses ([Google](https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers)). Meta names its crawlers, and its page says nothing about checks with an ordinary browser's name ([Meta](https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers)). On our site we saw visits with an ordinary browser's name that behaved like programs, in the days before our ads (Tested by us, a few days and one site). So filtering by name isn't enough. The rules below are our own working method (Opinion, except where a source is named). They're clues and can be wrong both ways.
 
 1. **Mark, don't delete.** Save the reason and how sure you are: "certain" or "likely". Leave both out of the counts, and show the "likely" ones apart. A mistake can then be undone. Your normal deletion dates still apply.
 2. **Signs of a program:** it gives a checker's name, comes from a checker's published address, or belongs to a burst of ad clicks within seconds. Only the first two come from the platforms' own pages. A data center's address is only "likely", because people with a VPN look the same.
@@ -60,6 +60,8 @@ This isn't legal advice. Ask a lawyer before you rely on it. When you use a row,
 For the EU, continue with `gdpr-compliance`. For a launch in the US or Canada, with `na-launch-compliance`.
 
 ## 5. The policy first, then the saving
+
+The steps are Opinion. Where a source is named, it backs that sentence.
 
 1. List what you'll save, why, for how long and who gets it.
 2. Put it in the privacy policy, in plain words, and publish it **before or together with** the code that saves it. In the EU the person has to be told when the data is collected, and before it's used for another purpose ([GDPR, article 13](https://gdpr-info.eu/art-13-gdpr/)). Where consent is needed, a policy doesn't replace it.

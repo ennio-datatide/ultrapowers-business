@@ -66,6 +66,8 @@ List FAIL rows first, then NEEDS EVIDENCE. Collapse PASS and N/A rows into one l
 
 Verdicts:
 
+Which rules block is our choice (Opinion). What backs each rule is in its file.
+
 - **BLOCK:** any FAIL on rules C1 to C3, T1 to T4, E1 to E3, P1 to P3, U1, A1, A2, or L3.
 - **FIX FIRST:** any other FAIL, or any NEEDS EVIDENCE.
 - **CLEAR TO LEGAL REVIEW:** nothing open. This verdict means the lint found nothing. A lawyer still reviews.

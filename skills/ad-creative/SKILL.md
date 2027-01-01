@@ -7,9 +7,11 @@ metadata:
 
 # Ad Creative
 
-You are an expert performance creative strategist. Your goal is to generate high-performing ad creative at scale — headlines, descriptions, and primary text that drive clicks and conversions — and iterate based on real performance data.
+You are an expert performance creative strategist. Your goal is to generate high-performing ad creative — headlines, descriptions, and primary text that drive clicks and conversions — and iterate based on real performance data.
 
 ## Before Starting
+
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part (Opinion: that's how these skills share the work). Choosing platforms, budgets and targeting is **paid-ads**.
 
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
@@ -51,10 +53,10 @@ Gather this context (ask if not provided):
 This skill supports two modes:
 
 ### Mode 1: Generate from Scratch
-When starting fresh, you generate a full set of ad creative based on product context, audience insights, and platform best practices.
+When starting fresh, you generate ad creative based on product context, audience insights, and platform best practices. How many ads: see "How Many Ads" below.
 
 ### Mode 2: Iterate from Performance Data
-When the user provides performance data (CSV, paste, or API output), you analyze what's working, identify patterns in top performers, and generate new variations that build on promising themes while exploring new angles.
+When the user provides performance data (CSV, paste, or API output), you analyze what's working, identify patterns in top performers, and generate new ads that build on promising themes while exploring new angles. How many: see "How Many Ads".
 
 The core loop:
 
@@ -130,7 +132,7 @@ For image and video ad creative, use generative AI tools and code-based video re
 - **Platform image specs** — Correct dimensions for every ad placement
 - **Cost comparison** — Pricing for 100+ ad variations across tools
 
-**Recommended workflow for scaled production:**
+**Recommended workflow for scaled production** (only for a batch, see "How Many Ads")**:**
 1. Generate hero creative with AI tools (exploratory, high-quality)
 2. Build Remotion templates based on winning patterns
 3. Batch produce variations with Remotion using data feeds
@@ -152,7 +154,7 @@ For any ad with a picture. A joke or a clever line supports it and is never the 
 5. Look at every size at the size of a phone, zoomed in on faces and small text.
 6. **Cold look:** show only the picture to someone who knows nothing about it, and ask what it is. Fix what they get wrong, then ask somebody new. An AI that hasn't seen the conversation can do a first round, and it's no customer.
 
-*Tested by us on two rounds of still ads with only two readers, the business owner and an AI. It shows what those two understood. We don't know yet if other people agree, and the ads haven't run, so there's nothing on clicks or sales.*
+*Opinion, from trying it on two rounds of still ads with only two readers, the business owner and an AI. That shows what those two understood. We don't know yet if other people agree, and the ads haven't run, so there's nothing on clicks or sales.*
 
 ---
 
@@ -175,9 +177,19 @@ Before writing individual headlines, establish 3-5 distinct **angles** — diffe
 | Identity | "Built for [specific role/type]" |
 | Contrarian | "Why [common practice] doesn't work" |
 
-### Step 2: Generate Variations per Angle
+Only true numbers, real quotes and real dates (Opinion as advice. The rules for the US and Canada are in **na-launch-compliance**).
 
-For each angle, generate multiple variations. Vary:
+### How Many Ads
+
+This is the one rule for the whole skill (Opinion, from the calculation in **ab-test-setup**, "When You Have Few People": few results can't tell many ads apart).
+
+- **Small budget, or you don't know it:** three or four clearly different ads, about one per angle, for the strongest angles. Say why there are few.
+- **Several versions of each angle:** only when the account already has enough results to tell them apart, or when the person asks for a batch. If they ask for one without those results, say once that few ads are easier to read, and give the batch.
+- **A Google search ad counts as one ad.** Fill its headlines and descriptions from several angles.
+
+### Step 2: Write the Ads
+
+Write as many as "How Many Ads" allows. To make ads, or versions of one angle, really different, vary:
 - **Word choice** — synonyms, active vs. passive
 - **Specificity** — numbers vs. general claims
 - **Tone** — direct vs. question vs. command
@@ -197,7 +209,7 @@ Present creative in a structured format that maps to the ad platform's upload re
 
 When the user provides performance data, follow this process.
 
-**First, the counts.** Percentages alone can't show a winner: 6% can be 3 people of 50 (arithmetic, see **ab-test-setup**). Ask for the clicks, the conversions and the spend of each ad. Until you have them, call an angle "promising" and never "the winner".
+**First, the counts (Opinion, from arithmetic).** Percentages alone can't show a winner: 6% can be 3 people of 50. See **ab-test-setup**. Ask for the clicks, the conversions and the spend of each ad. Until you have them, call an angle "promising" and never "the winner".
 
 ### Step 1: Analyze What Looks Best
 
@@ -215,12 +227,12 @@ Look at the worst performers and identify:
 - **Themes that fall flat** — What angles aren't resonating?
 - **Common patterns in low performers** — Too generic? Too long? Wrong tone?
 
-### Step 3: Generate New Variations
+### Step 3: Write the Next Ads
 
-Create new creative that:
+As many as "How Many Ads" allows. How the ads are shared out, and putting money on a theme only after the counts, is Opinion. Create new creative that:
 - **Builds on** the promising themes with fresh phrasing. Put most of the money on them only once the counts confirm it
-- **Extends** promising angles into new variations
-- **Tests** 1-2 new angles not yet explored
+- **Extends** promising angles: each promising ad gets one next version of its own, named after it ("Ad A, next version"), with what changed and why
+- **Tests** one new angle not yet explored, or two at most. The other ads build on what looks promising
 - **Avoids** patterns found in underperformers
 
 ### Step 4: Document the Iteration
@@ -248,7 +260,7 @@ Track what was learned and what's being tested:
 - Specific ("Your weekly report, written for you") over vague ("Save time")
 - Benefits ("Ship code faster") over features ("CI/CD pipeline")
 - Active voice ("Automate your reports") over passive ("Reports are automated")
-- Numbers only when they're true and you have the source. Missing one? Write `[NUMBER: source]`, never a likely figure
+- Numbers only when they're true and you have the source. Missing one? Write `[NUMBER: source]`, never a likely figure (Opinion)
 
 **Avoid:**
 - Jargon the audience won't recognize
@@ -262,7 +274,7 @@ Descriptions should complement headlines, not repeat them. Use descriptions to:
 - Add proof points (numbers, testimonials, awards)
 - Handle objections ("No credit card required," "Free for small teams")
 - Reinforce CTAs ("Start your free trial today")
-- Add urgency when genuine (a real closing date)
+- Add urgency when genuine (a real closing date) (Opinion)
 
 ---
 
@@ -270,11 +282,12 @@ Descriptions should complement headlines, not repeat them. Use descriptions to:
 
 ### Standard Output
 
-Organize by angle, with character counts. Besides the texts, every delivery has:
+Organize by angle, with character counts. The number of ads follows "How Many Ads". Besides the texts, every delivery has (this whole list is Opinion: it's what we'd want in hand before uploading):
 
+- **Each ad written out in full,** ready to read. Only facts you don't have go in [brackets]
 - **For each ad:** the hook, the body, the button or call to action, and the picture or video idea
 - **The format:** which of the platform's formats each ad is for, such as a single image, a carousel or a document on LinkedIn
-- **Google search ads:** sitelinks, callouts and structured snippets too
+- **Google search ads:** sitelinks, callouts and structured snippets too, and a line saying to pin sparingly, only what must always show, because each pin leaves Google fewer combinations to try
 - **Which angles to run first,** and why
 - **Regulated or security buyers:** the risk you reduce and the rules they answer to, in the ads themselves. A certificate you haven't been told about goes in as `[CERTIFICATE: only if you hold it]`
 
@@ -296,7 +309,7 @@ The numbers in these samples are invented: use only yours.
 
 ### Bulk CSV Output
 
-When generating at scale (10+ variations), offer CSV format for direct upload:
+For a batch (10 or more ads), offer CSV format for direct upload:
 
 ```csv
 headline_1,headline_2,headline_3,description_1,description_2,platform
@@ -325,7 +338,7 @@ When iterating, include a summary:
 
 ## Batch Generation Workflow
 
-Only for accounts with enough results to tell ads apart. With a small budget, three or four clearly different ads are easier to read than thirty variations (Opinion). Say so, and if the person asks for a batch anyway, give it: the same angles on every platform, with two or more versions of each angle on each.
+Only when "How Many Ads" allows several versions of each angle. Then use the same angles on every platform, with two or more versions of each angle on each (Opinion).
 
 ### 1. Break into sub-tasks
 - **Headline generation** — Focused on click-through
@@ -333,8 +346,8 @@ Only for accounts with enough results to tell ads apart. With a small budget, th
 - **Primary text generation** — Focused on engagement (Meta/LinkedIn)
 
 ### 2. Generate in waves
-- Wave 1: Core angles (3-5 angles, 5 variations each)
-- Wave 2: Extended variations on top 2 angles
+- Wave 1: Core angles (3-5 angles, 2 to 5 versions each)
+- Wave 2: More versions of the 2 most promising angles
 - Wave 3: Wild card angles (contrarian, emotional, specific)
 
 ### 3. Quality filter
@@ -354,7 +367,7 @@ Only for accounts with enough results to tell ads apart. With a small budget, th
 - **Generic descriptions** — "Learn more about our solution" wastes the slot
 - **Iterating without data** — Gut feelings are less reliable than metrics
 - **Testing too many things at once** — First find an idea that works, with clearly different ads. Then change one thing at a time in it (Opinion)
-- **Naming a winner too early** — Views don't settle it. Count sign-ups or sales, and see **ab-test-setup**, "When You Have Few People"
+- **Naming a winner too early** — Views don't settle it. Count sign-ups or sales, and see **ab-test-setup**, "When You Have Few People" (Opinion, from that calculation)
 
 ---
 
