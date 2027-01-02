@@ -203,19 +203,18 @@ Video generation and editing platform with strong controllability.
 
 ByteDance's video generation model with simultaneous audio-visual generation and multimodal inputs.
 
-**Best for:** Fast, affordable video ads with native audio, multimodal reference inputs
+**Best for:** Short video ads with native audio, multimodal reference inputs
 **API:** BytePlus (official), Replicate, WaveSpeedAI, fal.ai (third-party); OpenAI-compatible API format
-**Pricing:** ~$0.10-0.80/min depending on resolution
+**Pricing:** about $0.15/sec at 720p, so about $9 a minute ([BytePlus price list](https://docs.byteplus.com/en/docs/modelark/model-pricing), January 2027). Check it before a batch
 
 **Capabilities:**
-- Up to 20 seconds at up to 2K resolution
+- 4 to 15 seconds per clip
 - Simultaneous audio-visual generation (Dual-Branch Diffusion Transformer)
 - Text-to-video and image-to-video
 - Up to 12 reference files for multimodal input
 - OpenAI-compatible API structure
 
 **Ad creative use cases:**
-- High-volume short video ad production at low cost
 - Video ads with synchronized voiceover and sound effects in one pass
 - Multi-reference generation (feed product images, brand assets, style references)
 - Rapid iteration on video ad concepts
@@ -252,7 +251,7 @@ Full-stack video creation platform with cinematic camera controls.
 | **Gemini Omni 1.2 Flash** | 15 sec (30 extended) | Native | 720p, 1080p/4K upscaled | Gemini | Vertical social video |
 | **Kling 2.6** | 3 min | Native | 1080p | Third-party | Longer cinematic |
 | **Runway Gen-4** | 10 sec | No | 1080p | Official | Controlled, consistent |
-| **Seedance 2.0** | 20 sec | Native | 2K | Official + third-party | Affordable high-volume |
+| **Seedance 2.0** | 15 sec | Native | Check the docs | Official + third-party | Several reference images in one clip |
 | **Higgsfield** | Varies | Yes | 1080p | Web-based | Social, mobile-first |
 
 ---
@@ -321,7 +320,7 @@ Ultra-low latency voice generation built for real-time applications.
 **Pricing:** Starts at $5/month; ~$0.03-0.05/min depending on plan
 
 **Capabilities:**
-- 40ms time-to-first-audio (fastest in class)
+- First audio in under 90ms, measured at the model
 - 44 languages (`sonic-3.6`)
 - Nonverbal expressiveness: laughter, breathing, emotional inflections
 - Instant voice cloning on paid plans
@@ -369,7 +368,7 @@ curl -X POST http://localhost:17493/generate \
 **Install:** Desktop apps for macOS and Windows at [voicebox.sh](https://voicebox.sh), or build from source:
 ```bash
 git clone https://github.com/jamiepine/voicebox.git
-cd voicebox && make setup && make dev
+cd voicebox && just setup && just dev   # needs just: brew install just
 ```
 
 **Docs:** [GitHub](https://github.com/jamiepine/voicebox)
@@ -381,7 +380,7 @@ cd voicebox && make setup && make dev
 | Tool | Best For | Differentiator | API |
 |------|----------|---------------|-----|
 | **WellSaid Labs** | Ethical, commercial-safe voices | Voices from compensated actors, safe for commercial use | [wellsaid.io](https://www.wellsaid.io/) |
-| **Fish Audio** | Budget-friendly, emotion control | ~$0.015/1K chars, 68 languages, emotion tags | [fish.audio](https://fish.audio/) |
+| **Fish Audio** | Budget-friendly, emotion control | ~$0.015/1K chars in English, up to three times that in Japanese or Chinese (billed by byte), 68 languages, emotion tags | [fish.audio](https://fish.audio/) |
 | **Murf AI** | Non-technical teams | Browser-based studio, 200+ voices | [murf.ai](https://murf.ai/) |
 | **Google Cloud TTS** | Google ecosystem, scale | 380+ voices, 75+ languages, enterprise SLAs | [Google TTS](https://cloud.google.com/text-to-speech) |
 | **Amazon Polly** | AWS ecosystem, cost | Neural voices, SSML control, cheap at volume | [Amazon Polly](https://aws.amazon.com/polly/) |
@@ -393,8 +392,8 @@ cd voicebox && make setup && make dev
 | Tool | Quality | Cloning | Languages | Latency | Price/1K chars |
 |------|---------|---------|-----------|---------|----------------|
 | **ElevenLabs** | Best | Yes (instant + pro) | 90+ | ~100ms (Turbo) | $0.04-0.08 |
-| **Cartesia Sonic** | Very good | Yes | 44 | ~40ms | ~$0.03-0.05/min |
-| **Fish Audio** | Good | Yes | 68 | ~200ms | ~$0.015 |
+| **Cartesia Sonic** | Very good | Yes | 44 | <90ms | ~$0.03-0.05/min |
+| **Fish Audio** | Good | Yes | 68 | ~200ms | ~$0.015 (English), up to ~$0.045 |
 | **WellSaid** | Very good | No (actor voices) | English | ~300ms | Custom pricing |
 | **Voicebox** | Good | Yes (local) | 23 | Local | Free (open source) |
 
@@ -410,11 +409,11 @@ Need voiceover for ads?
 ├── Need free / open source / local?
 │   └── Voicebox (MIT, runs on your machine)
 ├── Need cheap, fast, good-enough?
-│   └── Fish Audio (~$0.015/1K chars)
+│   └── Fish Audio (~$0.015/1K chars in English)
 ├── Need commercially-safe licensing?
 │   └── WellSaid Labs (actor-compensated voices)
 └── Need real-time/interactive?
-    └── Cartesia Sonic (40ms TTFA)
+    └── Cartesia Sonic (<90ms to first audio)
 ```
 
 ### Workflow: Voice + Video
@@ -532,7 +531,7 @@ Need video ads?
 │   ├── Need dialogue/voiceover? → Gemini Omni, Kling 2.6, Seedance 2.0
 │   ├── Need consistency across scenes? → Runway Gen-4
 │   ├── Need vertical social video? → Gemini Omni (native 9:16)
-│   ├── Need high volume at low cost? → Seedance 2.0
+│   ├── Need high volume at low cost? → Remotion, or Gemini Omni at 720p
 │   └── Need cinematic camera work? → Higgsfield, Kling
 └── Both → Use AI gen for hero creative, Remotion for variations
 
