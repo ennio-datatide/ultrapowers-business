@@ -2,7 +2,7 @@
 name: social-content
 description: "Plan, write or repurpose posts for LinkedIn, X, Instagram, TikTok or Facebook, including threads, carousels and a content calendar. For clips from a Claude Code session see build-in-public-clips; for wider content planning see content-strategy."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Social Content
@@ -52,7 +52,46 @@ Gather this context (ask if not provided):
 
 Post as often as one person can make well and answer. Volume on a new account rarely brings strangers.
 
+These frequencies are the upstream defaults. For a solo creator, the evidence in the next section (Buffer's 2025-2026 studies) is a better guide.
+
 **For detailed platform strategies**: See [references/platforms.md](references/platforms.md)
+
+---
+
+## For creators, coaches and course sellers (2026)
+
+Use this section when the person sells a course, coaching, an info product or an online service. Checked Jan 2027; sources are the platforms themselves and large published datasets.
+
+### What Instagram rewards
+
+Per Adam Mosseri, head of Instagram:
+
+- **Original content.** Watch time, likes and sends are the main signals. Sends count slightly more than likes for reaching people who do not follow you yet.
+- **Reposting is penalised.** Since April 2026, accounts that mainly repost content they did not make are not recommended to non-followers, photos and carousels included. Cut and remix your own material, not other people's.
+- **Five hashtags at most** per post or Reel (since 18 Dec 2025). They matter little next to recommendations.
+- Raw, imperfect footage reads as "real" for now, but Mosseri's year-end memo (31 Dec 2025) expects that signal to fade. Real results and a real face matter more than a lo-fi look.
+
+### Formats
+
+- **Reels for reach, carousels for saves and sends.** Metricool (24.4M Instagram posts, early 2026): Reels were reportedly the only format whose engagement rate rose; carousels got about 9 times the saves of single images; single images lost reach (about -22%).
+- Buffer (52M posts, to Dec 2025): carousels had the highest median engagement on Instagram (6.90%) and on LinkedIn (document posts). In a separate Buffer analysis (4M+ posts, 2022 to 2024), Reels reached about 1.36 times as many people as carousels.
+- Use Reels to reach new people and carousels to give your followers something to keep and send.
+
+### Cadence
+
+- **Instagram:** 3 to 5 posts a week is Buffer's sweet spot (2.1M posts). Reach per post also rises with frequency (about 12% higher at 3 to 5 posts than at 1 to 2, 24% at 10 or more), with smaller gains at each step.
+- **TikTok:** the biggest gain per post is going from 1 to 2 to 5 a week.
+- **LinkedIn:** each step up in frequency improved results per post, even for the same account size.
+- **Never a silent week.** Buffer found that accounts grew less in weeks without posts (a correlation).
+- **Reply to comments.** In Buffer's 2026 data, replying went with about 21% more engagement on Instagram and 30% on LinkedIn (within the same accounts; a correlation).
+
+### One long piece a week
+
+Write or record one long piece each week (a newsletter, a YouTube video, a live class) and cut the week's Reels, carousels and posts from it. Short posts test ideas; the ones that work become the next long piece. Every post points to one next step, usually a comment keyword that sends the free thing by DM (see **workshop-funnel**).
+
+### AI behind the scenes, not on the screen
+
+Audiences reject content that looks machine-made: in Raptive's study, content merely suspected of being AI was rated 48% less trustworthy. Use AI for drafts, repurposing, captions, scheduling and reading results. Keep the ideas, the real results, the face and the voice human, and run **proof-and-voice-guard** before publishing.
 
 ---
 
@@ -60,7 +99,7 @@ Post as often as one person can make well and answer. Volume on a new account ra
 
 Build your content around 3-5 pillars that align with your expertise and audience interests.
 
-### Example for a SaaS Founder
+### Example for a SaaS Founder (upstream example; for a creator, swap "Promotional" for a weekly call to the free workshop or lead magnet)
 
 | Pillar | % of Content | Topics |
 |--------|--------------|--------|
@@ -88,7 +127,7 @@ The first line determines whether anyone reads the rest.
 ### Curiosity Hooks
 - "I was wrong about [common belief]."
 - "The real reason [outcome] happens isn't what you think."
-- "[Impressive result] — and it only took [surprisingly short time]."
+- "[Impressive result], and it only took [surprisingly short time]."
 
 ### Story Hooks
 - "Last week, [unexpected thing] happened."
@@ -252,12 +291,12 @@ Turn one piece of content into many:
 
 Instead of guessing, analyze what's working for top creators in your niche:
 
-1. **Find creators** — 10-20 accounts with high engagement
-2. **Collect data** — 500+ posts for analysis
-3. **Analyze patterns** — Hooks, formats, CTAs that work
-4. **Codify playbook** — Document repeatable patterns
-5. **Layer your voice** — Apply patterns with authenticity
-6. **Convert** — Bridge attention to business results
+1. **Find creators**: 10-20 accounts with high engagement
+2. **Collect data**: 500+ posts for analysis
+3. **Analyze patterns**: Hooks, formats, CTAs that work
+4. **Codify playbook**: Document repeatable patterns
+5. **Layer your voice**: Apply patterns with authenticity
+6. **Convert**: Bridge attention to business results
 
 **For the complete framework**: See [references/reverse-engineering.md](references/reverse-engineering.md)
 
@@ -276,12 +315,15 @@ Instead of guessing, analyze what's working for top creators in your niche:
 
 ## Related Skills
 
+- **workshop-funnel**: Turning a post into registrations with a comment keyword and a DM
+- **build-in-public-clips**: Shorts and a carousel from a recorded work session
+- **proof-and-voice-guard**: The check for AI tells and unproven claims before publishing
 - **copywriting**: For longer-form content that feeds social
 - **launch-strategy**: For coordinating social with launches
 - **email-sequence**: For nurturing social audience via email
 - **marketing-psychology**: For understanding what drives engagement
 
 ## Attribution
-**Forked from** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — MIT licensed, Copyright (c) Corey Haines.
+**Forked from** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills), MIT licensed, Copyright (c) Corey Haines.
 
 Tracks upstream `social-content` 1.1.0 (commit e4283c6, 2026-03-04). Upstream is now `social` 2.4.1 (commit 88c79f6, checked 2026-11-01). Full license: `licenses/marketingskills-MIT.txt`.

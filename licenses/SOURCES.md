@@ -8,12 +8,12 @@
 | `site-architecture` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | site-architecture 1.1.0, commit 68f5eaf, 2026-03-04. Now `site-architecture` 2.1.0 |
 | `schema-markup` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | schema-markup 1.1.0, commit e4283c6, 2026-03-04. Corrected here on 2027-01-01 (local 1.1.1). Now `schema` 2.0.2 |
 | `content-strategy` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | content-strategy 1.1.0, commit 51146da, 2026-03-09. Now `content-strategy` 2.1.5 |
-| `social-content` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | social-content 1.1.0, commit e4283c6, 2026-03-04. Now `social` 2.4.1 |
+| `social-content` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | social-content 1.1.0, commit e4283c6, 2026-03-04. Changed here on 2027-01-02 (local 1.2.0). Now `social` 2.4.1 |
 | `copywriting` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | copywriting 1.1.0, commit 68f5eaf, 2026-03-04. Changed here on 2027-01-01 (local 1.2.0). Now `copywriting` 2.3.2 |
 | `copy-editing` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | copy-editing 1.1.0, commit e4283c6, 2026-03-04. Changed here on 2027-01-01 (local 1.2.0). Now `copy-editing` 2.2.1 |
 | `marketing-ideas` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | marketing-ideas 1.1.0, commit e4283c6, 2026-03-04. Now `marketing-ideas` 2.0.2 |
 | `marketing-psychology` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | marketing-psychology 1.1.0, commit e4283c6, 2026-03-04. Now `marketing-psychology` 2.0.0 |
-| `paid-ads` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | paid-ads 1.1.0, commit 68f5eaf, 2026-03-04. Changed here on 2027-01-01 (local 1.2.0). Now `ads` 2.7.0 |
+| `paid-ads` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | paid-ads 1.1.0, commit 68f5eaf, 2026-03-04. Changed here on 2027-01-02 (local 1.3.0). Now `ads` 2.7.0 |
 | `ad-creative` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | ad-creative 1.1.0, commit 68f5eaf, 2026-03-04. Changed here on 2027-01-01 (local 1.2.0). Now `ad-creative` 2.12.2 |
 | `page-cro` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | page-cro 1.1.0, commit e4283c6, 2026-03-04. Now `cro` 2.0.3 |
 | `form-cro` | Forked from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) | form-cro 1.1.0, commit 68f5eaf, 2026-03-04. Changed here on 2027-01-01 (local 1.2.0). Now `cro` 2.0.3 |
@@ -48,5 +48,7 @@
 | `proof-and-voice-guard` | Original, Datatide (MIT) | None |
 | `build-in-public-clips` | Original, Datatide (MIT) | None |
 | `pricing-display-na` | Original, Datatide (MIT) | None |
+| `brand-identity` | Forked from [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) (MIT) | brand-identity, commit `9b90db2`, 2026-10-19 |
+| `logo-design` | Forked from [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) (MIT) | logo-design, commit `9b90db2`, 2026-10-19 |
 
-Forks keep their upstream license notice in `marketingskills-MIT.txt`. Upstream versions were checked on 2026-11-01 at commit 88c79f6.
+Forks keep their upstream license notice in `marketingskills-MIT.txt` and `rampstack-claude-skills-MIT.txt`. Upstream versions were checked on 2026-11-01 at commit 88c79f6.

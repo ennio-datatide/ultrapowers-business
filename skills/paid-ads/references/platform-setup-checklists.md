@@ -91,32 +91,32 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
 
 ### Pixel & Tracking
 
-- [ ] Meta Pixel installed, waiting for consent where the visitor's place asks for it, and off for browsers that send Global Privacy Control or Do Not Track (see **analytics-tracking**)
+- [ ] Meta Pixel installed on the registration page, the thank-you page and checkout, waiting for consent where the visitor's place asks for it, and off for browsers that send Global Privacy Control or Do Not Track (see **analytics-tracking**)
 - [ ] Standard events configured:
   - PageView (automatic)
-  - ViewContent (product/feature pages)
-  - Lead (once the lead has been saved) (Opinion)
-  - Purchase (conversions)
-  - AddToCart (if e-commerce)
-  - InitiateCheckout (if e-commerce)
-- [ ] Conversions API (CAPI) set up for server-side tracking, with the same yes or no as the pixel. Sending from your server doesn't get around a refusal
+  - Lead or CompleteRegistration (once the signup has been saved, on the thank-you page) (Opinion)
+  - Purchase, with value and currency
+  - InitiateCheckout (if you sell on your own checkout)
+  - ViewContent and AddToCart (if e-commerce)
+- [ ] Conversions API on, without a developer where possible, with the same yes or no as the pixel. Sending from your server doesn't get around a refusal:
+  - "Set up with Meta" (free, one click, web only): Events Manager > Connect Data > Web > your pixel > See other ways to set up > Set up with Meta. It mirrors what the pixel sends and deduplicates on its own.
+  - Course platforms with a native integration (for example Kajabi, Lead and Purchase server side): paste the Pixel ID and access token there, and do not add a second server-side tool on top, or purchases count twice. Turn on its consent mode too, with a consent tool it supports: the access token alone sends events without asking ([Kajabi](https://help.kajabi.com/en/articles/17175672-meta-pixel-with-kajabi)).
+  - We found no native Stripe to Meta integration: send Purchase from a Stripe webhook (your own small endpoint, or a Zapier template), with value, currency and an `event_id` that matches the browser event so Meta deduplicates. Stripe doesn't know the buyer's choice: save it with the order, send only after a yes, and check the latest choice before sending, in case the buyer withdrew it.
+  - CAPI Gateway or Signals Gateway only if you already run a cloud account or a host such as Stape.
 - [ ] Event Match Quality score > 6
-- [ ] Test events in Events Manager
+- [ ] Test events in Events Manager: Lead/CompleteRegistration and Purchase arrive once each, deduplicated
+- [ ] Test again saying no to consent: nothing arrives, from the browser or from the server
 
 ### Domain
 
 - [ ] Domain verified in Business Manager
+- [ ] Ignore old advice about prioritising "the top 8 events" for iOS 14: Meta removed that limit. Check Events Manager only for which events are received and deduplicated.
 
 ### Audience Setup
 
-- [ ] Custom audiences created:
-  - Website visitors (all, 30/60/90/180 days)
-  - Key page visitors
-  - Video viewers (25%, 50%, 75%, 95%)
-  - Page/Instagram engagers
-  - Customer list uploaded
-- [ ] Lookalike audiences created (1%, 1-3%)
-- [ ] Saved audiences for common targeting
+- [ ] Custom audience of buyers (customer list or Purchase), to exclude from acquisition
+- [ ] Website visitors and video viewers audiences, for retargeting later
+- [ ] No interest-layered saved audiences or lookalike ladders needed: start Advantage+ Audience broad (see audience-targeting.md)
 
 ### Catalog (E-commerce)
 
@@ -137,9 +137,10 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
 
 ### Compliance
 
-- [ ] Special Ad Categories declared (if housing, credit, employment, politics)
-- [ ] Landing page complies with Meta policies
-- [ ] No prohibited content in ads
+- [ ] Special Ad Categories declared if they apply (housing, employment, financial products and services, social issues or politics). A trading or investing course may be pushed into financial products; a business or AI course normally is not.
+- [ ] No "personal attributes" in the copy: the ad must not assert or imply things about the viewer ("Are you struggling with...", "You, a freelancer over 40...")
+- [ ] No income or unrealistic outcome claims in the ad or on the landing page
+- [ ] Business Portfolio verified, two admins with two-factor authentication, one stable payment method
 
 ---
 
