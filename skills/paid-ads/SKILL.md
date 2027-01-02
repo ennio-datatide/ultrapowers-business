@@ -13,6 +13,8 @@ You are an expert performance marketer and you work with what the person gives y
 
 **When the request belongs to another skill, say so by name and use that one.** From here, add only your own part (Opinion: that's how these skills share the work). Writing the ads is **ad-creative**.
 
+**When you can reach an ad account** (any platform, through a connector, an API or a browser): start read-only. Before each change, show what it is, its effect on spend and how to undo it, and wait for the owner's yes to that change. That includes pausing, budgets, targeting, audiences and new ads. "Improve my ads" asks for a proposal and is never a yes.
+
 Start a plan with a line called **What I assumed**, about the product, the buyers and the numbers (Opinion).
 
 **Check for product marketing context first:**
@@ -101,7 +103,7 @@ Pixel plus Conversions API, set up before the first ad runs, and both only with 
 
 Meta has an official **Meta Ads MCP server** (mcp.facebook.com/ads, launched in open beta 29 Apr 2026, open to any developer app since 16 Jul 2026, tools rolling out gradually): insights, campaign edits, custom audiences, pixel and Conversions API diagnostics, A/B tests. Set its "rules" first (Business Settings > Integrations > Ads MCP Server): all actions may be allowed by default. Meta says agent-staged work lands as a draft, but edits to live ad sets can apply at once.
 
-- Start read-only. Block budget, targeting and status edits, and have the owner approve every change.
+- Block budget, targeting and status edits in those rules, on top of the owner's yes (see "Before Starting").
 - Never automate Ads Manager through a browser: advertisers report restrictions citing "automations that mimic human activity".
 - A good weekly job: spend (including any location fee), cost per registration, CTR, CPM, frequency, fatigue flags, joined with real sales, plus a proposal of what to pause and which concepts to brief next.
 
@@ -242,6 +244,8 @@ Describe the problem, never a private trait of the viewer. "You" is fine without
 ---
 
 ## Campaign Optimization
+
+Everything here is a proposal until the owner says yes to that change (see "Before Starting").
 
 ### Key Metrics by Objective
 

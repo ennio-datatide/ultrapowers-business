@@ -101,7 +101,7 @@ Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent 
 - [ ] Conversions API on, without a developer where possible, with the same yes or no as the pixel. Sending from your server doesn't get around a refusal:
   - "Set up with Meta" (free, one click, web only): Events Manager > Connect Data > Web > your pixel > See other ways to set up > Set up with Meta. It mirrors what the pixel sends and deduplicates on its own.
   - Course platforms with a native integration (for example Kajabi, Lead and Purchase server side): paste the Pixel ID and access token there, and do not add a second server-side tool on top, or purchases count twice. Turn on its consent mode too, with a consent tool it supports: the access token alone sends events without asking ([Kajabi](https://help.kajabi.com/en/articles/17175672-meta-pixel-with-kajabi)).
-  - We found no native Stripe to Meta integration: send Purchase from a Stripe webhook (your own small endpoint, or a Zapier template), with value, currency and an `event_id` that matches the browser event so Meta deduplicates.
+  - We found no native Stripe to Meta integration: send Purchase from a Stripe webhook (your own small endpoint, or a Zapier template), with value, currency and an `event_id` that matches the browser event so Meta deduplicates. Stripe doesn't know the buyer's choice: save it with the order, send only after a yes, and check the latest choice before sending, in case the buyer withdrew it.
   - CAPI Gateway or Signals Gateway only if you already run a cloud account or a host such as Stape.
 - [ ] Event Match Quality score > 6
 - [ ] Test events in Events Manager: Lead/CompleteRegistration and Purchase arrive once each, deduplicated
