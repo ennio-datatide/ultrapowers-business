@@ -10,6 +10,12 @@ Complete setup checklists for major ad platforms.
 - TikTok Ads Setup (Account Foundation, Pixel & Tracking, Audience Setup, Creative)
 - Universal Pre-Launch Checklist
 
+## For Every Platform: Permission First
+
+*Our careful choice (Opinion). The law by place, with sources, is in the file named below. The consent lines in the lists further down follow it and have the same backing.*
+
+Check it apart for each of these: ad cookies and pixels, sales or sign-ups sent from your server, and lists of customers' emails. Leave out anybody who refused, took the yes back, or whose browser sends Global Privacy Control or Do Not Track. In the EU each one needs its own legal basis, and platforms add their own conditions. See **analytics-tracking**, `references/own-record.md`.
+
 ## Google Ads Setup
 
 ### Account Foundation
@@ -21,7 +27,7 @@ Complete setup checklists for major ad platforms.
 
 ### Conversion Tracking
 
-- [ ] Google tag installed on all pages
+- [ ] Google tag installed, waiting for consent where the visitor's place asks for it
 - [ ] Conversion actions created (purchase, lead, signup)
 - [ ] Conversion values assigned (if applicable)
 - [ ] Enhanced conversions enabled
@@ -42,13 +48,12 @@ Complete setup checklists for major ad platforms.
   - All visitors (180 days)
   - Key page visitors (pricing, demo, features)
   - Converters (for exclusion)
-- [ ] Customer match lists uploaded
-- [ ] Similar audiences enabled
+- [ ] Customer match lists uploaded, only with people who may be on them
 
 ### Campaign Readiness
 
 - [ ] Negative keyword lists created:
-  - Universal negatives (free, jobs, careers, reviews, complaints)
+  - Universal negatives ("free" unless your offer is free, jobs, careers, reviews, complaints) (Opinion)
   - Competitor negatives (if needed)
   - Irrelevant industry terms
 - [ ] Location targeting set (include/exclude)
@@ -86,17 +91,19 @@ Complete setup checklists for major ad platforms.
 
 ### Pixel & Tracking
 
-- [ ] Meta Pixel installed on the registration page, the thank-you page and checkout
+- [ ] Meta Pixel installed on the registration page, the thank-you page and checkout, waiting for consent where the visitor's place asks for it, and off for browsers that send Global Privacy Control or Do Not Track (see **analytics-tracking**)
 - [ ] Standard events configured:
   - PageView (automatic)
-  - Lead or CompleteRegistration (fire it on the thank-you page, only for valid signups)
+  - Lead or CompleteRegistration (once the signup has been saved, on the thank-you page) (Opinion)
   - Purchase, with value and currency
   - InitiateCheckout (if you sell on your own checkout)
-- [ ] Conversions API on, without a developer where possible:
+  - ViewContent and AddToCart (if e-commerce)
+- [ ] Conversions API on, without a developer where possible, with the same yes or no as the pixel. Sending from your server doesn't get around a refusal:
   - "Set up with Meta" (free, one click, web only): Events Manager > Connect Data > Web > your pixel > See other ways to set up > Set up with Meta. It mirrors what the pixel sends and deduplicates on its own.
   - Course platforms with a native integration (for example Kajabi, Lead and Purchase server side): paste the Pixel ID and access token there, and do not add a second server-side tool on top, or purchases count twice.
   - Stripe has no native Meta integration: send Purchase from a Stripe webhook (your own small endpoint, or a Zapier template), with value, currency and an `event_id` that matches the browser event so Meta deduplicates.
   - CAPI Gateway or Signals Gateway only if you already run a cloud account or a host such as Stape.
+- [ ] Event Match Quality score > 6
 - [ ] Test events in Events Manager: Lead/CompleteRegistration and Purchase arrive once each, deduplicated
 
 ### Domain
@@ -147,7 +154,7 @@ Complete setup checklists for major ad platforms.
 
 ### Insight Tag & Tracking
 
-- [ ] LinkedIn Insight Tag installed on all pages
+- [ ] LinkedIn Insight Tag installed, with the same consent rules
 - [ ] Tag verified and firing
 - [ ] Conversion tracking configured:
   - URL-based conversions
@@ -160,7 +167,7 @@ Complete setup checklists for major ad platforms.
   - Website retargeting audiences
   - Company list uploaded (for ABM)
   - Contact list uploaded
-- [ ] Lookalike audiences created
+- [ ] No plan that needs new lookalike audiences: LinkedIn ended them on 29 February 2024 ([LinkedIn](https://www.linkedin.com/help/lms/answer/a420552/linkedin-matched-audiences?lang=en), read 2027-01-01)
 - [ ] Saved audiences for common targeting
 
 ### Lead Gen Forms (if using)
@@ -260,7 +267,7 @@ Complete setup checklists for major ad platforms.
 
 Before launching any campaign:
 
-- [ ] Conversion tracking tested with real conversion
+- [ ] One test sign-up and one test sale recorded once, marked as tests and out of the totals (Opinion)
 - [ ] Landing page loads fast (<3 sec)
 - [ ] Landing page mobile-friendly
 - [ ] UTM parameters working

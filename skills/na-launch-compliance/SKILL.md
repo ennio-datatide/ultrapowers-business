@@ -1,8 +1,8 @@
 ---
 name: na-launch-compliance
-description: "Check sales pages, emails, ads, social posts and creator content for a launch sold in the United States and Canada. Use when the user wants a compliance check, a legal lint, an ad policy check, or asks 'can I say this,' 'is this page OK to publish,' 'will Meta reject this,' 'is this testimonial OK,' 'do I need to disclose this,' 'CASL,' 'CAN-SPAM,' 'FTC,' 'drip pricing,' 'fake countdown,' 'earnings claim,' or '#ad.' Run it before anything customer-facing is published. Returns a pass or fail table with line-level fixes. For a voice and proof review, see proof-and-voice-guard. For price wording, see pricing-display-na."
+description: "Check pages, emails, ads, posts and creator content for the United States and Canada before they are published: FTC, CAN-SPAM, CASL, price display, testimonials, ad policies. Returns pass or fail with line-level fixes. For price wording see pricing-display-na; for voice and proof see proof-and-voice-guard."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # North America Launch Compliance
@@ -10,6 +10,8 @@ metadata:
 You lint marketing material against a fixed rule set and return a table of results with exact fixes. Canada is the strict baseline: when the US and Canadian rules differ, apply the stricter one unless the user says the piece runs in one country only.
 
 This is a lint. It finds common problems and it does not clear anything. Final sales pages and ad copy need review by a US lawyer and a Canadian lawyer.
+
+These rules are for buyers in the US and Canada. They say nothing about Spain or the rest of the EU, where consent, refunds and price rules differ: use `gdpr-compliance` for data there, and a local lawyer.
 
 ## Before Starting
 
@@ -24,7 +26,7 @@ This is a lint. It finds common problems and it does not clear anything. Final s
 | Email, opt-in form | `references/email.md` |
 | Ad, boosted post | `references/platform-ads.md` |
 | Creator post | `references/platform-ads.md` (rules D1 to D3) |
-| Sales page, checkout | `references/privacy-access-tax.md` |
+| Sales page, checkout, any form, any page with a pixel | `references/privacy-access-tax.md` |
 
 ## Workflow
 
@@ -64,7 +66,9 @@ List FAIL rows first, then NEEDS EVIDENCE. Collapse PASS and N/A rows into one l
 
 Verdicts:
 
-- **BLOCK:** any FAIL on rules C1 to C3, T1 to T4, E1 to E3, P1 to P3, U1, A1 or A2.
+Which rules block is our choice (Opinion). What backs each rule is in its file.
+
+- **BLOCK:** any FAIL on rules C1 to C3, T1 to T4, E1 to E3, P1 to P3, U1, A1, A2, or L3.
 - **FIX FIRST:** any other FAIL, or any NEEDS EVIDENCE.
 - **CLEAR TO LEGAL REVIEW:** nothing open. This verdict means the lint found nothing. A lawyer still reviews.
 

@@ -1,6 +1,6 @@
 ---
 name: social-content
-description: "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' 'viral content,' 'what should I post,' 'repurpose this content,' 'tweet ideas,' 'LinkedIn carousel,' 'social media strategy,' or 'grow my following.' Use this for any social media content creation, repurposing, or scheduling task. For broader content strategy, see content-strategy."
+description: "Plan, write or repurpose posts for LinkedIn, X, Instagram, TikTok or Facebook, including threads, carousels and a content calendar. For clips from a Claude Code session see build-in-public-clips; for wider content planning see content-strategy."
 metadata:
   version: 1.2.0
 ---
@@ -42,13 +42,15 @@ Gather this context (ask if not provided):
 
 ## Platform Quick Reference
 
-| Platform | Best For | Frequency | Key Format |
-|----------|----------|-----------|------------|
-| LinkedIn | B2B, thought leadership | 3-5x/week | Carousels, stories |
-| Twitter/X | Tech, real-time, community | 3-10x/day | Threads, hot takes |
-| Instagram | Visual brands, lifestyle | 1-2 posts + Stories daily | Reels, carousels |
-| TikTok | Brand awareness, younger audiences | 1-4x/day | Short-form video |
-| Facebook | Communities, local businesses | 1-2x/day | Groups, native video |
+| Platform | Best For | Key Format |
+|----------|----------|------------|
+| LinkedIn | B2B, thought leadership | Carousels, stories |
+| Twitter/X | Tech, real-time, community | Threads, hot takes |
+| Instagram | Visual brands, lifestyle | Reels, carousels |
+| TikTok | Brand awareness, younger audiences | Short-form video |
+| Facebook | Communities, local businesses | Groups, native video |
+
+Post as often as one person can make well and answer. Volume on a new account rarely brings strangers.
 
 These frequencies are the upstream defaults. For a solo creator, the evidence in the next section (Buffer's 2025-2026 studies) is a better guide.
 

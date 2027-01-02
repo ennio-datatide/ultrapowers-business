@@ -1,8 +1,8 @@
 ---
 name: copy-editing
-description: "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' 'copy sweep,' 'tighten this up,' 'this reads awkwardly,' 'clean up this text,' 'too wordy,' or 'sharpen the messaging.' Use this when the user already has copy and wants it improved rather than rewritten from scratch. For writing new copy, see copywriting."
+description: "Improve existing marketing text: clearer, shorter, more specific, without rewriting it from scratch. For new copy or a full rewrite see copywriting; for a final check of claims and AI tells see proof-and-voice-guard."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Copy Editing
@@ -28,7 +28,17 @@ Good copy editing isn't about rewriting—it's about enhancing. Each pass focuse
 
 ## The Seven Sweeps Framework
 
-Edit copy through seven sequential passes, each focusing on one dimension. After each sweep, loop back to check previous sweeps aren't compromised.
+### First, What Can Go?
+
+Do this before the sweeps. Most of them add words, so a text can pass all seven and still be too long. It happened to us: our own writing guide had many rules that added words and few that cut, and our pages grew with it (Tested by us, on length only). The five steps are Opinion.
+
+1. For each sentence ask: **what does the reader get here that they don't have yet?** Keep it for a benefit they want, proof, the answer to a real doubt, or a fact they need to decide.
+2. **Cut explanations, never proof.** Out: how it works inside, your reasons, a second example, a line that repeats the headline. Real quotes, real results and real work stay.
+3. Each date, price and condition appears once, with two exceptions. Never cut one that changes the decision: total price, closing date, refund. And keep what has to sit beside an offer or a quote **every time** it appears: the total of a payment plan, the currency, a disclosure.
+4. Delete each block in turn and read what's left. If nobody would miss it, leave it out.
+5. At the end, check every fact again. Short versions turn "if" into "when" and "once" into "always".
+
+Then edit what's left through seven passes, each focusing on one dimension. For a page or a whole text, show a line for each sweep by its name, with what you found, even if it's "nothing" (Opinion). After each sweep, loop back to check previous sweeps aren't compromised.
 
 ### Sweep 1: Clarity
 
@@ -91,14 +101,14 @@ Edit copy through seven sequential passes, each focusing on one dimension. After
 - Features without benefits
 - Claims without consequences
 - Statements that don't connect to reader's life
-- Missing "which means..." bridges
+- Benefits the reader couldn't work out alone (Opinion)
 
 **The So What test:**
 For every statement, ask "Okay, so what?" If the copy doesn't answer that question with a deeper benefit, it needs work.
 
-❌ "Our platform uses AI-powered analytics"
+❌ "Our software predicts which customers may cancel"
 *So what?*
-✅ "Our AI-powered analytics surface insights you'd miss manually—so you can make better decisions in half the time"
+✅ "See which customers might leave, while there's still time to call them"
 
 **Common So What failures:**
 - Feature lists without benefit connections
@@ -109,7 +119,7 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 **Process:**
 1. Read each claim and literally ask "so what?"
 2. Highlight claims missing the answer
-3. Add the benefit bridge or deeper meaning
+3. Say the benefit **instead of** the feature when you can. If the reader already sees it, add nothing (Opinion)
 4. Ensure benefits connect to real reader desires
 
 **After this sweep:** Return to Voice and Tone, then Clarity.
@@ -161,7 +171,7 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 - Round numbers that feel made up
 - Missing details that would make it real
 
-**Specificity upgrades:**
+**Specificity upgrades** (the numbers below are examples; use the real figure, or `[PLACEHOLDER]` when there is none):
 
 | Vague | Specific |
 |-------|----------|
@@ -180,7 +190,7 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 **Process:**
 1. Highlight vague words and phrases
 2. Ask "Can this be more specific?"
-3. Add numbers, timeframes, or examples
+3. Add numbers, timeframes, or examples that are true and that the author gave you. Otherwise leave `[NUMBER: source]` (Opinion)
 4. Remove content that can't be made specific (it's probably filler)
 
 **After this sweep:** Return to Prove It, So What, Voice and Tone, then Clarity.
@@ -307,61 +317,16 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 
 ---
 
-## Copy Editing Checklist
+## Final Checks
 
-### Before You Start
-- [ ] Understand the goal of this copy
-- [ ] Know the target audience
-- [ ] Identify the desired action
-- [ ] Read through once without editing
+Opinion, from the steps above:
 
-### Clarity (Sweep 1)
-- [ ] Every sentence is immediately understandable
-- [ ] No jargon without explanation
-- [ ] Pronouns have clear references
-- [ ] No sentences trying to do too much
-
-### Voice & Tone (Sweep 2)
-- [ ] Consistent formality level throughout
-- [ ] Brand personality maintained
-- [ ] No jarring shifts in mood
-- [ ] Reads well aloud
-
-### So What (Sweep 3)
-- [ ] Every feature connects to a benefit
-- [ ] Claims answer "why should I care?"
-- [ ] Benefits connect to real desires
-- [ ] No impressive-but-empty statements
-
-### Prove It (Sweep 4)
-- [ ] Claims are substantiated
-- [ ] Social proof is specific and attributed
-- [ ] Numbers and stats have sources
-- [ ] No unearned superlatives
-
-### Specificity (Sweep 5)
-- [ ] Vague words replaced with concrete ones
-- [ ] Numbers and timeframes included
-- [ ] Generic statements made specific
-- [ ] Filler content removed
-
-### Heightened Emotion (Sweep 6)
-- [ ] Copy evokes feeling, not just information
-- [ ] Pain points feel real
-- [ ] Aspirations feel achievable
-- [ ] Emotion serves the message authentically
-
-### Zero Risk (Sweep 7)
-- [ ] Objections addressed near CTA
-- [ ] Trust signals present
-- [ ] Next steps are crystal clear
-- [ ] Risk reversals stated (guarantee, trial, etc.)
-
-### Final Checks
-- [ ] No typos or grammatical errors
-- [ ] Consistent formatting
-- [ ] Links work (if applicable)
-- [ ] Core message preserved through all edits
+- [ ] Shorter than it was, unless what was added is proof or an answer
+- [ ] Nothing that was proof has gone
+- [ ] Every claim, number and quote is true and has a source
+- [ ] The next step is clear, and the facts needed to decide are near it
+- [ ] Reads well aloud, and still sounds like the author
+- [ ] No typos, links work
 
 ---
 
@@ -369,7 +334,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 
 ### Problem: Wall of Features
 **Symptom:** List of what the product does without why it matters
-**Fix:** Add "which means..." after each feature to bridge to benefits
+**Fix:** Keep the three to five that matter, each said as what the reader gets (Opinion)
 
 ### Problem: Corporate Speak
 **Symptom:** "Leverage synergies to optimize outcomes"
@@ -381,7 +346,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 
 ### Problem: Buried CTA
 **Symptom:** The ask comes after too much buildup, or isn't clear
-**Fix:** Make the CTA obvious, early, and repeated
+**Fix:** Make the CTA obvious and early, and repeat the button, not the explanation (Opinion)
 
 ### Problem: No Proof
 **Symptom:** "Customers love us" with no evidence

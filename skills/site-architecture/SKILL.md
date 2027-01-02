@@ -1,6 +1,6 @@
 ---
 name: site-architecture
-description: When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking. Also use when the user mentions "sitemap," "site map," "visual sitemap," "site structure," "page hierarchy," "information architecture," "IA," "navigation design," "URL structure," "breadcrumbs," "internal linking strategy," "website planning," "what pages do I need," "how should I organize my site," or "site navigation." Use this whenever someone is planning what pages a website should have and how they connect. NOT for XML sitemaps (that's technical SEO — see seo-audit). For SEO audits, see seo-audit. For structured data, see schema-markup.
+description: "Plan a website's pages, hierarchy, navigation, URLs and internal links. For XML sitemaps and technical SEO see seo-audit."
 metadata:
   version: 1.1.0
 ---
@@ -128,7 +128,7 @@ Homepage (/)
 ### Header Navigation Rules
 
 - **4-7 items max** in the primary nav (more causes decision paralysis)
-- **CTA button** goes rightmost (e.g., "Start Free Trial," "Get Started")
+- **CTA button** goes rightmost (e.g., "Start Free Trial," "See Pricing")
 - **Logo** links to homepage (left side)
 - **Order by priority**: most important/visited pages first
 - If you have a mega menu, limit to 3-4 columns

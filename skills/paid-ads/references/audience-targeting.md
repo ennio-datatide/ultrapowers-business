@@ -50,12 +50,8 @@ Detailed targeting strategies for each major ad platform.
 **Customer match:**
 - Upload email lists
 - Retarget existing customers
-- Create lookalikes from best customers
-
-**Similar/lookalike audiences:**
-- Based on your customer match lists
-- Expand reach while maintaining relevance
-- Best when source list is high-quality customers
+- Only people who may be on such a list (our careful choice, Opinion)
+- Don't plan on similar audiences: Google Ads stopped making them on 1 May 2023 ([Google](https://support.google.com/sa360/answer/13388565?hl=en), read 2027-01-01)
 
 ---
 

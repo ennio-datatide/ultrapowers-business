@@ -1,8 +1,8 @@
 ---
 name: email-sequence
-description: When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions "email sequence," "drip campaign," "nurture sequence," "onboarding emails," "welcome sequence," "re-engagement emails," "email automation," "lifecycle emails," "trigger-based emails," "email funnel," "email workflow," "what emails should I send," "welcome series," or "email cadence." Use this for any multi-email automated flow. For cold outreach emails, see cold-email. For in-app onboarding, see onboarding-cro.
+description: "Plan and write lifecycle emails: welcome, onboarding, nurture, re-engagement and win-back sequences. For cold outreach see cold-email; for opening and closing enrollment to a cohort see cohort-launch-sequence."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Email Sequence Design
@@ -96,7 +96,7 @@ Consider:
 - 40-60 characters ideal
 - Test emoji (they're polarizing)
 
-**Patterns that work:**
+**Patterns to start from (Opinion).** When they ask about subject lines, give the pattern and an example of each, filled in with true facts:
 - Question: "Still struggling with X?"
 - How-to: "How to [achieve outcome] in [timeframe]"
 - Number: "3 ways to [benefit]"
@@ -112,6 +112,8 @@ Consider:
 ---
 
 ## Sequence Types Overview
+
+**Permission first.** Signing up for a class, a download or an account isn't a yes to offers everywhere. Send what they asked for (Opinion). Before any offer, check the place: Canada and the EU generally want a yes to marketing emails first, with exceptions for some customers (EU: [ePrivacy Directive, article 13](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219), read 2027-01-01). An optional box that starts empty and names the sender is a careful way to ask (Opinion). For Canada, the request stands apart from other consents, and gives your business name, your mailing address, a phone that somebody or a voicemail answers, or an email or website, and says that they can withdraw the yes ([regulation, section 4](https://gazette.gc.ca/rp-pr/p2/2012/2012-03-28/html/sor-dors36-eng.html), as published in the Canada Gazette in March 2012, read 2027-01-01. Today's version was seen only in search excerpts). Say what you'll send too. See `na-launch-compliance` and `gdpr-compliance`, and a lawyer.
 
 ### Welcome Sequence (Post-Signup)
 **Length**: 5-7 emails over 12-14 days
@@ -169,46 +171,7 @@ Key emails:
 
 ---
 
-## Email Types by Category
-
-### Onboarding Emails
-- New users series
-- New customers series
-- Key onboarding step reminders
-- New user invites
-
-### Retention Emails
-- Upgrade to paid
-- Upgrade to higher plan
-- Ask for review
-- Proactive support offers
-- Product usage reports
-- NPS survey
-- Referral program
-
-### Billing Emails
-- Switch to annual
-- Failed payment recovery
-- Cancellation survey
-- Upcoming renewal reminders
-
-### Usage Emails
-- Daily/weekly/monthly summaries
-- Key event notifications
-- Milestone celebrations
-
-### Win-Back Emails
-- Expired trials
-- Cancelled customers
-
-### Campaign Emails
-- Monthly roundup / newsletter
-- Seasonal promotions
-- Product updates
-- Industry news roundup
-- Pricing updates
-
-**For detailed email type reference**: See [references/email-types.md](references/email-types.md)
+**For other types** (retention, billing, usage, win-back, campaigns): See [references/email-types.md](references/email-types.md)
 
 ---
 
@@ -220,6 +183,8 @@ Key emails:
 3. **Value**: The useful content
 4. **CTA**: What to do next
 5. **Sign-off**: Human, warm close
+
+Opinion: every version of every email has all five. One email still asks for one thing. If it asks for feedback, the value is what the reader gets for answering, such as help with the step that stopped them, and not a second task.
 
 ### Formatting
 - Short paragraphs (1-3 sentences)
@@ -235,9 +200,21 @@ Key emails:
 - Read it out loud—does it sound human?
 
 ### Length
-- 50-125 words for transactional
-- 150-300 words for educational
-- 300-500 words for story-driven
+**Offers short, only stories long.** What makes an email feel long is conditions and a second idea, more than words.
+
+| Kind | Aim for |
+|---|---|
+| Link, reminder, confirmation | Under 100 words |
+| Offer, last day | Under about 200 |
+| Lesson | 150-300 |
+| Story | As long as something is happening in it |
+| Receipt, terms | Whatever the law and the refund need |
+
+- The price, the closing date and the refund stay at normal size. Keep also what the law asks for in a marketing email, such as who sends it, a postal address in the US and Canada (Canada also wants a phone, email or website; sources in `na-launch-compliance`, rules E3 and E4), and a way to unsubscribe, and any disclosure beside a quote. The rest lives on the page.
+- The email after a sign-up gives the link, the date with its time zone, the calendar file and anything to prepare. It doesn't retell the page.
+- A story has something that happened, with a detail only somebody who was there would know. Use only what they told you: no thought, feeling or praise added in their name. Ask for a missing detail. When the story ends, the very next sentence is the offer: no lesson, no advice and no comparison between the two. Then stop.
+
+*Opinion, from reading about 50 emails that other sellers send and cutting our own. Theirs were mostly longer. Nothing here shows which length sells more.*
 
 ### CTA Guidelines
 - Buttons for primary actions
@@ -250,6 +227,8 @@ Key emails:
 ---
 
 ## Output Format
+
+Opinion: start with a line called **What I assumed**. In the emails, a product feature, number or refund term that they didn't give goes in [brackets] for them to fill in.
 
 ### Sequence Overview
 ```
@@ -273,7 +252,10 @@ Segment/Conditions: [If applicable]
 ```
 
 ### Metrics Plan
-What to measure and benchmarks
+What to measure. Clicks, replies and sales before opens (Opinion, with the reason in [references/copy-guidelines.md](references/copy-guidelines.md)).
+
+### Before It Goes Out
+Print the whole run in order, with the real dates filled in, and read it in one go. That's how we found a wrong closing date and facts that had changed on the page (Tested by us). Check too that an email sent by a clock is still true if the event went badly or was moved (Opinion).
 
 ---
 
@@ -284,20 +266,6 @@ What to measure and benchmarks
 3. What do they already know about you?
 4. What other emails are they receiving?
 5. What's your current email performance?
-
----
-
-## Tool Integrations
-
-For implementation, see the [tools registry](../../tools/REGISTRY.md). Key email tools:
-
-| Tool | Best For | MCP | Guide |
-|------|----------|:---:|-------|
-| **Customer.io** | Behavior-based automation | - | [customer-io.md](../../tools/integrations/customer-io.md) |
-| **Mailchimp** | SMB email marketing | ✓ | [mailchimp.md](../../tools/integrations/mailchimp.md) |
-| **Resend** | Developer-friendly transactional | ✓ | [resend.md](../../tools/integrations/resend.md) |
-| **SendGrid** | Transactional email at scale | - | [sendgrid.md](../../tools/integrations/sendgrid.md) |
-| **Kit** | Creator/newsletter focused | - | [kit.md](../../tools/integrations/kit.md) |
 
 ---
 

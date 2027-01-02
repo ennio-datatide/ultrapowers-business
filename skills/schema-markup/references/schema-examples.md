@@ -44,7 +44,7 @@ For company/brand homepage or about page.
 
 ## WebSite (with SearchAction)
 
-For homepage, enables sitelinks search box.
+For the home page. Google retired the sitelinks search box, so `SearchAction` brings no rich result.
 
 ```json
 {
@@ -162,7 +162,7 @@ For SaaS product pages and app landing pages.
 
 ## FAQPage
 
-For pages with frequently asked questions.
+For pages with frequently asked questions. Google stopped showing FAQ rich results on 7 May 2026.
 
 ```json
 {
@@ -193,7 +193,7 @@ For pages with frequently asked questions.
 
 ## HowTo
 
-For instructional content and tutorials.
+For instructional content and tutorials. Google stopped showing How-to rich results in September 2023.
 
 ```json
 {

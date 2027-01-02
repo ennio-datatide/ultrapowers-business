@@ -125,12 +125,33 @@ dataLayer.push({
 ```javascript
 document.querySelector('#contact-form').addEventListener('submit', function() {
   dataLayer.push({
-    'event': 'form_submitted',
-    'formName': 'contact',
-    'formLocation': 'footer'
+    'event': 'form_submit_attempted',
+    'form_name': 'contact',
+    'form_location': 'footer'
   });
 });
 ```
+
+*How we'd set it up (Opinion).* This only says that somebody pressed the button. Don't count it as a lead. Once your site has **saved** what was sent, push one of these two events. Never both for the same form, or it counts twice:
+
+```javascript
+// Saved contact, demo or quote request
+dataLayer.push({
+  'event': 'form_submitted',
+  'form_name': 'demo_request',
+  'form_location': 'pricing'
+});
+
+// Saved sign-up
+dataLayer.push({
+  'event': 'signup_completed',
+  'form_name': 'free_class',
+  'form_location': 'hero',
+  'method': 'email'
+});
+```
+
+Both carry `form_name`, because the Meta Lead tag below reads it. Create a Data Layer Variable called `DL - form_name` that reads `form_name`.
 
 ### Button Click
 
@@ -200,29 +221,31 @@ dataLayer.push({
 
 ## Common Tag Configurations
 
-### GA4 Configuration Tag
+### Google Tag ([it took over from](https://support.google.com/tagmanager/answer/13543899?hl=en) the GA4 Configuration tag)
 
-**Tag Type:** Google Analytics: GA4 Configuration
+**Tag Type:** Google Tag
 
 **Settings:**
 - Measurement ID: G-XXXXXXXX
 - Send page view: Checked (for pageviews)
 - User Properties: Add any user-level dimensions
 
-**Trigger:** All Pages
+**Trigger:** All Pages, or the banner's consent event where consent is needed first (our careful setup, Opinion, here and in the triggers below)
 
 ### GA4 Event Tag
 
 **Tag Type:** Google Analytics: GA4 Event
 
 **Settings:**
-- Configuration Tag: Select your config tag
-- Event Name: {{DL - event_name}} or hardcode
+- Measurement ID: the same G-XXXXXXXX
+- Event Name: type it. For the `signup_completed` trigger, type `sign_up`, GA4's own name for it ([Google](https://support.google.com/analytics/answer/9267735?hl=en), read 2027-01-01)
 - Event Parameters: Add parameters from dataLayer
 
-**Trigger:** Custom Event with event name match
+**Trigger:** Custom Event with event name match. Where consent is needed first, block it too until the yes
 
 ### Facebook Pixel - Base
+
+A Custom HTML tag like this one doesn't check consent by itself. Before publishing it, open the tag's Consent Settings, choose "Require additional consent for tag to fire" and add `ad_storage`. Google says that an unset tag performs no additional checks ([Tag Manager help](https://support.google.com/tagmanager/answer/10718549?hl=en), read 2027-01-01). Keep it off too for browsers that send Global Privacy Control or Do Not Track (Opinion, and the law for some businesses).
 
 **Tag Type:** Custom HTML
 
@@ -241,7 +264,7 @@ dataLayer.push({
 </script>
 ```
 
-**Trigger:** All Pages
+**Trigger:** the consent event of your banner's template, once per page (below, "Consent Management"). Never All Pages where consent is required.
 
 ### Facebook Pixel - Event
 
@@ -255,7 +278,7 @@ dataLayer.push({
 </script>
 ```
 
-**Trigger:** Custom Event - form_submitted
+**Trigger (Opinion):** one Custom Event trigger for both saved events. Event name `^(form_submitted|signup_completed)$`, with "Use regex matching" ticked. Keep `form_submit_attempted` out. The tag has the same consent setting as the base pixel, which must have loaded first. If some forms aren't leads, such as a support request, add a condition on `DL - form_name`.
 
 ---
 
@@ -322,29 +345,23 @@ v15: Added purchase conversion tracking
 
 ## Consent Management
 
-### Consent Mode Integration
+Use a consent banner that already has a ready-made template for Tag Manager. Don't write your own: the order of the messages, saving the choice and taking it back are easy to get wrong. This is the careful setup (our choice, Opinion, except where a source is named), and the one to start from with visitors in the EU:
 
-```javascript
-// Default state (before consent)
-gtag('consent', 'default', {
-  'analytics_storage': 'denied',
-  'ad_storage': 'denied'
-});
+1. The banner's template runs on **Consent Initialization** and sets everything to denied.
+2. **Nothing loads before a yes.** GA4, its event tags included, waits for analytics consent, and every ad tag for ads consent. Google calls this basic consent mode. In its advanced mode, Google's tags load at once and send measurements without cookies even after a no ([Google](https://developers.google.com/tag-platform/security/concepts/consent-mode), read 2027-01-01).
+3. Set "Require additional consent for tag to fire" by hand on every tag, because a banner's event can also fire after a no: `analytics_storage` on the Google tag and each GA4 event tag, `ad_storage` on every ad tag, Custom HTML included. Turn on Consent Overview in Admin to see which ones are missing it.
+4. **Global Privacy Control or Do Not Track:** keep ad tags and GA4 off, also after a yes, and count the page in your own record without an identifier. Check that the banner has a setting for it.
+5. **Taking the yes back** is as easy as giving it ([GDPR, article 7(3)](https://gdpr-info.eu/art-7-gdpr/), read 2027-01-01). From then on nothing is sent, by the page or by your server, also from an ad library that had already loaded. Save the new choice first, stop events your server still has waiting, then reload the page.
 
-// Update on consent
-function grantConsent() {
-  gtag('consent', 'update', {
-    'analytics_storage': 'granted',
-    'ad_storage': 'granted'
-  });
-}
-```
+Test in Preview and in the browser's network tab (Opinion), which shows what the page really sends. What your server sends is in its own logs or the server container's Preview:
 
-### GTM Consent Overview
-
-1. Enable Consent Overview in Admin
-2. Configure consent for each tag
-3. Tags respect consent state automatically
+| Case | GA4 | Ad pixel |
+|---|---|---|
+| No choice yet, or refused | Nothing | Nothing |
+| Accepted analytics only | Yes | Nothing |
+| Accepted everything | Yes | Once per page |
+| Accepted everything, with Global Privacy Control on | Nothing | Nothing |
+| Accepted, then taken back, then a form is sent | Nothing | Nothing |
 
 ---
 

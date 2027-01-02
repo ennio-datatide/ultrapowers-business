@@ -1,6 +1,6 @@
 ---
 name: pricing-display-na
-description: "Write compliant price displays for the United States and Canada. Use when the user asks how to show a price, 'USD and CAD,' 'plus tax wording,' 'plus applicable taxes,' 'payment plan wording,' 'installment disclosure,' 'all-in price,' or 'how do I show this price in Canada.' Gives display wording and payment-plan templates. For what to charge, see pricing-strategy. To check a finished page, see na-launch-compliance."
+description: "Write compliant price displays for the United States and Canada: USD and CAD, taxes, payment plans and all-in prices. For what to charge see pricing-strategy; to check a finished page see na-launch-compliance."
 metadata:
   version: 1.0.0
 ---

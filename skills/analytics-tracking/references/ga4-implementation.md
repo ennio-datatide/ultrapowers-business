@@ -28,22 +28,22 @@ Detailed implementation guide for Google Analytics 4.
 | page_view | Page loads | Automatic |
 | scroll | 90% scroll depth | Toggle on/off |
 | outbound_click | Click to external domain | Automatic |
-| site_search | Search query used | Configure parameter |
+| site_search | Search query used | Turn off if people may type personal data, and take search words out of the page addresses and titles sent to GA4 too ([Google](https://support.google.com/analytics/answer/6366371?hl=en) forbids personal data there, read 2027-01-01) |
 | video_engagement | YouTube video plays | Toggle on/off |
 | file_download | PDF, docs, etc. | Configurable extensions |
 
 ### Recommended Events
 
-Use Google's predefined events when possible for enhanced reporting:
+Use Google's predefined events when possible: its reports read them ([Google](https://support.google.com/analytics/answer/9267735?hl=en), read 2027-01-01). A saved sign-up is `sign_up` in GA4. With Tag Manager, your site pushes `signup_completed` and the GA4 tag sends it as `sign_up`. Without it, send `sign_up` yourself. Never send GA4 both (Opinion: it would count twice):
 
 **All properties:**
 - login, sign_up
 - share
 - search
 
-**E-commerce:**
+**E-commerce** (keep these names as they are, same source):
 - view_item, view_item_list
-- add_to_cart, remove_from_cart
+- add_to_cart, remove_from_cart, view_cart
 - begin_checkout
 - add_payment_info
 - purchase, refund
@@ -62,7 +62,7 @@ Reference: https://support.google.com/analytics/answer/9267735
 
 ```javascript
 // Basic event
-gtag('event', 'signup_completed', {
+gtag('event', 'sign_up', {
   'method': 'email',
   'plan': 'free'
 });
@@ -94,9 +94,10 @@ gtag('config', 'GA_MEASUREMENT_ID', {
 ### Google Tag Manager (dataLayer)
 
 ```javascript
-// Custom event
+// Saved sign-up (the GA4 tag sends it as sign_up)
 dataLayer.push({
   'event': 'signup_completed',
+  'form_name': 'free_trial',
   'method': 'email',
   'plan': 'free'
 });
@@ -297,4 +298,3 @@ Admin > Data streams > [Stream] > Configure tag settings
 Audiences created in GA4 can be used in Google Ads for:
 - Remarketing campaigns
 - Customer match
-- Similar audiences

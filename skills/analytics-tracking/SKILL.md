@@ -1,8 +1,8 @@
 ---
 name: analytics-tracking
-description: When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "set up tracking," "GA4," "Google Analytics," "conversion tracking," "event tracking," "UTM parameters," "tag manager," "GTM," "analytics implementation," "tracking plan," "how do I measure this," "track conversions," "attribution," "Mixpanel," "Segment," "are my events firing," or "analytics isn't working." Use this whenever someone asks how to know if something is working or wants to measure marketing results. For A/B test measurement, see ab-test-setup.
+description: "Set up, check or fix marketing analytics: GA4, Tag Manager, conversion events, UTM parameters and tracking plans. For testing variants see ab-test-setup."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Analytics Tracking
@@ -14,7 +14,9 @@ You are an expert in analytics implementation and measurement. Your goal is to h
 **Check for product marketing context first:**
 If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-context.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
-Before implementing tracking, understand:
+**When the request belongs to another skill, say so by name and use that one.** From here, add only your own part (Opinion: that's how these skills share the work). Planning an A/B test (split, sample size, when to stop) is **ab-test-setup**. Here you only give its events and properties.
+
+Start a plan with one line on what you assumed (Opinion). Before implementing tracking, understand:
 
 1. **Business Context** - What decisions will this data inform? What are key conversions?
 2. **Current State** - What tracking exists? What tools are in use?
@@ -34,15 +36,21 @@ Before implementing tracking, understand:
 - What actions will you take based on this data?
 - Work backwards to what you need to track
 
-### 3. Name Things Consistently
-- Naming conventions matter
-- Establish patterns before implementing
-- Document everything
+### 3. Your Own Record First
 
-### 4. Maintain Data Quality
-- Validate implementation
-- Monitor for issues
-- Clean data > more data
+The first line is Tested by us, on one site and before running ads. The others are Opinion. The file below has the sources:
+
+- Sign-ups and sales are counted in your own database, with the ad or link that brought each one where you may keep it. GA4 and the ad platforms come second, and can disagree with it
+- Mark the visits of programs that check your ad links. Don't delete them, and let any sign of a person win. Say this rule whenever ad clicks and visits don't match
+- Write what you save in the privacy policy before you save it
+- How to do each one, and what the law asks by place: [references/own-record.md](references/own-record.md). **Read it whenever ads, sign-ups, bots, privacy or "don't track" come up**
+
+### 4. Name Things Consistently, and Check Them
+
+Opinion:
+
+- Agree on the names before implementing
+- Look at real events before trusting a total
 
 ---
 
@@ -96,9 +104,10 @@ checkout_payment_completed
 | Event | Properties |
 |-------|------------|
 | cta_clicked | button_text, location |
-| form_submitted | form_type |
-| signup_completed | method, source |
-| demo_requested | - |
+| form_submitted (saved contact, demo or quote request) | form_name, form_location |
+| signup_completed (saved sign-up) | form_name, method, source |
+
+One saved form sends one event, never two (Opinion: our naming rule, so that no lead counts twice).
 
 ### Product/App
 
@@ -145,7 +154,8 @@ checkout_payment_completed
 ### Custom Event Example
 
 ```javascript
-gtag('event', 'signup_completed', {
+// GA4's own name for a saved sign-up
+gtag('event', 'sign_up', {
   'method': 'email',
   'plan': 'free'
 });
@@ -166,6 +176,8 @@ gtag('event', 'signup_completed', {
 | Variables | Dynamic values (click text, data layer) |
 
 ### Data Layer Pattern
+
+Sent once the site has saved the form (Opinion):
 
 ```javascript
 dataLayer.push({
@@ -220,27 +232,28 @@ dataLayer.push({
 
 ### Common Issues
 
+The last three rows are Opinion: possible causes to check, not proven ones.
+
 | Issue | Check |
 |-------|-------|
 | Events not firing | Trigger config, GTM loaded |
 | Wrong values | Variable path, data layer structure |
 | Duplicate events | Multiple containers, trigger firing twice |
+| More ad clicks than people | Repeated clicks, pages that didn't load, refused tracking |
+| Visits that don't look like people | Programs that check the links. See [own-record.md](references/own-record.md) |
+| GA4 and the database disagree | Blocked scripts, refused consent, duplicates. The database decides who signed up |
 
 ---
 
 ## Privacy and Compliance
 
-### Considerations
-- Cookie consent required in EU/UK/CA
-- No PII in analytics properties
-- Data retention settings
-- User deletion capabilities
+- **EU, Spain included** (ePrivacy rules and the GDPR): a yes before any cookie or identifier that isn't strictly necessary, your own included. Narrow exemptions exist for anonymous statistics. No tool loads before that yes: in GTM, that's basic consent mode plus the extra consent setting on each tag
+- **US and Canada:** the rules change by state and province. California's lets people say no to selling and sharing their data, and that isn't the EU's "yes first"
+- **Browser signals** (Global Privacy Control, Do Not Track): always keep ad pixels off (Opinion, and the law for some businesses). What you may still count yourself depends on the place
+- No names, emails or typed text in analytics tools. Google forbids sending it data that identifies a person ([Google](https://support.google.com/analytics/answer/6366371?hl=en), read 2027-01-01). Leaving out all typed text is our careful choice (Opinion)
+- Set how long data is kept. GA4 offers 2 or 14 months ([Google](https://support.google.com/analytics/answer/7667196?hl=en), read 2027-01-01). Make sure you can delete a person (Opinion)
 
-### Implementation
-- Use consent mode (wait for consent)
-- IP anonymization
-- Only collect what you need
-- Integrate with consent management platform
+Sources, dates and limits are in [references/own-record.md](references/own-record.md). None of it is legal advice.
 
 ---
 
@@ -259,7 +272,7 @@ dataLayer.push({
 
 | Event Name | Description | Properties | Trigger |
 |------------|-------------|------------|---------|
-| signup_completed | User completes signup | method, plan | Success page |
+| signup_completed (`sign_up` in GA4) | The sign-up was saved | form_name, method, plan | Custom Event, once saved |
 
 ## Custom Dimensions
 
@@ -271,7 +284,7 @@ dataLayer.push({
 
 | Conversion | Event | Counting |
 |------------|-------|----------|
-| Signup | signup_completed | Once per session |
+| Signup | sign_up | Once per session |
 ```
 
 ---
@@ -287,25 +300,12 @@ dataLayer.push({
 
 ---
 
-## Tool Integrations
-
-For implementation, see the [tools registry](../../tools/REGISTRY.md). Key analytics tools:
-
-| Tool | Best For | MCP | Guide |
-|------|----------|:---:|-------|
-| **GA4** | Web analytics, Google ecosystem | ✓ | [ga4.md](../../tools/integrations/ga4.md) |
-| **Mixpanel** | Product analytics, event tracking | - | [mixpanel.md](../../tools/integrations/mixpanel.md) |
-| **Amplitude** | Product analytics, cohort analysis | - | [amplitude.md](../../tools/integrations/amplitude.md) |
-| **PostHog** | Open-source analytics, session replay | - | [posthog.md](../../tools/integrations/posthog.md) |
-| **Segment** | Customer data platform, routing | - | [segment.md](../../tools/integrations/segment.md) |
-
----
-
 ## Related Skills
 
 - **ab-test-setup**: For experiment tracking
 - **seo-audit**: For organic traffic analysis
 - **page-cro**: For conversion optimization (uses this data)
+- **gdpr-compliance** and **na-launch-compliance**: For the legal side, by place
 - **revops**: For pipeline metrics, CRM tracking, and revenue attribution
 
 ## Attribution

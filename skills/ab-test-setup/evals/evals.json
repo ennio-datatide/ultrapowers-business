@@ -4,9 +4,9 @@
     {
       "id": 1,
       "prompt": "I want to A/B test our homepage headline. We currently say 'The All-in-One Project Management Tool' and want to test something benefit-focused. We get about 15,000 visitors/month and our current signup rate is 3.2%.",
-      "expected_output": "Should check for product-marketing-context.md first. Should build a proper hypothesis using the framework: 'Because [observation], we believe [change] will cause [outcome], which we'll measure by [metric].' Should identify this as an A/B test (two variants). Should calculate or reference sample size needs based on 15,000 monthly visitors and 3.2% baseline. Should define primary metric (signup rate), secondary metrics, and guardrail metrics. Should warn about the peeking problem and recommend a fixed test duration. Should provide the test plan in the structured output format.",
+      "expected_output": "Should use product-marketing-context.md if there is one, or state its assumptions. Should build a proper hypothesis using the framework: 'Because [observation], we believe [change] will cause [outcome], which we'll measure by [metric].' Should identify this as an A/B test (two variants). Should calculate or reference sample size needs based on 15,000 monthly visitors and 3.2% baseline. Should define primary metric (signup rate), secondary metrics, and guardrail metrics. Should warn about the peeking problem and recommend a fixed test duration. Should provide the test plan in the structured output format.",
       "assertions": [
-        "Checks for product-marketing-context.md",
+        "Uses product-marketing-context.md if there is one, or states its assumptions",
         "Uses the hypothesis framework with observation, belief, outcome, and metric",
         "Identifies as A/B test type",
         "Addresses sample size calculation based on traffic and baseline rate",
@@ -64,11 +64,11 @@
     {
       "id": 5,
       "prompt": "What metrics should I track for an A/B test on our trial signup page? We're testing a longer form (adds company size and role fields) against the current short form.",
-      "expected_output": "Should apply the metrics selection framework with three tiers: primary, secondary, and guardrail metrics. Primary: form completion rate (the direct conversion metric). Secondary: lead quality metrics (SQL conversion rate, activation rate post-signup). Guardrail: overall signup volume (ensure longer form doesn't tank total signups below acceptable threshold). Should explain the tradeoff between conversion quantity and lead quality. Should note that this test needs longer observation window to measure downstream metrics.",
+      "expected_output": "Should apply the metrics selection framework with three tiers: primary, secondary, and guardrail metrics. One primary metric with its reason: form completion, or good leads per visitor, since the longer form is there to bring better leads. Form completion is measured in either case. Lead quality (SQL rate, activation after sign-up) is measured too. Guardrail: overall signup volume (ensure longer form doesn't tank total signups below acceptable threshold). Should explain the tradeoff between conversion quantity and lead quality. Should note that this test needs longer observation window to measure downstream metrics.",
       "assertions": [
         "Applies three-tier metric framework (primary, secondary, guardrail)",
-        "Identifies form completion rate as primary metric",
-        "Identifies lead quality as secondary metric",
+        "Picks one primary metric, says why, and measures form completion too",
+        "Measures lead quality, as the primary or a secondary metric",
         "Defines guardrail metrics to protect against negative outcomes",
         "Explains quantity vs quality tradeoff",
         "Notes need for longer observation window for downstream metrics"
@@ -90,14 +90,50 @@
     {
       "id": 7,
       "prompt": "We ran an A/B test on our pricing page for 4 weeks. Control: 2.1% conversion. Variant: 2.4% conversion. 12,000 visitors per variant. Is this statistically significant? Should we ship it?",
-      "expected_output": "Should evaluate the results against statistical significance criteria. Should calculate or estimate whether the sample size is sufficient to detect a 0.3 percentage point lift from a 2.1% baseline (this is a ~14% relative lift). Should reference the 95% confidence threshold. Should discuss practical significance vs statistical significance. Should recommend whether to ship, continue testing, or iterate. Should consider segment analysis if results are borderline.",
+      "expected_output": "Inconclusive: p is about 0.12, and the range goes from about -0.08 to +0.68 points. Too few visitors for a lift this size. Reports the range, separates statistical from practical significance, and doesn't extend the finished test until it wins.",
       "assertions": [
         "Evaluates against statistical significance criteria",
         "Addresses whether sample size is sufficient for this effect size",
         "References 95% confidence threshold",
         "Distinguishes statistical significance from practical significance",
         "Provides clear recommendation on shipping",
-        "Suggests segment analysis or follow-up if borderline"
+        "Doesn't recommend extending this test until it wins"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "I spent my first ad budget on two ads. Ad A brought 18 sign-ups and ad B 12. A is the winner, right? Should I move all the money to A?",
+      "expected_output": "No winner: with equal exposure and equally good ads, a split at least this uneven happens about 36% of the time. Asks what was spent on each. Gives counts, and what 30 can and can't show.",
+      "assertions": [
+        "Doesn't name a winner",
+        "Explains that two identical ads would often look this different with 30 sign-ups",
+        "Says what 30 sign-ups can show",
+        "Says that moving the money would be a judgment, and not a result",
+        "Asks about or mentions how much was spent on each ad"
+      ],
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "I'm about to run my first small ads and a new page for my dog training course. What should I decide before I start?",
+      "expected_output": "One or two comparisons, the deciding number and reading date, stop limits with money and breakage, and what to do for better, worse and unclear, all written and dated before the first result.",
+      "assertions": [
+        "Fixes one or two comparisons before the start",
+        "Sets a number that decides and a date to read it",
+        "Sets stop limits, including for something broken",
+        "Says what to do if the result is unclear"
+      ],
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "My page gets 200 visitors a day and converts at 10%. I want to see a 50% lift with an A/B test. How many days do I need if everybody is in the test? And if only half are?",
+      "expected_output": "About 690 per variant, 1,380 in total. About 7 days with everybody and 14 with half, and at least a full week.",
+      "assertions": [
+        "Uses about 690 per variant and doubles it for two variants",
+        "About 7 days with everybody in the test",
+        "About 14 days with half the traffic"
       ],
       "files": []
     }

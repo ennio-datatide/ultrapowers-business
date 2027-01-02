@@ -31,7 +31,7 @@ Comprehensive list of events to track by business type and context.
 | cta_clicked | Call to action clicked | button_text, cta_location, page |
 | form_started | User began form | form_name, form_location |
 | form_field_completed | Field filled | form_name, field_name |
-| form_submitted | Form successfully sent | form_name, form_location |
+| form_submitted | The site saved a contact, demo or quote request | form_name, form_location |
 | form_error | Form validation failed | form_name, error_type |
 | resource_downloaded | Asset downloaded | resource_name, resource_type |
 
@@ -40,11 +40,13 @@ Comprehensive list of events to track by business type and context.
 | Event Name | Description | Properties |
 |------------|-------------|------------|
 | signup_started | Initiated signup | source, page |
-| signup_completed | Finished signup | method, plan, source |
-| demo_requested | Demo form submitted | company_size, industry |
-| contact_submitted | Contact form sent | inquiry_type |
+| signup_completed | The sign-up was saved | form_name, method, plan, source |
+| demo_requested | In place of form_submitted, never as well | form_name, company_size, industry |
+| contact_submitted | In place of form_submitted, never as well | form_name, inquiry_type |
 | newsletter_subscribed | Email list signup | source, list_name |
 | trial_started | Free trial began | plan, source |
+
+One saved form sends one of these (Opinion: our naming rule). If you rename one, change the tags that listen for it too ([gtm-implementation.md](gtm-implementation.md), "Facebook Pixel - Event").
 
 ---
 
@@ -71,7 +73,7 @@ Comprehensive list of events to track by business type and context.
 | content_created | User created content | content_type |
 | content_edited | User modified content | content_type |
 | content_deleted | User removed content | content_type |
-| search_performed | In-app search | query, results_count |
+| search_performed | In-app search | results_count, category (not the words typed: Opinion) |
 | settings_changed | Settings modified | setting_name, new_value |
 | invite_sent | User invited others | invite_type, count |
 
@@ -121,7 +123,7 @@ Comprehensive list of events to track by business type and context.
 |------------|-------------|------------|
 | product_viewed | Product page viewed | product_id, product_name, category, price |
 | product_list_viewed | Category/list viewed | list_name, products[] |
-| product_searched | Search performed | query, results_count |
+| product_searched | Search performed | results_count, category (not the words typed: Opinion) |
 | product_filtered | Filters applied | filter_type, filter_value |
 | product_sorted | Sort applied | sort_by, sort_order |
 

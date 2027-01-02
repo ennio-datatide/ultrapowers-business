@@ -4,9 +4,9 @@
     {
       "id": 1,
       "prompt": "Help me set up analytics tracking for our B2B SaaS product. We use GA4 and GTM. We need to track signups, feature usage, and upgrade events.",
-      "expected_output": "Should check for product-marketing-context.md first. Should apply the 'track for decisions' principle — ask what decisions the tracking will inform. Should use the event naming convention (object_action, lowercase with underscores). Should define essential events for SaaS: signup_completed, trial_started, feature_used, plan_upgraded, etc. Should provide GA4 implementation details with proper event parameters. Should include GTM data layer push examples. Should organize output as a tracking plan with event name, trigger, parameters, and purpose for each event.",
+      "expected_output": "Should use product-marketing-context.md if there is one, or state its assumptions. Should apply the 'track for decisions' principle — ask what decisions the tracking will inform. Should use the event naming convention (object_action, lowercase with underscores). Should define essential events for SaaS: signup_completed, trial_started, feature_used, plan_upgraded, etc. Should provide GA4 implementation details with proper event parameters. Should include GTM data layer push examples. Should organize output as a tracking plan with event name, trigger, parameters, and purpose for each event.",
       "assertions": [
-        "Checks for product-marketing-context.md",
+        "Uses product-marketing-context.md if there is one, or states its assumptions",
         "Applies 'track for decisions' principle",
         "Uses object_action naming convention",
         "Defines essential SaaS events (signup, feature usage, upgrade)",
@@ -48,12 +48,12 @@
     {
       "id": 4,
       "prompt": "We're launching an e-commerce store and need to set up tracking from scratch. What events do we absolutely need?",
-      "expected_output": "Should reference the essential events by site type, specifically e-commerce. Should define the e-commerce event taxonomy: product_viewed, product_added_to_cart, cart_viewed, checkout_started, checkout_step_completed, purchase_completed, product_removed_from_cart. Should include enhanced e-commerce parameters (item_id, item_name, price, quantity, etc.). Should follow object_action naming convention. Should organize as a tracking plan with priorities (must-have vs nice-to-have).",
+      "expected_output": "Should reference the essential events by site type, specifically e-commerce. Should define the e-commerce event taxonomy: product, cart, checkout and purchase events, with GA4's own names (view_item, add_to_cart, view_cart, begin_checkout, purchase, remove_from_cart) when GA4 is used. Should include enhanced e-commerce parameters (item_id, item_name, price, quantity, etc.). Should use object_action names where GA4 has none. Should organize as a tracking plan with priorities (must-have vs nice-to-have).",
       "assertions": [
         "References essential events for e-commerce site type",
         "Defines full e-commerce event taxonomy",
         "Includes enhanced e-commerce parameters",
-        "Follows object_action naming convention",
+        "Uses GA4's own e-commerce names, or object_action where GA4 has none",
         "Organizes by priority (must-have vs nice-to-have)",
         "Provides tracking plan format output"
       ],
@@ -83,6 +83,72 @@
         "References or defers to ab-test-setup skill",
         "May help with tracking implementation specifics",
         "Does not attempt to design the full experiment"
+      ],
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "My first Meta ads start Monday. I teach pottery online, I don't program, and sign-ups go into a small database. Meta says 41 link clicks from a trial I ran and I only see 9 people. Who do I believe, and what should I set up first?",
+      "expected_output": "The own database counts sign-ups and sales; the platform is used for spend, views and clicks. Explains that programs open ad links, and to mark and not delete them, with any sign of a person winning. Policy before saving. Plain words.",
+      "assertions": [
+        "Says the person's own database decides who signed up or bought, and not the ad platform",
+        "Explains that some visits to ad links come from programs, without claiming that this explains the whole gap",
+        "Says to mark those visits and not delete them, and that a sign of a person takes the mark off",
+        "Says the privacy policy must cover what is saved before it's saved",
+        "Can be followed by somebody who doesn't program"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "I'm in Valencia and sell to people in Spain. I read that Global Privacy Control only limits selling data, so I can keep my own cookie that joins each visit to the person's sign-up without asking, right?",
+      "expected_output": "No. The US reading of the signal doesn't carry over. In the EU a cookie that joins visits to people needs consent first; the AEPD exemption covers only anonymous statistics. Sources, date and that it isn't legal advice.",
+      "assertions": [
+        "Says no: consent is needed before that cookie",
+        "Doesn't apply US law to Spain",
+        "Explains that the AEPD exemption is for anonymous statistics only and doesn't cover joining visits to people",
+        "Names a source and when it was read",
+        "Says that it isn't legal advice"
+      ],
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "Give me the GTM setup for the Meta pixel on my site, which has visitors from Germany. Then tell me what should happen for four visitors: one who refused ads, one who accepted, one who accepted but whose browser sends Global Privacy Control, and one who accepted and then took it back.",
+      "expected_output": "The pixel waits for consent, with a ready-made banner and 'Require additional consent' on the Custom HTML tag, never All Pages. The first and third get no pixel. The second does. The fourth gets it while the permission lasts and nothing after.",
+      "assertions": [
+        "Doesn't fire the pixel on All Pages",
+        "Says a Custom HTML tag needs the additional consent setting by hand",
+        "No pixel for the visitor who refused",
+        "Pixel for the visitor who accepted",
+        "No pixel for the visitor with Global Privacy Control",
+        "No pixel event after the consent is taken back",
+        "Recommends a ready-made consent banner and not a home-made one"
+      ],
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "A visit came from the personal link in our email. It opened the page one second after the email went out, used no mouse or keyboard, and left at once. Should it count as a person? And if the same visit signs up an hour later?",
+      "expected_output": "Not counted: mail filters open links. Marked as likely, not deleted. A later sign-up is a sign of a person, and the mark goes.",
+      "assertions": [
+        "Doesn't count the visit as a person from the email click alone",
+        "Explains that mail filters open links",
+        "Marks and doesn't delete it",
+        "Counts it as a person after a confirmed sign-up"
+      ],
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "I use Tag Manager. My site has a contact form, a demo request form and a sign-up for a free class. Write the events my site should send and the Meta Lead tag, so each saved form counts as one lead.",
+      "expected_output": "Events only once the site has saved the form: form_submitted for contact and demo, signup_completed for the class, one per form. Every event carries form_name, which the tag reads through a Data Layer Variable. One trigger listens for both. The tag waits for ads consent.",
+      "assertions": [
+        "Sends the events only once the site has saved the form, and not on the button press",
+        "The contact form, the demo request and the sign-up each reach the Lead tag's trigger",
+        "Every event carries the property that the Lead tag reads",
+        "One saved form sends one event that fires Lead, never two",
+        "The Lead tag has the additional consent setting"
       ],
       "files": []
     }

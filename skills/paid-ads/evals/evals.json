@@ -4,9 +4,9 @@
     {
       "id": 1,
       "prompt": "Help me plan a paid advertising strategy. We're a B2B SaaS tool for HR teams, selling at $99/month per seat. We have $15k/month to spend on ads and want to generate demo requests. Where should we advertise?",
-      "expected_output": "Should check for product-marketing-context.md first. Should apply the platform selection guide based on B2B, HR audience, $99/month price point. Should recommend LinkedIn (B2B targeting by job title/industry), Google Ads (search intent for HR software keywords), and potentially Meta (retargeting). Should recommend campaign structure with naming conventions. Should define audience targeting strategy for each platform. Should set budget allocation across platforms. Should define success metrics and attribution approach. Should recommend starting structure and scaling plan.",
+      "expected_output": "Should use product-marketing-context.md if there is one, or state its assumptions. Should apply the platform selection guide based on B2B, HR audience, $99/month price point. Should recommend LinkedIn (B2B targeting by job title/industry), Google Ads (search intent for HR software keywords), and potentially Meta (retargeting). Should recommend campaign structure with naming conventions. Should define audience targeting strategy for each platform. Should set budget allocation across platforms. Should define success metrics and attribution approach. Should recommend starting structure and scaling plan.",
       "assertions": [
-        "Checks for product-marketing-context.md",
+        "Uses product-marketing-context.md if there is one, or states its assumptions",
         "Applies platform selection guide",
         "Recommends platforms appropriate for B2B HR audience",
         "Recommends campaign structure with naming conventions",
@@ -20,14 +20,14 @@
     {
       "id": 2,
       "prompt": "Our Google Ads CPC is $12 and our cost per lead is $180. Is that good? We're getting about 80 leads/month from a $15k budget.",
-      "expected_output": "Should evaluate the metrics in context. Should assess: $12 CPC for B2B (reasonable depending on industry), $180 CPL (depends on LTV — need to compare against customer lifetime value), 80 leads/month from $15k (math checks out). Should apply the campaign optimization framework: check quality score, search term relevance, landing page conversion rate, negative keywords. Should recommend specific optimization levers to reduce CPC and CPL. Should frame performance against industry benchmarks if applicable. Should ask about downstream conversion rates (lead → demo → customer).",
+      "expected_output": "Should evaluate the metrics in context. Should assess: $12 CPC for B2B (reasonable depending on industry), $180 CPL (depends on LTV — need to compare against customer lifetime value), 80 leads/month from $15k (that's $187.50 each, near the $180 they gave). Should apply the campaign optimization framework: check quality score, search term relevance, landing page conversion rate, negative keywords. Should recommend specific optimization levers to reduce CPC and CPL. Should give an industry benchmark only with its source, or say that it has none. Should ask about downstream conversion rates (lead → demo → customer).",
       "assertions": [
         "Evaluates metrics in context",
         "Compares CPL against LTV considerations",
         "Applies campaign optimization framework",
         "Recommends specific optimization levers",
         "Asks about downstream conversion rates",
-        "Provides industry context for benchmarking"
+        "Gives a benchmark with its source, or says that it has none and compares with their own numbers"
       ],
       "files": []
     },
@@ -83,6 +83,20 @@
         "Recognizes this as ad creative generation",
         "References or defers to ad-creative skill",
         "Does not attempt bulk ad copy generation using campaign strategy patterns"
+      ],
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "I have $500 for my first Instagram ads ever, for a free online baking class. How do I set it up and when do I stop?",
+      "expected_output": "One campaign, one ad set, a few different ads. Accepted loss, stop limits and comparisons written before the start, own count, open the real page. No promised results.",
+      "assertions": [
+        "Recommends one campaign and doesn't split the budget in many parts",
+        "Has the accepted loss and stop limits written before the ads start",
+        "Lists what stops everything at once, such as a page that doesn't load",
+        "Says sign-ups are counted in their own records",
+        "Doesn't promise a cost or a result as if it were known",
+        "Says that this budget probably won't bring enough results to pick the best ad"
       ],
       "files": []
     }
