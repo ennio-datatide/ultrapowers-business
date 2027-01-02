@@ -203,10 +203,10 @@ The escape is specific letterform decisions that produce a double reading. The "
 
 ## Monogram
 
-Multiple letters combined as a symbol. The symbol IS the initials, often with ligature treatment, tight kerning, or geometric framing (ring, shield, diamond). CN (Chanel), GG (Gucci), HBO, AC (a hypothetical Atlas Coffee monogram), VW (Volkswagen), YSL (Yves Saint Laurent), AOL.
+Multiple letters combined as a symbol. The symbol IS the initials, often with ligature treatment, tight kerning, or geometric framing (ring, shield, diamond). CC (Chanel), GG (Gucci), HBO, AC (a hypothetical Atlas Coffee monogram), VW (Volkswagen), YSL (Yves Saint Laurent), AOL.
 
 Monograms come in three flavors:
-- **Pure ligature.** The letters share strokes; the two letters are drawn as one shape. CN and GG are ligatures.
+- **Pure ligature.** The letters share strokes; the two letters are drawn as one shape. CC and GG are ligatures.
 - **Geometrically framed.** The letters sit inside a ring, shield, or diamond. HBO, with its rectangular framing. YSL, with its stacked geometric composition.
 - **Tight kerning, no framing.** The letters are simply set together with optical adjustments and read as a unit. VW, with its overlapping V and W. AOL, set tight.
 
@@ -214,7 +214,7 @@ Monograms signal institutional gravity. The audience reads "we have a long name"
 
 ### Reference examples
 
-- **Chanel's CN** (pure ligature, two letters share a counter)
+- **Chanel's CC** (two interlocking Cs, one mirrored)
 - **Gucci's GG** (pure ligature, mirrored)
 - **HBO** (geometrically framed inside a rectangle)
 - **YSL** (stacked geometric composition, the three letters set as a tower)
@@ -222,7 +222,7 @@ Monograms signal institutional gravity. The audience reads "we have a long name"
 
 ### Pattern vocabulary
 
-- Ligature pairs (CN, GG, MN, AB, SR with shared counters or strokes)
+- Ligature pairs (CC, GG, MN, AB, SR with shared counters or strokes)
 - Stacked initials (the top letter above the bottom letter, often with a horizontal divider)
 - Framed initials (letters inside a ring, shield, diamond, oval)
 - Overlapping initials (the V and W of Volkswagen, the H and B of various heritage brands)
@@ -250,7 +250,7 @@ Monograms fail when:
 - **The "ornamental monogram with filigree"** for any brand attempting traditional luxury. Heavy ornamentation reads as Renaissance Faire, not as Hermès.
 - **The "monogram with a serif crown"** for any boutique heritage attempt. Crowns are exhausted.
 
-The escape is restrained execution. A monogram that earns its place uses specific letterform construction, specific kerning, and minimal framing. The discipline is what makes Chanel's CN read as Chanel and not as a costume version of Chanel.
+The escape is restrained execution. A monogram that earns its place uses specific letterform construction, specific kerning, and minimal framing. The discipline is what makes Chanel's CC read as Chanel and not as a costume version of Chanel.
 
 ---
 

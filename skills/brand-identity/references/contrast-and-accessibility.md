@@ -40,17 +40,19 @@ Where L1 is the relative luminance of the lighter color and L2 of the darker. Re
 ```javascript
 function contrast(bg, fg) {
   function lum(hex) {
+    if (hex.length === 4) hex = '#' + [...hex.slice(1)].map(c => c + c).join('');
     return [hex.slice(1,3), hex.slice(3,5), hex.slice(5,7)]
       .map(h => parseInt(h, 16) / 255)
       .map(v => v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4))
       .reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i], 0);
   }
   const [l1, l2] = [lum(bg), lum(fg)];
-  return ((Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05)).toFixed(2) + ':1';
+  const ratio = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+  return Math.floor(ratio * 100) / 100 + ':1'; // rounded down, so 4.498 never shows as a pass
 }
 
 // Example
-contrast('#FFFFFF', '#4B5563'); // returns '6.40:1'
+contrast('#FFFFFF', '#4B5563'); // returns '7.55:1'
 ```
 
 ---
@@ -61,10 +63,10 @@ These are color choices that look great in a logo but fail WCAG when used for te
 
 | Pairing | Ratio | Status |
 |---|---|---|
-| Light gray (#9CA3AF) on white | 2.85:1 | Fails AA |
+| Light gray (#9CA3AF) on white | 2.54:1 | Fails AA |
 | Bright yellow on white | 1.07:1 | Fails AAA, AA, and basic legibility |
 | Bright orange (#FF9900) on white | 2.14:1 | Fails AA |
-| Sky blue (#3B82F6) on white | 4.57:1 | Passes AA for normal text |
+| Sky blue (#3B82F6) on white | 3.68:1 | Fails AA for normal text, passes for large text |
 | Most "vibrant" brand reds on white | 3-4.5:1 | Borderline; check exact values |
 | White text on bright orange | 2.14:1 | Fails AA |
 
@@ -78,7 +80,7 @@ For brand colors that fail AA contrast, define a darker variant for use in text 
 
 ```
 Brand orange (signature):    #FF9900   (used in logos, illustrations, large graphics)
-Brand orange (text/UI):      #B86600   (passes AA against white)
+Brand orange (text/UI):      #A85D00   (4.96:1, passes AA against white)
 ```
 
 Both are "the brand color." The signature version is what people associate with the brand. The text variant is what enables accessible UI without abandoning the identity.
@@ -124,7 +126,7 @@ Type contrast is not just about color. It includes:
 Most brand colors that work on white do not work on dark backgrounds.
 
 **Common failure:**
-- Brand color = dark navy. On white: 12:1 contrast (excellent). On near-black: 1.4:1 (terrible).
+- Brand color = dark navy. On white: 14.5:1 contrast (excellent). On near-black: 1.3:1 (terrible).
 
 **Solutions:**
 
@@ -134,8 +136,8 @@ Most brand colors that work on white do not work on dark backgrounds.
 
 ```
 Brand navy:
-  Light mode (on white):   #0F2A4A   (12:1 contrast)
-  Dark mode (on #111):     #6B9FE8   (5.2:1 contrast against #111)
+  Light mode (on white):   #0F2A4A   (14.5:1 contrast)
+  Dark mode (on #111):     #6B9FE8   (6.9:1 contrast against #111)
 ```
 
 Both are "the brand color." Both express the identity. They just live in different lighting conditions.
@@ -153,12 +155,12 @@ WCAG requires 3:1 for UI components and graphical elements. This includes:
 - Toggle and switch states
 
 **Common failure:**
-- Light gray icon (#D1D5DB) on white background: 1.4:1. Invisible to users with low vision.
-- Form field borders at #E5E7EB: 1.3:1. Borderline visible.
+- Light gray icon (#D1D5DB) on white background: 1.5:1. Invisible to users with low vision.
+- Form field borders at #E5E7EB: 1.2:1. Borderline visible.
 
 **Fix:**
-- Icons that convey meaning: minimum #6B7280 on white (3.9:1).
-- Form field borders: minimum #9CA3AF on white (3.0:1) for default state. Stronger for focus.
+- Icons that convey meaning: #6B7280 on white (4.8:1) is safe; 3:1 is the minimum.
+- Form field borders: #858B96 on white (3.4:1) or darker for the default state. Stronger for focus.
 
 ---
 

@@ -14,8 +14,8 @@ Lockup. The wordmark sits to the right of a custom letterform-as-symbol "A". The
 
 ### Typography
 
-- **Wordmark typeface.** IBM Plex Sans, Medium weight (500), tracking +5 (10 units, on a 1000-unit em).
-- **Custom letterform.** The "A" is a custom drawing, not IBM Plex Sans. The crossbar is replaced with a single horizontal stroke at 38 percent height; the apex rises to a sharp peak; the legs are slightly splayed (8 degrees from vertical) to suggest mountain base width without exaggeration. The custom "A" replaces the typed "A" in the wordmark "Atlas Coffee" so the entire wordmark reads as a unit.
+- **Wordmark typeface.** IBM Plex Sans, Medium weight (500), tracking +10 (units on a 1000-unit em).
+- **Custom letterform.** The "A" is a custom drawing, not IBM Plex Sans. The crossbar is replaced with a single horizontal stroke at 38 percent height; the apex rises to a sharp peak; the legs are splayed about 27 degrees from vertical, which makes the base as wide as the peak is high. The custom "A" replaces the typed "A" in the wordmark "Atlas Coffee" so the entire wordmark reads as a unit.
 - **Wordmark composition.** "Atlas Coffee" set as one word, with a small visual gap between "Atlas" and "Coffee" (one half x-height of additional spacing) so the eye reads both words as parallel parts of the same name without forcing a hyphen or stacked composition.
 - **Optical adjustments.** The "t" of "Atlas" is shortened by 4 units to balance against the rising "A" to its left. The "f" of "Coffee" has its terminal pulled inward by 3 units to prevent it from reading as an extra bar.
 
@@ -25,7 +25,7 @@ The custom "A" is the symbol. The construction is built on a 4-unit grid:
 
 - Apex height: 4 units, sharp peak
 - Crossbar: at 1.5 unit height, single horizontal stroke
-- Leg width at base: 4 units, splayed 8 degrees from vertical
+- Width between the outer legs at the base: 4 units, so each leg stands about 27 degrees from vertical
 - Stroke weight: matches the wordmark's stroke weight at the chosen Medium weight (approximately 90 units on a 1000-unit em)
 
 The peak silhouette is ungenerous on the apex (sharp, not rounded). The crossbar is single-stroke (no double bars). The legs end with a flat foot, not a serif. At every scale, the silhouette reads first as a peak, then as the letter A. The double-reading test passes.
@@ -53,7 +53,7 @@ The variant needs fallbacks at:
 - App icon at 28 to 60 pixels. The symbol-only "A" inside a colored field (warm charcoal background, white "A") is the app icon variant.
 - Square social profile. The stacked alternate (the "A" above the wordmark, centered) is the social profile variant.
 
-Embroidery adaptation: thread color matched to the warm charcoal primary (Madeira Polyneon `1842` is the closest match for the primary, with `1338` for the rust accent). The embroidery-grade variant of the symbol-only "A" requires a 3 unit minimum stroke weight scaled for 1.5 inch patch reproduction.
+Embroidery adaptation: thread color matched to the warm charcoal primary (pick the thread from the maker's physical color card, and note its code here). The embroidery-grade variant of the symbol-only "A" requires a 3 unit minimum stroke weight scaled for 1.5 inch patch reproduction.
 
 ### Signals
 
@@ -71,7 +71,11 @@ Embroidery adaptation: thread color matched to the warm charcoal primary (Madeir
 
 ### Mockups
 
-The mockups would be rendered as image assets in a complete deliverable. Described in prose:
+A real deliverable includes each of these as a rendered image, with the web header, business card and favicon always among them. This example only describes them:
+
+- **Web header.** The lockup at 240 pixels wide, warm charcoal on white.
+- **Business card.** The lockup on the front, the symbol-only "A" on the back.
+- **Favicon.** The symbol-only "A" at 16 and 32 pixels.
 
 1. **Storefront signage at street scale.** The lockup as channel letters above the cafe entrance, illuminated, mounted on stained wood paneling. The peak silhouette reads from across the street; the wordmark anchors the brand name as visitors approach.
 
@@ -91,10 +95,10 @@ This single-variant spec is one of typically 6 to 12 in a complete deliverable. 
 
 The discipline in writing the spec:
 
-- **Be specific.** "IBM Plex Sans Medium with tracking +5" is specific. "Modern sans-serif" is not.
+- **Be specific.** "IBM Plex Sans Medium with tracking +10" is specific. "Modern sans-serif" is not.
 - **Show the system.** Each variant is a primary mark plus its fallbacks. Document the fallback hierarchy, not just the primary.
 - **Justify with signals and rejects.** What does the variant communicate? What does it explicitly NOT communicate? The negative space in the rejects sharpens the positive selection.
-- **Render mockups, in image or in prose.** The brand owner needs to see the mark in context to evaluate. A spec without mockups is half-finished.
+- **Render mockups as images.** The brand owner needs to see the mark in context to evaluate. A spec without mockups is half-finished.
 - **Prepare for production.** The color tokens, embroidery thread color matches, foil stamp specifications, and minimum sizes are production information. The spec is the bridge from decision to manufacture.
 
 The output of this skill is decision material. The next step after delivery is selection. The step after that is production refinement on the chosen direction: cleaner construction, refined kerning, color system finalization, application library.

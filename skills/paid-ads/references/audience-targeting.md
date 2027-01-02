@@ -71,7 +71,7 @@ Checked against Meta's own guidance and Jon Loomer's notes, Jan 2027. Meta's del
 Custom audiences still work, and exclusions built from them are respected:
 
 - **Exclude buyers** from acquisition campaigns with a customer list or a Purchase audience. Meta's own Customer Lifecycle guidance (Oct 2026) recommends it.
-- **Website visitors**, video viewers and Instagram engagers for retargeting, once the pool is large enough to matter (rough practitioner rule: about 1,000 people). Below that, email does the follow-up for free. Included audiences are only suggestions by default; turn Advantage+ Audience off to reach only them.
+- **Website visitors**, video viewers and Instagram engagers for retargeting, once the pool is large enough to matter (rough practitioner rule: about 1,000 people). Below that, keep the budget on new people, and email those who signed up and agreed to it. Included audiences are only suggestions by default; turn Advantage+ Audience off to reach only them.
 - **Customer list:** upload emails or phone numbers, refresh it after each launch.
 
 ### Lookalikes

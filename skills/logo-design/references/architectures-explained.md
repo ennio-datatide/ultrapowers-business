@@ -126,11 +126,11 @@ A common setup: lockup primary, letterform-as-symbol for square contexts and emb
 
 ## Monogram
 
-Multiple letters combined as a symbol. The symbol is the initials, often with ligature treatment, tight kerning, geometric framing (ring, shield, diamond), or stacked composition. CN (Chanel), GG (Gucci), HBO, AC (a hypothetical Atlas Coffee monogram), VW (Volkswagen), YSL (Yves Saint Laurent).
+Multiple letters combined as a symbol. The symbol is the initials, often with ligature treatment, tight kerning, geometric framing (ring, shield, diamond), or stacked composition. CC (Chanel), GG (Gucci), HBO, AC (a hypothetical Atlas Coffee monogram), VW (Volkswagen), YSL (Yves Saint Laurent).
 
 Common in legal, financial, hospitality, fashion, and heritage brands where institutional gravity is the positioning. A monogram says "we have a long name" and "we own the initials of that name". It also says "we are old enough that abbreviating is acceptable", which is a positioning move.
 
-Monograms come in three flavors. Pure ligature (the letters share strokes; CN and GG are ligatures). Stacked or geometrically framed (the letters sit inside a ring, shield, or diamond; HBO is framed; YSL is geometrically composed). Tight kerning with no framing (the letters are simply set together with optical adjustments; VW reads as initials without frame).
+Monograms come in three flavors. Pure ligature (the letters share strokes; CC and GG are ligatures). Stacked or geometrically framed (the letters sit inside a ring, shield, or diamond; HBO is framed; YSL is geometrically composed). Tight kerning with no framing (the letters are simply set together with optical adjustments; VW reads as initials without frame).
 
 ### When this fits
 

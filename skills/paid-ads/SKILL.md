@@ -91,11 +91,11 @@ Practitioners report that Meta's retrieval system (Andromeda) groups near-duplic
 - **Budget per ad set:** Meta's 21 Oct 2026 guidance puts the threshold at about 50 conversions a week per ad set; below it, cost per purchase ran about 28% higher. Most ad sets you can afford = weekly budget / (cost per result x 50).
 - **Small budgets (about 50 a day or less):** one campaign, one ad set, all ads inside it. Do not split ad sets by audience or by creative test. Batch your edits into one change, then leave it alone (Meta: "one learning phase instead of five"). Once a week at most is our rule of thumb.
 - **Optimise for the deepest event you can get often enough.** Meta's target is about 50 a week per ad set; 10 or more is a working minimum, our rule of thumb. For a course or coaching offer on a small budget that is the free workshop or masterclass registration (Lead or CompleteRegistration), not Purchase. Track Purchase anyway.
-- Add 2 to 4 new concepts a week into the same ad set and pause the bottom ones (practitioner cadence, not a Meta rule).
+- Add new concepts to the same ad set when the budget can test them. Pause an ad for a clear mistake or a limit you wrote down. A few sign-ups can't rank ads: see **ab-test-setup**, "When You Have Few People".
 
 ### Tracking without a developer
 
-Pixel plus Conversions API, set up before the first ad runs, and both only with the consent that "Before the First Ad Runs" asks for: Meta's free one-click "Set up with Meta", the course platform's native integration where it exists, and a Stripe webhook with an `event_id` for purchases. Steps in [references/platform-setup-checklists.md](references/platform-setup-checklists.md).
+Pixel plus Conversions API, set up before the first ad runs, and both only with the consent that "Before the First Ad Runs" asks for: choose one sender for each event, or purchases count twice. That is the course platform's native integration where it exists; otherwise Meta's free one-click "Set up with Meta", or a Stripe webhook for purchases whose `event_id` matches the browser event. Steps in [references/platform-setup-checklists.md](references/platform-setup-checklists.md).
 
 ### Reading results and making changes with an agent
 
@@ -123,7 +123,7 @@ Checked Jan 2027. ChatGPT is the only standalone assistant with its own self-ser
 
 | Where | Status | Who sees it | How to buy |
 |---|---|---|---|
-| **ChatGPT** | Live in 89 countries (Oct 2026). Self-serve Ads Manager since 5 May 2026 (US) and 31 Aug 2026 (31 European markets); check OpenAI's availability page for your country | Free and Go users, and some logged-out users; not accounts identified as under 18. Not Plus, Pro, Business, Enterprise or Edu. No ads near health, mental health or politics | ads.openai.com, CPM or CPC. Targeting by conversation topic, location, device, customer lists (25,000 matched users minimum; avoid for EEA or Swiss campaigns). Minimum daily budget: 25 USD, 15 EUR or 15 GBP |
+| **ChatGPT** | Live in 89 countries (Oct 2026). Self-serve Ads Manager since 5 May 2026 (US) and 31 Aug 2026 (31 European markets); check OpenAI's availability page for your country | Free and Go users, and some logged-out users; not accounts identified as under 18. Not Plus, Pro, Business, Enterprise or Edu. No ads near health, mental health or politics | ads.openai.com, CPM or CPC. Targeting by location, device and customer lists (25,000 matched users to include people or adjust bids, fewer to exclude; avoid lists for EEA or Swiss campaigns). Conversation topics are hints, with no guarantee. Minimum daily budget: 25 USD, 15 EUR or 15 GBP |
 | **Google AI Overviews and AI Mode** | Ads inside the AI answer in the US, Canada and ten other countries, in English (Google Help). Brazil and Mexico were announced on 16 Dec 2026; languages there not confirmed. Elsewhere, ads sit above or below the answer | Google Search users | Normal Search, Shopping or Performance Max campaigns; no separate opt-in or opt-out |
 | **Microsoft Copilot** | Live through Microsoft Advertising | Copilot users in supported markets; check Spanish availability | Eligible Microsoft Advertising campaigns are included automatically, with no opt-out; search ads reportedly need a logo asset |
 | **Perplexity** | Stopped taking new advertisers (Oct 2025), then phased ads out (reported Feb 2026) | | |

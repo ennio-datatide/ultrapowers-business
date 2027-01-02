@@ -34,7 +34,7 @@ Briefs for each asset are in `references/assets.md`. Show-rate tactics are in `r
 The DM step is the bridge from views to an email list, and it needs a tool that listens for the comment. Two ways:
 
 - **A DM automation tool** such as ManyChat (others exist). Connect the Instagram professional account, set the keyword per post or Reel, and write the DM. No code.
-- **The Instagram API, private replies** (official, Meta developer docs, checked Jan 2027). The app receives a `comments` webhook and sends one private reply per comment, within 7 days of the comment (during the broadcast for Instagram Live). It lands in the Inbox if the person follows the account, in Requests if not, and it carries a link to the post. Comments on ads posts arrive with the ad's id and title. One reply per comment: anything more has to wait for the person to answer, then go within 24 hours.
+- **The Instagram API, private replies** (official, Meta developer docs, checked Jan 2027). The app receives a `comments` webhook (`live_comments` for Instagram Live) and sends one private reply per comment, within 7 days of the comment (during the broadcast for Instagram Live). It lands in the Inbox if the person follows the account, in Requests if not, and it carries a link to the post. Comments on ads usually arrive with the ad's id and title, but not on dynamic ads. One reply per comment: anything more has to wait for the person to answer, then go within 24 hours.
 
 Either way:
 
@@ -46,7 +46,7 @@ Either way:
 
 - **Live first.** 45 to 60 minutes, one real result built live, the offer in the last 10 minutes. (Opinion)
 - **Show-up:** Livestorm's 2026 benchmark (33,786 sessions held in 2025) found 47.7% live attendance on average, with Tuesday marginally best. Plan for 30 to 50% with reminders.
-- **Evergreen after.** Once a live session has sold, its recording becomes the evergreen funnel: the same post, keyword, DM and page, with the replay shown on a schedule or on demand and the follow-up emails from `cohort-launch-sequence` adjusted to a rolling deadline. Expect less than live (one vendor: roughly 25 to 35% attendance, and 3 to 6% of viewers applying after the pitch against 8 to 15% live), so run a live session again whenever the message or the offer changes.
+- **Evergreen after.** Once a live session has sold, its recording becomes the evergreen funnel: the same post and keyword, with the replay on demand or on a schedule. Rewrite the DM, page and confirmation first: say that it is a recording, and drop the live date, the calendar file and the live reminders. Take the follow-up emails from `cohort-launch-sequence`, with a deadline that counts from each sign-up and is really kept. Expect less than live (one vendor: roughly 25 to 35% attendance, and 3 to 6% of viewers applying after the pitch against 8 to 15% live), so run a live session again whenever the message or the offer changes.
 
 ## Optional: a low-ticket offer on the thank-you page
 

@@ -433,7 +433,7 @@ The category sits at the intersection of illustration, heritage, and embroidery.
 
 ## 10. Fashion / luxury
 
-The category is dominated by monogram and ligature conventions. Most heritage luxury brands use monograms (Chanel CN, Gucci GG, Yves Saint Laurent YSL, Louis Vuitton LV). Modern accessible-luxury brands lean toward custom display typography (The Row, Aimé Leon Dore, Jacquemus). The split is the positioning question.
+The category is dominated by monogram and ligature conventions. Most heritage luxury brands use monograms (Chanel CC, Gucci GG, Yves Saint Laurent YSL, Louis Vuitton LV). Modern accessible-luxury brands lean toward custom display typography (The Row, Aimé Leon Dore, Jacquemus). The split is the positioning question.
 
 ### Defaults that work
 
@@ -473,7 +473,7 @@ The category is dominated by monogram and ligature conventions. Most heritage lu
 
 ### Reference brands
 
-- **Chanel** (CN monogram, no symbol beyond initials, the most institutionally consistent fashion brand)
+- **Chanel** (CC monogram, no symbol beyond initials, the most institutionally consistent fashion brand)
 - **Gucci** (GG monogram, custom display typography for the wordmark)
 - **The Row** (custom display typography, restrained accessible-luxury positioning)
 - **Aimé Leon Dore** (custom display typography, contemporary heritage positioning, restrained monogram on apparel)

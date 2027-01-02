@@ -64,7 +64,7 @@ Gill Sans (Eric Gill, 1928) is the original British humanist sans, derived from 
 
 ### Pairing notes
 
-Humanist sans pairs well with old-style serifs (the calligraphic origins of both registers complement each other) and with transitional serifs (humanist sans for body, transitional serif for display creates a coherent editorial system). Avoid pairing humanist sans with geometric sans; the calligraphic warmth of humanist clashes with the geometric coldness.
+Humanist sans pairs well with old-style serifs (the calligraphic origins of both registers complement each other) and with transitional serifs (humanist sans for body, transitional serif for display creates a coherent editorial system). Humanist with geometric sans is a weak default: their difference is hard to read as intentional.
 
 ### Common pitfalls
 
@@ -170,7 +170,7 @@ Garamond (Claude Garamond, mid-1500s) is the prototype; Adobe Garamond (Robert S
 
 ### Pairing notes
 
-Old-style serif pairs well with humanist sans (both share calligraphic origins) and with neo-grotesque sans for editorial systems wanting modern-classical contrast. Avoid pairing old-style serif with geometric sans; the registers fight each other (geometric coldness vs old-style warmth). Avoid pairing old-style serif with transitional serif; the contrast is too subtle to register as intentional.
+Old-style serif pairs well with humanist sans (both share calligraphic origins) and with neo-grotesque sans for editorial systems wanting modern-classical contrast. With geometric sans the contrast is strong, so give each one a clear role (one for display, one for text). Avoid pairing old-style serif with transitional serif; the contrast is too subtle to register as intentional.
 
 ### Common pitfalls
 

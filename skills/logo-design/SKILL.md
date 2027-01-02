@@ -30,7 +30,7 @@ The output is decision material, not a finished logo. The brand owner selects fr
 
 - Use `brand-identity` instead when the deliverable is the complete identity system (logo plus color plus type plus voice plus applications). This skill is the logo-specific layer; brand-identity is the system layer.
 - Use `product-marketing-context` and `voice-and-memory` for brand positioning, audience, and voice work. A logo without strategy is a drawing.
-- Use Impeccable for project-wide aesthetic direction. It calibrates many decisions; logo design produces specific marks.
+- Use Impeccable, when it is installed, for project-wide aesthetic direction. It calibrates many decisions; logo design produces specific marks.
 - One-off illustration, icon, or pictogram work
 - Designing brand patterns, textures, or supporting graphics
 - Pure typographic exploration unrelated to a brand name
@@ -67,7 +67,7 @@ What IS the logo, structurally?
 - **Lockup (wordmark plus symbol).** Standard architecture for most brands. The wordmark and symbol are positioned in a fixed relationship. Slack, Airbnb, Asana. Variants: symbol left of wordmark, symbol above wordmark, symbol right (rare). Each lockup may also have a stacked alternate for square contexts.
 - **Symbol only.** The mark is a single symbol with no wordmark. Apple, Twitter, Target. Earned over decades through brand recognition. New brands rarely succeed with symbol-only as the primary mark, though most mature brands eventually develop a symbol-only fallback.
 - **Letterform-as-symbol.** A single letter from the name (often the first) becomes the symbol. Beats by Dre's "b", McDonald's "M", Underscore's "_". Cleanest path to symbol when the wordmark is too long for a tight lockup or when the name has a letter that lends itself to visual play.
-- **Monogram.** Multiple letters combined as a symbol. CN (Chanel), GG (Gucci), HBO, MN (a hypothetical Morgan Northrop monogram for an institutional financial firm). Common in legal, financial, hospitality, and heritage brands. Can read as initials or as ligature.
+- **Monogram.** Multiple letters combined as a symbol. CC (Chanel), GG (Gucci), HBO, MN (a hypothetical Morgan Northrop monogram for an institutional financial firm). Common in legal, financial, hospitality, and heritage brands. Can read as initials or as ligature.
 
 **How to choose:** What does the brand need to do at small sizes? At 16px, most lockups fail. A favicon-grade mark needs either a strong symbol component or a letterform-as-symbol fallback. Lockups also need stacked alternates for square contexts (social profile pictures, app icons). A pure wordmark works only if the brand has another mark that can stand in at small sizes, often a letterform-as-symbol or monogram.
 
@@ -213,7 +213,7 @@ The spec is decision material. The next step after delivery is selection plus pr
 
 - **voice-and-memory** and **product-marketing-context:** the business, the customer and the voice this work starts from.
 - **brand-identity:** the full system around the logo.
-- **impeccable:** three design directions before this skill, and `DESIGN.md` after it.
+- **impeccable** (separate plugin, optional): three design directions before this skill, and `DESIGN.md` after it.
 
 ## Attribution
-**Forked from** [rampstackco/claude-skills/logo-design](https://github.com/rampstackco/claude-skills/tree/main/skills/logo-design), commit `9b90db2`. MIT licensed, Copyright (c) 2026 RampStack Co. See `licenses/rampstack-claude-skills-MIT.txt`. Modified by Datatide: frontmatter, links to our skills and the note on small businesses.
+**Forked from** [rampstackco/claude-skills/logo-design](https://github.com/rampstackco/claude-skills/tree/main/skills/logo-design), commit `9b90db2`. MIT licensed, Copyright (c) 2026 RampStack Co. See `licenses/rampstack-claude-skills-MIT.txt`. Modified by Datatide: frontmatter, links to our skills, the note on small businesses, and corrections (January 2027).

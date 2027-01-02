@@ -12,7 +12,7 @@ metadata:
 
 Design or evaluate the visual artifacts that express a brand: logo system, color, typography, imagery, iconography, and motion. Stack-agnostic. Tool-agnostic.
 
-This skill assumes a brand direction is already approved (positioning, mood, name). If not, use `product-marketing-context` for the positioning and Impeccable for three design directions first.
+This skill assumes a brand direction is already approved (positioning, mood, name). If not, use `product-marketing-context` for the positioning, then agree on one of three design directions first (with Impeccable when it is installed, otherwise describe three yourself).
 
 ---
 
@@ -109,7 +109,7 @@ Type is the second-most-recognizable element of a brand after the logo.
 
 **Design principles:**
 
-- **Pairing.** If using two typefaces, they must work together at body and display sizes. Common pattern: serif display + sans body, or geometric sans display + humanist sans body.
+- **Pairing.** If using two typefaces, they must work together at body and display sizes. Common pattern: serif display + sans body, or neo-grotesque sans display + old-style serif body.
 - **Web licensing.** Confirm web licensing covers expected pageviews. Some popular typefaces have prohibitive web licenses.
 - **Variable fonts** are increasingly the right call for performance and flexibility.
 - **Fallback stack.** Specify system fallbacks for when the brand font fails to load. The fallback should be visually similar.
@@ -194,7 +194,7 @@ Default output is a structured set of files:
 - `identity/motion.md` - Motion principles
 - `identity/applications/` - 3 to 5 application mockups stress-testing the system
 
-Then record the decisions in `DESIGN.md`, so Claude reads them before designing anything. Impeccable `document` can generate it from the finished work.
+Then record the decisions in `DESIGN.md`, and add a line to the project's `CLAUDE.md` or `AGENTS.md` that says to read it before any design work: the file alone is not read by itself. When Impeccable is installed, its `document` command can write `DESIGN.md` from the finished work.
 
 **For a small business:** logo, color and typography are enough to start. Add imagery direction when you publish regularly. Skip motion and a full icon set until a real application needs them.
 
@@ -209,7 +209,7 @@ Then record the decisions in `DESIGN.md`, so Claude reads them before designing 
 
 - **voice-and-memory** and **product-marketing-context:** the business, the customer and the voice this work starts from.
 - **logo-design:** the logo work in depth.
-- **impeccable:** three design directions before this skill, and `DESIGN.md` after it.
+- **impeccable** (separate plugin, optional): three design directions before this skill, and `DESIGN.md` after it.
 
 ## Attribution
-**Forked from** [rampstackco/claude-skills/brand-identity](https://github.com/rampstackco/claude-skills/tree/main/skills/brand-identity), commit `9b90db2`. MIT licensed, Copyright (c) 2026 RampStack Co. See `licenses/rampstack-claude-skills-MIT.txt`. Modified by Datatide: frontmatter, links to our skills and the note on small businesses.
+**Forked from** [rampstackco/claude-skills/brand-identity](https://github.com/rampstackco/claude-skills/tree/main/skills/brand-identity), commit `9b90db2`. MIT licensed, Copyright (c) 2026 RampStack Co. See `licenses/rampstack-claude-skills-MIT.txt`. Modified by Datatide: frontmatter, links to our skills, the note on small businesses, and corrections (January 2027).

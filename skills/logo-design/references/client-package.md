@@ -11,7 +11,7 @@ The package format clients expect when handing logo work back. The discipline he
 ## When this does NOT apply
 
 - Concept presentation. Concept stage is for direction-setting, not delivery. Concept decks include 2-3 mark variations with rationale, not a full package.
-- Style-guide level brand systems. The client package is the deliverable for the mark itself; `DESIGN.md` is a separate concern covering color, type, voice, photography, motion. See the brand-style-guide skill.
+- Style-guide level brand systems. The client package is the deliverable for the mark itself; `DESIGN.md` is a separate concern covering color, type, voice, photography, motion. See **brand-identity**.
 - Individual application-specific exports. If the client needs a 2400x1260 LinkedIn cover image with the mark composed against a photo, that is a one-off design request, not a package update.
 
 ## The package format
@@ -178,7 +178,7 @@ Match the mechanism to the client's actual workflow, not their stated preference
 
 **Skipping the favicon.** Almost every client will host a website. The website needs a favicon. Adding the favicon variant adds one folder; omitting it means the client comes back asking for it.
 
-**Embedding fonts in the SVG without confirming licensing.** SVG with embedded font glyphs is fine when the font is open-source. When the font is licensed (e.g., a Monotype or Adobe Fonts file), embedding the glyphs may violate the license. Outline the font in the SVG before delivery; the visual remains identical, and the licensing risk disappears.
+**Embedding fonts in the SVG without confirming licensing.** SVG with embedded font glyphs is fine when the font is open-source. When the font is licensed (e.g., a Monotype or Adobe Fonts file), embedding the glyphs may violate the license. Outlining the font avoids embedding it, but it does not grant the right to use the typeface in a logo: some licenses ask for separate permission. Check both, logo use and embedding, in the license before delivery.
 
 ## What "done" looks like
 
