@@ -86,6 +86,13 @@ Start a new session and ask for something like "write me a cold email sequence" 
 | `paid-ads` | PPC campaigns, ad copy, targeting, budget allocation |
 | `ad-creative` | Visual and copy direction for ad campaigns |
 
+### Brand
+
+| Skill | What it covers |
+|-------|---------------|
+| `brand-identity` | Logo system, color, typography, imagery, iconography and motion |
+| `logo-design` | Logo variants, typography, small-size tests and delivery files |
+
 ### Conversion and Growth
 
 | Skill | What it covers |
@@ -169,4 +176,4 @@ Skills live directly in this repository. To contribute:
 
 ## Credits and License
 
-Made by [Ennio Maldonado](https://www.enniomaldonado.com) at [DataTide](https://datatide.io), under the [MIT License](LICENSE). Most of the marketing and sales skills are forks of [Corey Haines's marketing skills](https://github.com/coreyhaines31/marketingskills) (MIT). [licenses/SOURCES.md](licenses/SOURCES.md) says which, and the original license is in [licenses/marketingskills-MIT.txt](licenses/marketingskills-MIT.txt).
+Made by [Ennio Maldonado](https://www.enniomaldonado.com) at [DataTide](https://datatide.io), under the [MIT License](LICENSE). Most of the marketing and sales skills are forks of [Corey Haines's marketing skills](https://github.com/coreyhaines31/marketingskills) (MIT). `brand-identity` and `logo-design` are forks of [RampStack's skills](https://github.com/rampstackco/claude-skills) (MIT). [licenses/SOURCES.md](licenses/SOURCES.md) says which skill comes from where, and the original licenses are in [licenses/](licenses/).

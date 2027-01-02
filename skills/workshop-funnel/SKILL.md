@@ -34,7 +34,7 @@ Briefs for each asset are in `references/assets.md`. Show-rate tactics are in `r
 The DM step is the bridge from views to an email list, and it needs a tool that listens for the comment. Two ways:
 
 - **A DM automation tool** such as ManyChat (others exist). Connect the Instagram professional account, set the keyword per post or Reel, and write the DM. No code.
-- **The Instagram API, private replies** (official, Meta developer docs, updated 2 Jul 2026). The app receives a `comments` webhook and sends one private reply per comment, within 7 days of the comment (during the broadcast for Instagram Live). It lands in the Inbox if the person follows the account, in Requests if not, and it carries a link to the post. Comments on ads posts arrive with the ad's id and title. One reply per comment: anything more has to wait for the person to answer.
+- **The Instagram API, private replies** (official, Meta developer docs, checked Jan 2027). The app receives a `comments` webhook and sends one private reply per comment, within 7 days of the comment (during the broadcast for Instagram Live). It lands in the Inbox if the person follows the account, in Requests if not, and it carries a link to the post. Comments on ads posts arrive with the ad's id and title. One reply per comment: anything more has to wait for the person to answer, then go within 24 hours.
 
 Either way:
 
@@ -44,15 +44,15 @@ Either way:
 
 ## Keep it short, then make it evergreen
 
-- **Live first.** 45 to 60 minutes, one real result built live, the offer in the last 10 minutes. Long, cold webinars with a 90 minute pitch are what practitioners report replacing.
-- **Show-up:** Livestorm's 2026 benchmark (33,786 sessions) found 47.7% live attendance on average, best on Tuesdays. Plan for 30 to 50% with reminders.
-- **Evergreen after.** Once a live session has sold, its recording becomes the evergreen funnel: the same post, keyword, DM and page, with the replay shown on a schedule or on demand and the follow-up emails from `cohort-launch-sequence` adjusted to a rolling deadline. Practitioner figures put evergreen show-up and conversion well below live (roughly 25 to 35% attendance, 3 to 6% conversion, vendor numbers), so run a live session again whenever the message or the offer changes.
+- **Live first.** 45 to 60 minutes, one real result built live, the offer in the last 10 minutes. (Opinion)
+- **Show-up:** Livestorm's 2026 benchmark (33,786 sessions held in 2025) found 47.7% live attendance on average, with Tuesday marginally best. Plan for 30 to 50% with reminders.
+- **Evergreen after.** Once a live session has sold, its recording becomes the evergreen funnel: the same post, keyword, DM and page, with the replay shown on a schedule or on demand and the follow-up emails from `cohort-launch-sequence` adjusted to a rolling deadline. Expect less than live (one vendor: roughly 25 to 35% attendance, and 3 to 6% of viewers applying after the pitch against 8 to 15% live), so run a live session again whenever the message or the offer changes.
 
 ## Optional: a low-ticket offer on the thank-you page
 
 A small paid product (a template pack, a recorded mini-training, a paid seat with extras) offered right after registration. Its job is to cover ad spend and create a purchase event for the ad account, not to make the profit.
 
-- Rough vendor figures: about 2 to 5% of registrants buy when it is relevant and cheap (under about 30); sold directly from a cold ad, about 1%. Track your own.
+- There is no reliable public benchmark for how many registrants buy. Track your own rate from the first session.
 - It must not take away what the free workshop promised.
 - Same consent and pricing rules as any sale (`pricing-display-na` for the US and Canada).
 

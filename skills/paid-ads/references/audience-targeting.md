@@ -57,21 +57,21 @@ Detailed targeting strategies for each major ad platform.
 
 ## Meta Audiences
 
-Checked against Meta's own guidance and Jon Loomer's notes, Nov 2026. Meta's delivery system (Andromeda for retrieval, GEM for ranking) now finds the audience from the ad itself, so on Meta the creative does most of the targeting work. Write the ad to call out who it is for; do not try to find them with interests.
+Checked against Meta's own guidance and Jon Loomer's notes, Jan 2027. Meta's delivery system (Andromeda for retrieval, GEM for ranking) now finds the audience from the ad itself, so on Meta the creative does most of the targeting work. Write the ad to call out who it is for; do not try to find them with interests.
 
 ### Advantage+ Audience (the default)
 
 - Start broad: country, language, and an age floor only if the offer truly needs one.
-- Interests and age entered under Advantage+ Audience are suggestions, not limits. Meta can go beyond them when it finds better results.
-- Detailed targeting exclusions (excluding interests) were removed in 2025, and more interest categories were removed on 15 Jan 2026. Do not plan a strategy around interest layering.
+- Interests and an age range are suggestions, not limits: Meta can go beyond them when it finds better results. A minimum age (18 to 25) is a hard control.
+- Detailed targeting exclusions (excluding interests) were removed in 2025. Many interests were merged from June 2025, and ad sets still using the retired ones stopped running on 15 Jan 2026. Do not plan a strategy around interest layering.
 - AI audience discovery inside Detailed Targeting was announced for late 2026 (Advertising Week, 6 Oct 2026). Check whether it is live before relying on it.
 
-### Custom Audiences (still hard limits)
+### Custom Audiences (exclusions are hard limits)
 
 Custom audiences still work, and exclusions built from them are respected:
 
 - **Exclude buyers** from acquisition campaigns with a customer list or a Purchase audience. Meta's own Customer Lifecycle guidance (Oct 2026) recommends it.
-- **Website visitors**, video viewers and Instagram engagers for retargeting, once the pool is large enough to matter (rough practitioner rule: about 1,000 people). Below that, email does the follow-up for free.
+- **Website visitors**, video viewers and Instagram engagers for retargeting, once the pool is large enough to matter (rough practitioner rule: about 1,000 people). Below that, email does the follow-up for free. Included audiences are only suggestions by default; turn Advantage+ Audience off to reach only them.
 - **Customer list:** upload emails or phone numbers, refresh it after each launch.
 
 ### Lookalikes

@@ -74,23 +74,23 @@ Write this down and get a yes from whoever pays. Once money is moving, every lim
 
 ## Meta (Facebook and Instagram) in 2026
 
-Checked Nov 2026 against Meta's own pages and earnings call, plus Jon Loomer. This replaces the older interest-and-lookalike approach for Meta; the generic sections below still apply to Google, LinkedIn and TikTok.
+Checked Jan 2027 against Meta's own pages, plus Jon Loomer and other practitioners. This replaces the older interest-and-lookalike approach for Meta; the generic sections below still apply to Google, LinkedIn and TikTok.
 
 ### Creative is the targeting
 
-Meta's retrieval system (Andromeda) treats near-duplicate ads as one option, and Meta's own guidance since April 2025 is creative diversification as the main lever to find the right people. So:
+Practitioners report that Meta's retrieval system (Andromeda) groups near-duplicate ads, and Meta's own guidance since April 2025 is creative diversification as the main lever to find the right people. So:
 
 - Write genuinely different concepts (angle, format, persona), not 20 versions of one: 5 or more once the budget can test them, and for a first small budget the number in **ad-creative**, "How Many Ads". Use **andromeda-concept-matrix** to build them.
 - The ad names who it is for; Meta finds them.
-- Meta dropped its "no more than six ads per ad set" advice in February 2025.
+- Meta removed its "six or fewer creatives per ad set" advice in 2025 (reported that July).
 
 ### Structure
 
 - Sales, Leads and App campaigns all start from one **Advantage+ campaign setup**. It only shows as Advantage+ when budget (campaign level), audience and placements are all on Advantage+.
-- **Broad targeting:** country and language, Advantage+ Audience, Advantage+ placements. Exclude buyers with a custom audience. Interest exclusions are gone and many interests were removed (2025 and 15 Jan 2026). Details in [references/audience-targeting.md](references/audience-targeting.md).
+- **Broad targeting:** country and language, Advantage+ Audience, Advantage+ placements. Exclude buyers with a custom audience. Interest exclusions are gone (2025). Meta merged many interests from June 2025, and ad sets still using the retired ones stopped running on 15 Jan 2026. Details in [references/audience-targeting.md](references/audience-targeting.md).
 - **Budget per ad set:** Meta's 21 Oct 2026 guidance puts the threshold at about 50 conversions a week per ad set; below it, cost per purchase ran about 28% higher. Most ad sets you can afford = weekly budget / (cost per result x 50).
-- **Small budgets (about 50 a day or less):** one campaign, one ad set, all ads inside it. Do not split ad sets by audience or by creative test. Batch your edits into one change a week ("one learning phase instead of five").
-- **Optimise for the deepest event you get 10 to 50 times a week.** For a course or coaching offer on a small budget that is the free workshop or masterclass registration (Lead or CompleteRegistration), not Purchase. Track Purchase anyway.
+- **Small budgets (about 50 a day or less):** one campaign, one ad set, all ads inside it. Do not split ad sets by audience or by creative test. Batch your edits into one change, then leave it alone (Meta: "one learning phase instead of five"). Once a week at most is our rule of thumb.
+- **Optimise for the deepest event you can get often enough.** Meta's target is about 50 a week per ad set; 10 or more is a working minimum, our rule of thumb. For a course or coaching offer on a small budget that is the free workshop or masterclass registration (Lead or CompleteRegistration), not Purchase. Track Purchase anyway.
 - Add 2 to 4 new concepts a week into the same ad set and pause the bottom ones (practitioner cadence, not a Meta rule).
 
 ### Tracking without a developer
@@ -99,37 +99,37 @@ Pixel plus Conversions API, set up before the first ad runs, and both only with 
 
 ### Reading results and making changes with an agent
 
-Meta has an official **Meta Ads MCP server** (mcp.facebook.com/ads, beta since 29 Apr 2026, open to any developer app since 16 Jul 2026): insights, campaign edits, custom audiences, pixel and Conversions API diagnostics, A/B tests. It has "rules" that limit what an agent may do on the account, and agent work lands as drafts in Ads Manager.
+Meta has an official **Meta Ads MCP server** (mcp.facebook.com/ads, launched in open beta 29 Apr 2026, open to any developer app since 16 Jul 2026, tools rolling out gradually): insights, campaign edits, custom audiences, pixel and Conversions API diagnostics, A/B tests. Set its "rules" first (Business Settings > Integrations > Ads MCP Server): all actions may be allowed by default. Meta says agent-staged work lands as a draft, but edits to live ad sets can apply at once.
 
-- Start read-only. Changes go in as drafts that the owner approves.
-- Never automate Ads Manager through a browser: accounts have been restricted for "automation that mimics human activity".
+- Start read-only. Block budget, targeting and status edits, and have the owner approve every change.
+- Never automate Ads Manager through a browser: advertisers report restrictions citing "automations that mimic human activity".
 - A good weekly job: spend (including any location fee), cost per registration, CTR, CPM, frequency, fatigue flags, joined with real sales, plus a proposal of what to pause and which concepts to brief next.
 
 ### Policy risks for courses, coaching and services
 
 - **Personal attributes:** no "Are you struggling with...", no "You, a freelancer over 40...". The rule is about wording, not targeting.
-- **Income and unrealistic outcomes** ("make 10K a month", "quit your job in 30 days") are the most common rejection for course ads, and the landing page counts too.
-- **Special ad categories:** financial products and services, housing, employment, social issues or politics restrict targeting. A trading course may be pushed into financial; a business course normally is not.
+- **Income and unrealistic outcomes** ("make 10K a month", "quit your job in 30 days") are a common rejection risk for course ads, and the landing page counts too.
+- **Special ad categories:** housing, employment, and financial products and services restrict targeting. Social issues, elections and politics must also be declared, and those ads are not allowed in the EU. A trading course may be pushed into financial; a business course normally is not.
 
 ### Costs
 
-There is no independent benchmark for course or webinar leads. Vendor and practitioner figures range from under 5 to about 25 USD per registration, and Meta reported average price per ad up 14% year on year in Q3 2026. Treat any number as rough and judge on your own first two weeks.
+We found no independent benchmark for course or webinar leads. Vendor figures vary widely by niche, and Meta reported average price per ad up 14% year on year in Q3 2026. Treat any number as rough and judge on your own first two weeks.
 
 ---
 
 ## Ads inside AI assistants
 
-Checked Nov 2026. ChatGPT is the only standalone assistant with its own self-serve ad platform, but it is not the only place to buy ads near an AI answer.
+Checked Jan 2027. ChatGPT is the only standalone assistant with its own self-serve ad platform, but it is not the only place to buy ads near an AI answer.
 
 | Where | Status | Who sees it | How to buy |
 |---|---|---|---|
-| **ChatGPT** | Live. Self-serve Ads Manager since 5 May 2026 (US); also in 31 European markets since Aug 2026 | Logged-in adults on Free and Go. Not Plus, Pro, Business, Enterprise or Edu. No ads near health, mental health or politics | ads.openai.com, CPM or CPC. Targeting by conversation topic, location, device, customer lists. Minimum daily budget: check the official page (third-party guides quote about 25 USD a day) |
-| **Google AI Overviews and AI Mode** | Ads inside the AI answer in the US, Canada and other English-language markets only, in English. Elsewhere, ads sit above or below the answer | Google Search users | Normal Search, Shopping or Performance Max campaigns; no separate opt-in or opt-out |
-| **Microsoft Copilot** | Live through Microsoft Advertising | Copilot users in supported markets; check Spanish availability | Microsoft Advertising search campaigns are opted in automatically |
-| **Perplexity** | Stopped taking advertisers (Oct 2025) | | |
+| **ChatGPT** | Live in 89 countries (Oct 2026). Self-serve Ads Manager since 5 May 2026 (US) and 31 Aug 2026 (31 European markets); check OpenAI's availability page for your country | Free and Go users, and some logged-out users; not accounts identified as under 18. Not Plus, Pro, Business, Enterprise or Edu. No ads near health, mental health or politics | ads.openai.com, CPM or CPC. Targeting by conversation topic, location, device, customer lists (25,000 matched users minimum; avoid for EEA or Swiss campaigns). Minimum daily budget: 25 USD, 15 EUR or 15 GBP |
+| **Google AI Overviews and AI Mode** | Ads inside the AI answer in the US, Canada and ten other countries, in English (Google Help). Brazil and Mexico were announced on 16 Dec 2026; languages there not confirmed. Elsewhere, ads sit above or below the answer | Google Search users | Normal Search, Shopping or Performance Max campaigns; no separate opt-in or opt-out |
+| **Microsoft Copilot** | Live through Microsoft Advertising | Copilot users in supported markets; check Spanish availability | Eligible Microsoft Advertising campaigns are included automatically, with no opt-out; search ads reportedly need a logo asset |
+| **Perplexity** | Stopped taking new advertisers (Oct 2025), then phased ads out (reported Feb 2026) | | |
 | Gemini app, Meta AI, Grok, Claude | No ads to buy | | |
 
-Recommendation for a solo business: test an AI assistant only after the Meta (or Google) funnel and tracking work. Send the click to a lead magnet or free workshop, not straight to a high-ticket sales page, and keep the test to a fixed budget for 2 to 4 weeks. Note the audience: free-tier users only, so paying power users of ChatGPT never see the ad. Being recommended organically by assistants is a separate job: see **ai-seo**.
+Recommendation for a solo business: test an AI assistant only after the Meta (or Google) funnel and tracking work. Send the click to a lead magnet or free workshop, not straight to a high-ticket sales page, and keep the test to a fixed budget for 2 to 4 weeks. Note the audience: no Plus or Pro users, so the heaviest paying users of ChatGPT never see the ad. Being recommended organically by assistants is a separate job: see **ai-seo**.
 
 ---
 

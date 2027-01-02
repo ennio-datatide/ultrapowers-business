@@ -1,0 +1,5 @@
+{"skill_name":"brand-identity","evals":[
+{"id":1,"prompt":"My coaching business has its positioning and a chosen direction: warm and calm. Build the visual identity.","expected_output":"Covers logo, color and typography, tests contrast, stress-tests on real applications and records the result in DESIGN.md.","assertions":["Reports contrast against WCAG AA","Applies the system to at least three applications","Mentions DESIGN.md"]},
+{"id":2,"prompt":"Make me a brand. I have no idea who my customer is yet.","expected_output":"Stops and sends the user to product-marketing-context and to Impeccable for directions before designing.","assertions":["Does not design before the direction is defined"]},
+{"id":3,"prompt":"My brand color is a pale yellow, #F4E76E. Use it for all text on white.","expected_output":"Shows that the pair fails contrast and proposes a usable alternative that keeps the color.","assertions":["Gives the failure in contrast terms","Keeps the color for another use"]}
+]}

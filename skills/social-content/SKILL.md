@@ -60,29 +60,29 @@ These frequencies are the upstream defaults. For a solo creator, the evidence in
 
 ## For creators, coaches and course sellers (2026)
 
-Use this section when the person sells a course, coaching, an info product or an online service. Checked Nov 2026; sources are the platforms themselves and large published datasets.
+Use this section when the person sells a course, coaching, an info product or an online service. Checked Jan 2027; sources are the platforms themselves and large published datasets.
 
 ### What Instagram rewards
 
 Per Adam Mosseri, head of Instagram:
 
-- **Original content.** Watch time, likes and sends are the main signals, and sends weigh most for reaching people who do not follow you yet.
+- **Original content.** Watch time, likes and sends are the main signals. Sends count slightly more than likes for reaching people who do not follow you yet.
 - **Reposting is penalised.** Since April 2026, accounts that mainly repost content they did not make are not recommended to non-followers, photos and carousels included. Cut and remix your own material, not other people's.
 - **Five hashtags at most** per post or Reel (since 18 Dec 2025). They matter little next to recommendations.
 - Raw, imperfect footage reads as "real" for now, but Mosseri's year-end memo (31 Dec 2025) expects that signal to fade. Real results and a real face matter more than a lo-fi look.
 
 ### Formats
 
-- **Reels for reach, carousels for saves and sends.** Metricool (24.4M Instagram posts, early 2026): Reels were the only format whose engagement rose; carousels got about 9 times the saves of single images; single images lost reach (about -22%).
-- Buffer (52M posts, to Dec 2025): carousels had the highest median engagement on Instagram (6.90%) and on LinkedIn (document posts), while Reels reached about 1.36 times as many people as carousels.
+- **Reels for reach, carousels for saves and sends.** Metricool (24.4M Instagram posts, early 2026): Reels were reportedly the only format whose engagement rate rose; carousels got about 9 times the saves of single images; single images lost reach (about -22%).
+- Buffer (52M posts, to Dec 2025): carousels had the highest median engagement on Instagram (6.90%) and on LinkedIn (document posts). In a separate Buffer analysis (4M+ posts, 2022 to 2024), Reels reached about 1.36 times as many people as carousels.
 - Use Reels to reach new people and carousels to give your followers something to keep and send.
 
 ### Cadence
 
-- **Instagram:** 3 to 5 posts a week is Buffer's sweet spot (2.1M posts). More posts bring more total reach and less reach per post.
+- **Instagram:** 3 to 5 posts a week is Buffer's sweet spot (2.1M posts). Reach per post also rises with frequency (about 12% higher at 3 to 5 posts than at 1 to 2, 24% at 10 or more), with smaller gains at each step.
 - **TikTok:** the biggest gain per post is going from 1 to 2 to 5 a week.
 - **LinkedIn:** each step up in frequency improved results per post, even for the same account size.
-- **Never a silent week.** Buffer found that weeks without posts cost follower growth.
+- **Never a silent week.** Buffer found that accounts grew less in weeks without posts (a correlation).
 - **Reply to comments.** In Buffer's 2026 data, replying went with about 21% more engagement on Instagram and 30% on LinkedIn (within the same accounts; a correlation).
 
 ### One long piece a week

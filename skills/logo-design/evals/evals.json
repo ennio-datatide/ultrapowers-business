@@ -1,0 +1,5 @@
+{"skill_name":"logo-design","evals":[
+{"id":1,"prompt":"I run La Espiga, a neighborhood bakery with sourdough and a wood oven since 1987. Make me a logo.","expected_output":"Asks for or states the missing inputs, recommends a wordmark first, shows 3 to 4 distinct SVG variants, each with its rationale, and a letterform for the favicon.","assertions":["Starts from a wordmark","Tests the mark at 16 pixels and in one color","Each variant says what it signals and what it rejects"]},
+{"id":2,"prompt":"Add a wheat stalk, an oven, a loaf and the year 1987 to my logo.","expected_output":"Explains that a logo holds one idea and proposes the single strongest element.","assertions":["Pushes back on stuffing the mark","Offers one concrete alternative"]},
+{"id":3,"prompt":"Here is my logo in color. It looks great on my website. Is it finished?","expected_output":"Runs the application contexts and asks for the single-color, reverse and small-size versions.","assertions":["Names at least three application contexts","Does not approve it from the website alone"]}
+]}
