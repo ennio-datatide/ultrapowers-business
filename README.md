@@ -158,7 +158,7 @@ Start a new session and ask for something like "write me a cold email sequence" 
 ## Companion Plugins
 
 - **[ultrapowers](https://github.com/ennio-datatide/ultrapowers)**: takes an idea from the first questions to finished, reviewed work
-- **[ultrapowers-dev](https://github.com/ennio-datatide/ultrapowers-dev)**: programming languages, frameworks, architecture and AI agents
+- **[ultrapowers-dev](https://github.com/ennio-datatide/ultrapowers-dev)**: databases, deployments, security, tests and a few frameworks
 
 ## Updating
 
