@@ -1,6 +1,6 @@
 ---
 name: voice-and-memory
-description: "When the user wants the agent to write like them, to bring their tone or their history from ChatGPT (or another AI) into Claude, or to set up a memory of their business that every task can use. Also use when the user says 'write in my voice,' 'my tone,' 'it doesn't sound like me,' 'it sounds like AI,' 'import from ChatGPT,' 'my ChatGPT history,' 'export my chats,' 'que suene a mí,' 'mi tono,' 'se nota que es IA,' 'traer mi historial de ChatGPT,' or 'memoria de mi negocio.' Builds `.agents/brand-voice.md` and `.agents/business-memory.md` from the person's own corrections, the drafts they approved and what they already published. Every writing skill reads them afterwards."
+description: "Make Claude write like the user and remember their business, from their corrections, approved drafts and published texts or their exported ChatGPT history. Use when they say \"it doesn't sound like me\", \"que suene a mí\" or \"bring my ChatGPT history\". Writes `.agents/brand-voice.md` and `.agents/business-memory.md`."
 metadata:
   version: 1.0.0
 ---

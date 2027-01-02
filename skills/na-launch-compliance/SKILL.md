@@ -1,6 +1,6 @@
 ---
 name: na-launch-compliance
-description: "Check sales pages, emails, ads, social posts and creator content for a launch sold in the United States and Canada. Use when the user wants a compliance check, a legal lint, an ad policy check, or asks 'can I say this,' 'is this page OK to publish,' 'will Meta reject this,' 'is this testimonial OK,' 'do I need to disclose this,' 'CASL,' 'CAN-SPAM,' 'FTC,' 'drip pricing,' 'fake countdown,' 'earnings claim,' or '#ad.' Run it before anything customer-facing is published. Returns a pass or fail table with line-level fixes. For a voice and proof review, see proof-and-voice-guard. For price wording, see pricing-display-na."
+description: "Check pages, emails, ads, posts and creator content for the United States and Canada before they are published: FTC, CAN-SPAM, CASL, price display, testimonials, ad policies. Returns pass or fail with line-level fixes. For price wording see pricing-display-na; for voice and proof see proof-and-voice-guard."
 metadata:
   version: 1.1.0
 ---

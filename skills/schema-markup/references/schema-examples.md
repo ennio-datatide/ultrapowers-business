@@ -44,7 +44,7 @@ For company/brand homepage or about page.
 
 ## WebSite (with SearchAction)
 
-For homepage, enables sitelinks search box.
+For the home page. Google retired the sitelinks search box, so `SearchAction` brings no rich result.
 
 ```json
 {

@@ -1,6 +1,6 @@
 ---
 name: andromeda-concept-matrix
-description: "Turn one offer into 6 to 10 genuinely distinct Meta ad concepts and a test plan. Use when the user mentions 'Andromeda,' 'creative diversification,' 'creative testing,' 'Advantage+,' 'how many ads,' 'ad concepts,' 'ad angles,' 'creative is the targeting,' or asks whether two ads are too similar. Flags near-duplicates. For writing large batches of ad variations, see ad-creative. For campaign setup and bidding, see paid-ads."
+description: "Turn one offer into 6 to 10 genuinely distinct Meta ad concepts and a test plan, and flag near-duplicates. Use for creative diversification or when asked whether two ads are too similar. For ad text in volume see ad-creative; for campaign setup see paid-ads."
 metadata:
   version: 1.0.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: competitor-alternatives
-description: "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,' 'comparison page,' '[Product] vs [Product],' '[Product] alternative,' 'competitive landing pages,' 'how do we compare to X,' 'battle card,' or 'competitor teardown.' Use this for any content that positions your product against competitors. Covers four formats: singular alternative, plural alternatives, you vs competitor, and competitor vs competitor. For sales-specific competitor docs, see sales-enablement."
+description: "Create comparison pages (\"X vs Y\", \"alternatives to X\") and competitor battle cards. For many pages from a template see programmatic-seo; for other sales documents see sales-enablement."
 metadata:
   version: 1.1.0
 ---
@@ -219,9 +219,6 @@ For each competitor, gather:
 - Link between related competitor pages
 - Link from feature pages to relevant comparisons
 - Create hub page linking to all competitor content
-
-### Schema Markup
-Consider FAQ schema for common questions like "What is the best alternative to [Competitor]?"
 
 ---
 

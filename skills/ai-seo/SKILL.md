@@ -1,6 +1,6 @@
 ---
 name: ai-seo
-description: "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'AI Mode,' 'optimize for ChatGPT,' 'optimize for Perplexity,' 'optimize for Grok,' 'AI citations,' 'AI visibility,' 'zero-click search,' 'how do I show up in AI answers,' 'LLM mentions,' 'get recommended by ChatGPT,' 'llms.txt,' or 'optimize for Claude/Gemini/Grok.' Use this whenever someone wants their content to be cited or surfaced by AI assistants and AI search engines. For traditional technical and on-page SEO audits, see seo-audit. For structured data implementation, see schema-markup."
+description: "Get content cited by AI assistants and AI search (ChatGPT, Perplexity, Gemini, Google AI Overviews), also called AEO or GEO. For classic technical and on-page SEO see seo-audit; for structured data see schema-markup."
 metadata:
   version: 2.0.0
   evidence-checked: 2027-01-01

@@ -1,6 +1,6 @@
 ---
 name: build-in-public-clips
-description: "Turn a Claude Code session recording or transcript into one tutorial outline, three Shorts scripts and one carousel, keeping it raw. Use when the user mentions 'repurpose this session,' 'turn this recording into content,' 'build in public,' 'clips from my session,' 'Shorts from this,' 'Reels from this recording,' or 'screen recording content.' For a content calendar, see social-content. For a shot-level video edit, use the user's video tools."
+description: "Turn a Claude Code session recording or transcript into one tutorial outline, three Shorts scripts and one carousel. For a content calendar or repurposing other content see social-content."
 metadata:
   version: 1.0.0
 ---

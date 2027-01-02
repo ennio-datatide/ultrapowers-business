@@ -1,6 +1,6 @@
 ---
 name: form-cro
-description: When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, survey forms, or checkout forms. Also use when the user mentions "form optimization," "lead form conversions," "form friction," "form fields," "form completion rate," "contact form," "nobody fills out our form," "form abandonment," "too many fields," "demo request form," or "lead form isn't converting." Use this for any non-signup form that captures information. Signing up for a free class or a list counts as a lead form and belongs here. For creating an account or starting a trial, see signup-flow-cro. For popups containing forms, see popup-cro.
+description: "Improve a form that is not for creating an account: lead capture, contact, demo request, survey, checkout or sign-up for a free class or a list. For accounts and trials see signup-flow-cro; for forms in popups see popup-cro."
 metadata:
   version: 1.2.0
 ---

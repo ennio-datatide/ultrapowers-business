@@ -1,6 +1,6 @@
 ---
 name: proof-and-voice-guard
-description: "Review marketing copy for AI tells, banned phrasing and unproven claims before it ships. Use when the user asks to 'check this copy,' 'does this sound like AI,' 'remove AI tells,' 'prove this claim,' 'is this claim backed up,' 'proof check,' or 'voice check.' Rejects em dashes, en dashes and contrast constructions, and requires a source for every claim and testimonial and a demo artifact for every capability claim. For legal and platform rules, see na-launch-compliance. For line editing, see copy-editing."
+description: "Final check of finished copy before it ships: an exact source for every claim and testimonial, no AI tells, no banned phrasing. For legal and platform rules see na-launch-compliance; for improving the text see copy-editing."
 metadata:
   version: 1.0.0
 ---

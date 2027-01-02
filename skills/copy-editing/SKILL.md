@@ -1,6 +1,6 @@
 ---
 name: copy-editing
-description: "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' 'copy sweep,' 'tighten this up,' 'this reads awkwardly,' 'clean up this text,' 'too wordy,' or 'sharpen the messaging.' Use this when the user already has copy and wants it improved rather than rewritten from scratch. For writing new copy, see copywriting."
+description: "Improve existing marketing text: clearer, shorter, more specific, without rewriting it from scratch. For new copy or a full rewrite see copywriting; for a final check of claims and AI tells see proof-and-voice-guard."
 metadata:
   version: 1.2.0
 ---
@@ -171,7 +171,7 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 - Round numbers that feel made up
 - Missing details that would make it real
 
-**Specificity upgrades** (invented numbers, use only true ones):
+**Specificity upgrades** (the numbers below are examples; use the real figure, or `[PLACEHOLDER]` when there is none):
 
 | Vague | Specific |
 |-------|----------|
