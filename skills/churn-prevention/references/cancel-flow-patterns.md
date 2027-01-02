@@ -297,11 +297,11 @@ The most effective cancel flows use segmentation to show different offers to dif
 
 ## Compliance Notes
 
-### FTC Click-to-Cancel Rule (US)
-- Cancellation must be as easy as signup
-- Cannot require a phone call to cancel if signup was online
-- Cannot add excessive steps to discourage cancellation
-- Save offers are allowed but "continue cancelling" must be clear
+### United States
+ROSCA and state auto-renewal laws apply. The federal click-to-cancel rule was vacated in July 2025. In practice:
+- Give a simple way to cancel, online if they signed up online
+- Add no steps whose only purpose is to discourage
+- With a save offer, keep "continue cancelling" clear
 
 ### GDPR / Data Retention (EU)
 - Inform users about data retention period post-cancel

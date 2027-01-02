@@ -123,7 +123,7 @@ Complete list of proven marketing approaches organized by category.
 
 42. **Short Form Video** - TikTok, Reels, and Shorts reach new audiences with snackable content.
 
-43. **Engagement Pods** - Coordinate with peers to boost each other's content engagement.
+43. **Peer Conversations** - Answer, with something useful, the posts of people your customers also follow.
 
 44. **Comment Marketing** - Thoughtful comments on relevant content build visibility.
 

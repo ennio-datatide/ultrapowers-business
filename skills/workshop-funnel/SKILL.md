@@ -1,6 +1,6 @@
 ---
 name: workshop-funnel
-description: "Build the funnel from a short-form post to a free live workshop to an offer. Use when the user mentions 'free workshop,' 'webinar funnel,' 'masterclass,' 'comment keyword,' 'comment to get the link,' 'DM automation,' 'registration page,' 'show rate,' 'no-shows,' or 'replay.' Produces the post, comment keyword, DM, registration page, reminder emails, replay plan and offer step. For the paid launch emails after the workshop, see cohort-launch-sequence."
+description: "Build the funnel from a short post to a free live workshop to an offer: post, comment keyword, message, registration page, reminders, replay and offer. For the enrollment emails after it see cohort-launch-sequence."
 metadata:
   version: 1.0.0
 ---

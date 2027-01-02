@@ -1,6 +1,6 @@
 ---
 name: cohort-launch-sequence
-description: "Plan and write the email launch for a capped live cohort or course, sold to a warm waitlist. Use when the user mentions 'cohort launch,' 'open cart,' 'cart close,' 'waitlist emails,' 'launch emails,' 'launch sequence,' 'enrollment emails,' or 'doors open.' Covers waitlist warm-up, the three-touch open cart, the cart-close pair and deliverability guardrails. For general lifecycle sequences, see email-sequence. For launch planning across channels, see launch-strategy."
+description: "Plan and write the emails that open and close enrollment for a live cohort or course with limited places. For other email sequences see email-sequence; for product launches see launch-strategy."
 metadata:
   version: 1.0.0
 ---

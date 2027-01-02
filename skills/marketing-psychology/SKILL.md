@@ -1,6 +1,6 @@
 ---
 name: marketing-psychology
-description: "When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions 'psychology,' 'mental models,' 'cognitive bias,' 'persuasion,' 'behavioral science,' 'why people buy,' 'decision-making,' 'consumer behavior,' 'anchoring,' 'social proof,' 'scarcity,' 'loss aversion,' 'framing,' or 'nudge.' Use this whenever someone wants to understand or leverage how people think and make decisions in a marketing context."
+description: "Apply behavioral science to marketing: why people buy, biases, persuasion, price perception. For applying it to a page see page-cro; for writing the text see copywriting."
 metadata:
   version: 1.1.0
 ---
@@ -451,7 +451,7 @@ When facing a marketing challenge, consider:
 - **page-cro**: Apply psychology to page optimization
 - **copywriting**: Write copy using psychological principles
 - **popup-cro**: Use triggers and psychology in popups
-- **pricing-page optimization**: See page-cro for pricing psychology
+- **pricing-strategy**: What to charge and how to package it
 - **ab-test-setup**: Test psychological hypotheses
 
 ## Attribution
